@@ -16,13 +16,13 @@ CHANGELOG
 * [`clarkwinkelmann/flarum-ext-who-read`](https://github.com/clarkwinkelmann/flarum-ext-who-read) (96% complete)
 * [`flarum/ai`](https://github.com/flarum/ai) (100% complete)
 * [`flarum/mcp`](https://github.com/flarum/mcp) (100% complete)
-* [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (100% complete)
+* [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (92% complete)
 
 
 **Updated translations for extensions**:
 
 * [`flarum/akismet`](https://github.com/flarum/akismet) (2 added, 100% complete)
-* [`flarum/audit`](https://github.com/flarum/audit) (6 added, 100% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (6 added, 99% complete)
 * [`flarum/deck`](https://github.com/flarum/deck) (7 added, 100% complete)
 * [`flarum/emoji`](https://github.com/flarum/emoji) (2 added, 100% complete)
 * [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (505 added, 100% complete)
@@ -36,7 +36,7 @@ CHANGELOG
 * [`flarum/statistics`](https://github.com/flarum/statistics) (2 added, 100% complete)
 * [`flarum/sticky`](https://github.com/flarum/sticky) (4 added, 100% complete)
 * [`flarum/subscriptions`](https://github.com/flarum/subscriptions) (4 added, 100% complete)
-* [`flarum/tags`](https://github.com/flarum/tags) (7 added, 100% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (7 added, 98% complete)
 * [`fof/author-change`](https://github.com/FriendsOfFlarum/author-change) (1 added, 100% complete)
 * [`fof/ban-ips`](https://github.com/FriendsOfFlarum/ban-ips) (1 added, 100% complete)
 * [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) (1 changed, 100% complete)
