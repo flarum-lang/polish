@@ -289,6 +289,7 @@ core:
       queue_paused_warning: 'Przetwarzanie kolejki jest wstrzymane ({queues}). Nowe zadania będą czekać na jego wznowienie.'
       status:
         headers:
+          image-driver: 'Sterownik obrazów'
           queue-driver: 'Sterownik kolejki'
           scheduler-status: Harmonogram
           session-driver: 'Sterownik sesji'
@@ -321,6 +322,7 @@ core:
       delete_button: 'Usuń grupę'
       delete_confirmation: 'Czy na pewno chcesz usunąć tę grupę? Członkowie tej grupy NIE zostaną usunięci.'
       hide_label: 'Ukryj na forum'
+      icon_image_animated_webp_text: '=> core.ref.icon_image_animated_webp_text'
       icon_image_label: '=> core.ref.icon_image'
       icon_image_text: '=> core.ref.icon_image_text'
       icon_label: '=> core.ref.icon'
@@ -530,6 +532,7 @@ core:
       participate_heading: Uczestnictwo
       post_without_throttle_label: 'Odpowiadanie w dyskusjach z pominięciem limitu szybkości'
       read_heading: Czytanie
+      remove_scope_button: '=> core.ref.remove'
       remove_scope_confirmation: 'Czy na pewno chcesz usunąć zakres uprawnień „{scope}”?'
       remove_scope_label: 'Usuń zakres uprawnień dla {scope}'
       rename_discussions_label: 'Zmiana tytułu dyskusji'
@@ -667,8 +670,10 @@ core:
       title: '=> core.ref.change_password'
     composer:
       close_tooltip: Zamknij
+      discard_button: Porzuć
       exit_full_screen_tooltip: 'Wyłącz pełny ekran'
       full_screen_tooltip: 'Pełny ekran'
+      keep_writing_button: 'Pisz dalej'
       minimize_tooltip: Zminimalizuj
       preview_tooltip: Podgląd
       restore_tooltip: Przywróć
@@ -733,8 +738,10 @@ core:
     index:
       all_discussions_link: '=> core.ref.all_discussions'
       cannot_start_discussion_button: 'Nie można rozpocząć dyskusji'
+      mark_all_as_read_button: '=> core.ref.mark_all_as_read'
       mark_all_as_read_confirmation: 'Czy na pewno chcesz oznaczyć wszystkie dyskusje jako odczytane?'
       mark_all_as_read_tooltip: '=> core.ref.mark_all_as_read'
+      mark_filtered_as_read_button: 'Oznacz jako odczytane'
       mark_filtered_as_read_confirmation: 'Czy na pewno chcesz oznaczyć dyskusje pasujące do bieżących filtrów jako odczytane?'
       meta_title_text: '=> core.ref.all_discussions'
       refresh_tooltip: '=> core.ref.refresh'
@@ -761,6 +768,7 @@ core:
       too_many_attempts_message: '=> core.ref.too_many_login_attempts_message'
       username_or_email_placeholder: '=> core.ref.username_or_email_placeholder'
     notifications:
+      delete_all_button: 'Usuń wszystkie'
       delete_all_confirm: 'Czy na pewno chcesz usunąć wszystkie powiadomienia? Tej operacji nie można cofnąć'
       delete_all_tooltip: 'Usuń wszystkie powiadomienia'
       discussion_renamed_text: '{username} zmienił tytuł dyskusji'
@@ -922,6 +930,9 @@ core:
       reload_button: Odśwież
     badge:
       hidden_tooltip: Ukryte
+    confirm_modal:
+      cancel_button: Anuluj
+      confirm_button: Potwierdź
     connection_restored_message: 'Połączenie zostało przywrócone.'
     data_segment:
       label: '{label}:'
@@ -1120,6 +1131,7 @@ core:
     generic_confirmation_message: 'Czy na pewno chcesz kontynuować? Tej operacji nie można cofnąć.'
     icon: Ikona
     icon_image: 'Obraz ikony'
+    icon_image_animated_webp_text: 'Animowane obrazy WebP wymagają sterownika obrazów Imagick.'
     icon_image_text: 'Obraz wyświetlany zamiast ikony. Ikona jest nadal używana tam, gdzie nie można wyświetlić obrazu. PNG, JPEG, GIF, WebP lub BMP; z obrazów animowanych zostaje zachowana pierwsza klatka.'
     icon_text: 'Wpisz nazwę dowolnej klasy z <a>Font Awesome</a>, <em>włącznie</em> z prefiksem (np. <code>fas fa-flag</code> lub <code>fa-solid fa-flag</code>).'
     invalid_login_message: 'Podane dane logowania są nieprawidłowe.'

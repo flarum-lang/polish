@@ -11,6 +11,7 @@ validation:
   alpha: 'Pole :attribute może zawierać jedynie litery.'
   alpha_dash: 'Pole :attribute może zawierać jedynie litery, cyfry, myślniki i podkreślniki.'
   alpha_num: 'Pole :attribute może zawierać jedynie litery i cyfry.'
+  animated_webp: 'Animowane obrazy WebP nie są obsługiwane. Użyj zamiast tego pliku GIF lub obrazu statycznego.'
   array: 'Pole :attribute musi być tablicą.'
   ascii: 'Pole :attribute może zawierać jedynie jednobajtowe znaki alfanumeryczne i symbole.'
   attributes:

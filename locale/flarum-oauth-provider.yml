@@ -92,6 +92,12 @@ flarum-oauth-provider:
     scope_unknown_message: 'Nieznany zakres uprawnień: {scope}.'
     scopes_empty_message: 'Lista dozwolonych zakresów uprawnień nie może być pusta. Pozostaw pole puste, aby zezwolić na wszystkie zakresy, lub unieważnij klienta, aby go zablokować.'
   forum:
+    authorize_error:
+      error_code: 'Błąd:'
+      intro: 'Nie udało się autoryzować aplikacji {client}.'
+      intro_unknown: 'Nie udało się autoryzować aplikacji.'
+      not_redirected: 'Ze względów bezpieczeństwa nie przekierowano Cię do {host}.'
+      title: 'Autoryzacja nie powiodła się'
     connected_apps:
       connected: Połączono
       empty: 'Nie połączyłeś żadnych aplikacji.'
@@ -109,6 +115,8 @@ flarum-oauth-provider:
     consent:
       approve_button: Autoryzuj
       deny_button: Anuluj
+      details_changed: 'Dane tej aplikacji zmieniły się w trakcie ich przeglądania. Sprawdź je, zanim przejdziesz dalej.'
+      details_changed_to: 'Dane tej aplikacji zmieniły się w trakcie ich przeglądania. Teraz zostaniesz przekierowany do {host} – zanim przejdziesz dalej, sprawdź, czy to prawidłowy adres.'
       from_host: 'z {host}'
       intro: 'Witaj, {username}! Aplikacja {client} prosi o dostęp do Twojego konta.'
       redirect_host: 'Po podjęciu decyzji zostaniesz przekierowany do {host}.'
