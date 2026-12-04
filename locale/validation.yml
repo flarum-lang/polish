@@ -54,6 +54,8 @@ validation:
   exists: 'Zaznaczone pole :attribute jest nieprawidłowe.'
   extensions: 'Pole :attribute musi mieć jedno z następujących rozszerzeń: :values.'
   file: 'Pole :attribute musi być plikiem.'
+  file_too_large: 'Pole :attribute jest za duże.'
+  file_upload_failed: 'Nie udało się przesłać pliku :attribute.'
   filled: 'Pole :attribute nie może być puste.'
   gt:
     array: 'Pole :attribute musi mieć więcej niż :value elementów.'
