@@ -11,8 +11,12 @@ flarum-audit:
   lib:
     browser:
       dialog:
+        group_added: 'Dodano grupę {group_id} do prywatnej konwersacji'
         group_posted: 'Wysłano prywatną wiadomość do grupy {group_id}'
+        group_removed: 'Usunięto grupę {group_id} z prywatnej konwersacji'
         group_started: 'Rozpoczęto prywatną konwersację z grupą {group_id}'
+        member_added: 'Dodano użytkownika {username} do prywatnej konwersacji'
+        member_removed: 'Usunięto użytkownika {username} z prywatnej konwersacji'
         message_deleted: 'Nieodwracalnie usunięto prywatną wiadomość użytkownika {username}'
         message_edited: 'Edytowano prywatną wiadomość użytkownika {username}'
         message_hidden: 'Usunięto prywatną wiadomość użytkownika {username}'
@@ -34,6 +38,7 @@ flarum-messages:
       edit_own_messages_label: 'Edytowanie własnych wiadomości'
       message_groups_label: 'Rozpoczynanie konwersacji z grupami'
       message_users_without_permission_label: 'Wysyłanie wiadomości do użytkowników bez uprawnienia do korzystania z wiadomości'
+      remove_members_label: 'Usuwanie osób z konwersacji grupowych'
       send_messages_label: 'Wysyłanie prywatnych wiadomości'
       send_without_throttle_label: 'Wysyłanie wiadomości z pominięciem limitu szybkości'
       view_ips_label: 'Przeglądanie adresów IP wiadomości'
@@ -57,6 +62,12 @@ flarum-messages:
         body: "{user_display_name} wysłał Ci nową wiadomość.\n\n{url}\n\n---\n\n{content}\n\n---\n\nNie dostaniesz nowych powiadomień dotyczących tej konwersacji do czasu, aż zobaczysz nową zawartość.\n"
       subject: '{user_display_name} wysłał Ci wiadomość'
   forum:
+    add_members_modal:
+      title: 'Dodaj osoby do tej konwersacji'
+    compose_link:
+      cannot_send_message_text: 'Nie masz uprawnień do wysyłania wiadomości.'
+      more_recipients_text: '{count, plural, one {# inna osoba} few {# inne osoby} many {# innych osób} other {# innej osoby}}'
+      recipients_skipped_text: '{count, plural, one {Nie można dodać tego odbiorcy} other {Nie można dodać tych odbiorców}}: {recipients}'
     composer:
       discard_confirmation: 'Wiadomość nie została wysłana. Czy na pewno chcesz ją odrzucić?'
       placeholder: 'Napisz wiadomość…'
@@ -80,13 +91,17 @@ flarum-messages:
       back_label: Wróć
       cannot_reply_text: 'Ten użytkownik nie może odpowiedzieć'
       controls:
+        add_members_button: 'Dodaj osoby'
         details_button: Szczegóły
         leave_button: 'Opuść konwersację'
         rename_button: 'Zmień nazwę konwersacji'
       controls_toggle_label: 'Opcje konwersacji'
       details_modal:
+        add_members_button: 'Dodaj osoby lub grupy'
         created_at: Utworzono
         recipients: Uczestnicy
+        remove_button: 'Usuń {name}'
+        remove_confirmation: 'Czy na pewno chcesz usunąć {name} z tej konwersacji? Nie będzie jej już widzieć ani otrzymywać powiadomień o nowych wiadomościach, dopóki ktoś ponownie nie doda go do konwersacji. Napisane wcześniej wiadomości pozostaną.'
         title: 'Szczegóły konwersacji'
       leave_confirmation: 'Czy na pewno chcesz opuścić tę konwersację? Nie będziesz jej już widzieć ani otrzymywać powiadomień o nowych wiadomościach. Twoje wiadomości pozostaną widoczne dla pozostałych uczestników.'
       members_button: '{count, plural, one {# osoba} few {# osoby} many {# osób} other {# osoby}}'
@@ -124,6 +139,8 @@ flarum-messages:
       refresh_tooltip: Odśwież
       send_message_button: 'Wyślij wiadomość'
       stream:
+        groups_added_text: '{username} dodał do konwersacji: {groups}'
+        groups_removed_text: '{username} usunął z konwersacji: {groups}'
         load_next_button: 'Wczytaj następne wiadomości'
         load_previous_button: 'Wczytaj wcześniejsze wiadomości'
         name_removed_text: '{username} usunął nazwę konwersacji'
@@ -131,6 +148,8 @@ flarum-messages:
         start_of_the_conversation: 'Początek konwersacji'
         time_lapsed_text: '=> core.forum.post_stream.time_lapsed_text'
         user_left_text: '{username} opuścił konwersację'
+        users_added_text: '{username} dodał do konwersacji: {users}'
+        users_removed_text: '{username} usunął z konwersacji: {users}'
       title: Wiadomości
     notifications:
       message_liked_text: '{username} polubił Twoją wiadomość'
@@ -141,6 +160,7 @@ flarum-messages:
       cannot_reply_text: 'Nie może odpowiadać na wiadomości'
       groups_heading: Grupy
       groups_help: 'Obecni i przyszli członkowie tych grup mogą czytać całą konwersację. Maksymalnie 10 grup.'
+      refuses_new_messages_text: 'Nie przyjmuje nowych wiadomości'
       title: 'Wybierz odbiorców wiadomości'
     rename_dialog_modal:
       help_text: 'Tę nazwę widzą wszyscy uczestnicy konwersacji. Pozostaw puste, aby zamiast niej wyświetlać listę uczestników.'
@@ -154,18 +174,26 @@ flarum-messages:
       notify_message_liked_label: 'Ktoś polubi moją wiadomość'
       notify_message_received_label: 'Ktoś wyśle mi wiadomość'
       privacy_disclose_read_receipts_label: 'Pokazuj innym, kiedy odczytałem ich wiadomości (i pokazuj mi, kiedy oni odczytali moje)'
+      privacy_refuse_new_messages_help: 'Zespół forum nadal może wysyłać Ci wiadomości, a konwersacje, w których już uczestniczysz, toczą się dalej.'
+      privacy_refuse_new_messages_label: 'Nie pozwalaj innym rozpoczynać ze mną prywatnych konwersacji'
     user_controls:
       cannot_reply_text: 'Ten użytkownik nie może odpowiedzieć'
+      refuses_new_messages_text: 'Ten użytkownik nie przyjmuje nowych wiadomości'
       send_message_button: 'Wyślij wiadomość'
   lib:
+    add_yourself_message: 'Nie możesz dodać siebie do konwersacji.'
+    cannot_bring_back_message: 'Tylko osoba, która rozpoczęła konwersację, lub moderator może ponownie dodać kogoś, kto ją opuścił lub został z niej usunięty.'
     dialog:
       group_title: '{names}{others, plural, =0 {} other { +#}}'
       private_group_title: 'Prywatna konwersacja'
       title: 'Wiadomość do użytkownika {username}'
     groups_unavailable_message: 'Te grupy nie mogą otrzymywać wiadomości.'
     no_other_members_message: 'W tej konwersacji nie ma nikogo więcej.'
+    not_members_message: 'Z konwersacji można usunąć tylko jej uczestników.'
     recipient_cannot_reply_message: '{username} nie może odpowiadać na wiadomości.'
+    recipient_refuses_message: '{username} nie przyjmuje nowych wiadomości.'
     recipient_unavailable_message: '{username} nie może otrzymywać wiadomości.'
+    remove_yourself_message: 'Aby usunąć siebie z konwersacji, opuść ją.'
     too_many_groups_message: 'Wiadomość może trafić maksymalnie do {count} grup.'
     too_many_recipients_message: '{count, plural, one {Wiadomość może trafić tylko do jednego użytkownika.} other {Wiadomość może trafić maksymalnie do # użytkowników.}}'
 flarum-statistics:

@@ -51,6 +51,7 @@ fof-cookie-consent:
       accept: Akceptuj
       decline: Odrzuć
       description: 'Ta strona używa plików cookie. Możesz zarządzać swoimi preferencjami lub zaakceptować wszystkie pliki cookie.'
+      label: 'Zgoda na pliki cookie'
       learn_more: 'Dowiedz się więcej'
       preferences: 'Zarządzaj preferencjami'
     categories:
