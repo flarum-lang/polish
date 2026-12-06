@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.17 (XXXX-XX-XX)
+-------------------
+
+**Updated translations for extensions**:
+
+* [`ramon/chat`](https://github.com/ram0ng1/chat) (36 added, 30 changed, 100% complete)
+
+
+All changes: [2.0.16...2.0.17](https://github.com/flarum-lang/polish/compare/2.0.16...2.0.17).
+
+
 2.0.16 (2026-12-05)
 -------------------
 
