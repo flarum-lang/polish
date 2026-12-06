@@ -30,7 +30,7 @@ ramon-chat:
       search_clear: 'Wyczyść wyszukiwanie'
       search_empty: 'Żadne ustawienie nie pasuje do wyszukiwania.'
       search_placeholder: 'Szukaj ustawień'
-      unsaved: '{count, plural, one {# niezapisana zmiana} few {# niezapisane zmiany} many {# niezapisanych zmian} other {# niezapisanej zmiany}}'
+      unsaved: '{count, plural, one {# niezapisana zmiana} few {# niezapisane zmiany} other {# niezapisanych zmian}}'
     permissions:
       access_private_channels: 'Wyświetlanie prywatnych kanałów i dołączanie do nich'
       bypass_slow_mode: 'Pomijanie trybu powolnego'
@@ -81,6 +81,7 @@ ramon-chat:
       bot_avatar_label: 'Awatar bota'
       bot_name_help: 'Autor wyświetlany przy wiadomościach wysyłanych automatycznie przez czat, np. ogłoszeniach o nowych dyskusjach.'
       bot_name_label: 'Nazwa bota'
+      bot_name_placeholder: Bot
       channel_ownership: 'Kto tworzy kanały i nimi zarządza'
       channel_ownership_admin: 'Tylko administratorzy'
       channel_ownership_help: 'Gdy kanałami zarządzają członkowie, poniższa tabela uprawnień dzieli się na dwie części. „Czat: globalne” dotyczy całego czatu i wszystkich kanałów. „Czat: kanały zarządzane przez członków” dotyczy wyłącznie kanałów tworzonych i zarządzanych przez członków: ich tworzenia, zarządzania nimi, edycji oraz tego, co członkowie mogą w nich wysyłać. Właściciel kanału może nadawać jego członkom rolę moderatora; właściciela i moderatorów kanału nie obowiązuje jego tryb powolny. Administratorzy i moderatorzy czatu zachowują pełne uprawnienia na wszystkich kanałach.'
@@ -138,7 +139,7 @@ ramon-chat:
       create: 'Utwórz webhook'
       delete: Usuń
       delete_confirm: 'Usunąć ten webhook? Wszystko korzystające z jego adresu URL przestanie działać.'
-      deliveries: '{count, plural, one {# dostarczenie} few {# dostarczenia} many {# dostarczeń} other {# dostarczenia}}'
+      deliveries: '{count, plural, one {# dostarczenie} few {# dostarczenia} other {# dostarczeń}}'
       disabled: 'Przychodzące webhooki są wyłączone. Włącz opcję powyżej i zapisz ustawienia, aby nimi zarządzać.'
       empty: 'Nie ma jeszcze żadnych webhooków.'
       failed: 'Nie udało się zapisać tej zmiany.'
@@ -158,8 +159,8 @@ ramon-chat:
     archive_needs_approval: 'Twoje posty w tej kategorii wymagają zatwierdzenia, dlatego nie możesz samodzielnie zarchiwizować tego kanału.'
     archive_private_channel: 'Tylko administrator może zarchiwizować prywatny kanał jako dyskusję.'
     archive_title_required: 'Archiwum wymaga tytułu dyskusji.'
-    archive_too_large: 'Ten kanał zawiera ponad {max, plural, one {# wiadomość} few {# wiadomości} many {# wiadomości} other {# wiadomości}}. Poproś administratora o jego zarchiwizowanie.'
-    bookmark_name_too_long: 'Nazwa zakładki nie może mieć więcej niż {max, plural, one {# znak} few {# znaki} many {# znaków} other {# znaku}}.'
+    archive_too_large: 'Ten kanał zawiera ponad {max, plural, one {# wiadomość} other {# wiadomości}}. Poproś administratora o jego zarchiwizowanie.'
+    bookmark_name_too_long: 'Nazwa zakładki nie może mieć więcej niż {max, plural, one {# znak} few {# znaki} other {# znaków}}.'
     cannot_remove_self: 'Użyj opcji „Opuść kanał”, aby usunąć siebie.'
     channel_archived_status: 'Ten kanał jest zarchiwizowany. Najpierw przywróć go z archiwum.'
     channel_flag_not_allowed: 'Tylko moderatorzy czatu mogą zmienić to ustawienie.'
@@ -169,7 +170,7 @@ ramon-chat:
     direct_needs_participant: 'Wybierz co najmniej jednego użytkownika.'
     direct_too_many: '{max, plural, one {Czat grupowy może mieć maksymalnie # uczestnika.} other {Czat grupowy może mieć maksymalnie # uczestników.}}'
     direct_unknown_user: 'Jeden z tych użytkowników nie istnieje.'
-    draft_too_long: 'Ta wersja robocza jest zbyt długa, aby ją zapisać. Wersje robocze mogą mieć maksymalnie {max, plural, one {# znak} few {# znaki} many {# znaków} other {# znaku}}.'
+    draft_too_long: 'Ta wersja robocza jest zbyt długa, aby ją zapisać. Wersje robocze mogą mieć maksymalnie {max, plural, one {# znak} few {# znaki} other {# znaków}}.'
     flag_detail_required: 'Napisz, co jest nie tak z tą wiadomością.'
     flag_reason_invalid: 'Nie można zgłosić wiadomości z tego powodu.'
     invalid_channel_status: 'Kanał może być tylko otwarty lub zamknięty.'
@@ -182,8 +183,8 @@ ramon-chat:
     members_too_many: '{max, plural, one {Możesz dodać jednocześnie maksymalnie # użytkownika.} other {Możesz dodać jednocześnie maksymalnie # użytkowników.}}'
     membership_rate_limited: 'Zbyt szybko dołączasz do tego kanału i go opuszczasz. Spróbuj ponownie za minutę.'
     message_empty: 'Nie możesz wysłać pustej wiadomości.'
-    message_too_long: 'Wiadomość nie może mieć więcej niż {max, plural, one {# znak} few {# znaki} many {# znaków} other {# znaku}}.'
-    message_too_short: 'Wiadomość musi mieć co najmniej {min, plural, one {# znak} few {# znaki} many {# znaków} other {# znaku}}.'
+    message_too_long: 'Wiadomość nie może mieć więcej niż {max, plural, one {# znak} few {# znaki} other {# znaków}}.'
+    message_too_short: 'Wiadomość musi mieć co najmniej {min, plural, one {# znak} few {# znaki} other {# znaków}}.'
     move_conflict: 'Podczas przenoszenia na tym kanale pojawiły się nowe wiadomości. Niczego nie przeniesiono. Spróbuj ponownie.'
     move_empty: 'Nie wybrano żadnych wiadomości lub znajdują się już na tym kanale.'
     move_one_channel: 'Jednocześnie można przenosić wiadomości tylko z jednego kanału.'
@@ -194,20 +195,26 @@ ramon-chat:
     rank_color_invalid: 'Podaj kolor w formacie #RRGGBB.'
     rank_flag_invalid: 'Nieprawidłowa wartość – dozwolone jest tylko włączenie lub wyłączenie.'
     rank_icon_invalid: 'Ikona musi być klasą Font Awesome, np. fas fa-star.'
-    rank_limit: 'Kanał może mieć maksymalnie {max, plural, one {# rangę} few {# rangi} many {# rang} other {# rangi}}.'
-    rank_name_invalid: 'Nazwa rangi musi mieć od 1 do {max, plural, one {# znaku} few {# znaków} many {# znaków} other {# znaku}}.'
+    rank_limit: 'Kanał może mieć maksymalnie {max, plural, one {# rangę} few {# rangi} other {# rang}}.'
+    rank_name_invalid: 'Nazwa rangi musi mieć od 1 do {max, plural, one {# znaku} other {# znaków}}.'
     rank_name_reserved: 'Ta nazwa jest zarezerwowana dla zespołu forum. Wybierz inną nazwę rangi.'
     rank_not_found: 'Ta ranga nie istnieje na tym kanale.'
     rank_order_invalid: 'Nowa kolejność musi zawierać każdą rangę dokładnie raz.'
     rank_rate_limited: 'Zbyt szybko zmieniasz rangi. Spróbuj ponownie za minutę.'
     rate_limited: 'Wysyłasz wiadomości zbyt szybko. Zwolnij trochę.'
     reaction_limit: 'Nie można dodać więcej reakcji do tej wiadomości.'
+    schedule_event_missing: 'To wydarzenie w kalendarzu nie istnieje lub nie zostało opublikowane.'
+    schedule_invalid: 'Nie udało się odczytać godzin otwarcia. Sprawdź daty i godziny.'
+    schedule_timezone: 'Wybierz strefę czasową z listy.'
+    schedule_weekly_days: 'Wybierz co najmniej jeden dzień tygodnia.'
+    schedule_weekly_hours: 'Podaj różne godziny otwarcia i zamknięcia w formacie 09:00 i 18:00.'
+    schedule_window_order: 'Data i godzina zamknięcia muszą być późniejsze niż data i godzina otwarcia.'
     slow_mode_wait: 'Na tym kanale działa tryb powolny. Kolejną wiadomość możesz wysłać za {seconds} s.'
     stickers_not_allowed: 'Nie możesz wysyłać naklejek.'
     threading_disabled: 'Wątki są wyłączone na tym kanale.'
     transcript_empty: 'Nie wybrano żadnych wiadomości lub nie możesz ich odczytać.'
     transcript_too_many: '{max, plural, one {Możesz zacytować jednocześnie maksymalnie # wiadomość.} other {Możesz zacytować jednocześnie maksymalnie # wiadomości.}}'
-    transfer_code_invalid: '{remaining, plural, one {Ten kod jest nieprawidłowy. Pozostała # próba.} few {Ten kod jest nieprawidłowy. Pozostały # próby.} many {Ten kod jest nieprawidłowy. Pozostało # prób.} other {Ten kod jest nieprawidłowy. Pozostało # próby.}}'
+    transfer_code_invalid: '{remaining, plural, one {Ten kod jest nieprawidłowy. Pozostała # próba.} few {Ten kod jest nieprawidłowy. Pozostały # próby.} other {Ten kod jest nieprawidłowy. Pozostało # prób.}}'
     transfer_code_locked: 'Wprowadzono zbyt wiele błędnych kodów. Rozpocznij przenoszenie własności ponownie.'
     transfer_expired: 'Ta propozycja przeniesienia własności wygasła. Rozpocznij ją ponownie.'
     transfer_not_found: 'Nie ma tutaj oczekującej propozycji przeniesienia własności.'
@@ -220,8 +227,8 @@ ramon-chat:
     upload_too_large: 'Ten plik jest zbyt duży.'
     upload_unsupported: 'Nieobsługiwany typ pliku: {type}'
     uploads_disabled: 'Przesyłanie plików na czacie jest wyłączone.'
-    uploads_pending_limit: '{max, plural, one {Masz już # załącznik oczekujący na wysłanie. Najpierw go wyślij lub usuń.} few {Masz już # załączniki oczekujące na wysłanie. Najpierw je wyślij lub usuń.} many {Masz już # załączników oczekujących na wysłanie. Najpierw je wyślij lub usuń.} other {Masz już # załącznika oczekującego na wysłanie. Najpierw je wyślij lub usuń.}}'
-    uploads_too_many: '{max, plural, one {Wiadomość może zawierać maksymalnie # załącznik.} few {Wiadomość może zawierać maksymalnie # załączniki.} many {Wiadomość może zawierać maksymalnie # załączników.} other {Wiadomość może zawierać maksymalnie # załącznika.}}'
+    uploads_pending_limit: '{max, plural, one {Masz już # załącznik oczekujący na wysłanie. Najpierw go wyślij lub usuń.} few {Masz już # załączniki oczekujące na wysłanie. Najpierw wyślij lub usuń część z nich.} other {Masz już # załączników oczekujących na wysłanie. Najpierw wyślij lub usuń część z nich.}}'
+    uploads_too_many: '{max, plural, one {Wiadomość może zawierać maksymalnie # załącznik.} few {Wiadomość może zawierać maksymalnie # załączniki.} other {Wiadomość może zawierać maksymalnie # załączników.}}'
     webhook_channel_unavailable: 'Kanał tego webhooka jest zamknięty lub niedostępny.'
     webhook_empty: 'Dane webhooka nie zawierały żadnego tekstu.'
     webhook_user_not_admin: 'Wybierz bota lub konto administratora.'
@@ -240,7 +247,7 @@ ramon-chat:
       subject: 'Potwierdź przeniesienie własności kanału {channel}'
   forum:
     add_members:
-      added: '{count, plural, one {Wysłano zaproszenie do: {names}.} few {Wysłano # zaproszenia: {names}.} many {Wysłano # zaproszeń: {names}.} other {Wysłano # zaproszenia: {names}.}}'
+      added: '{count, plural, one {Wysłano zaproszenie do: {names}.} few {Wysłano # zaproszenia: {names}.} other {Wysłano # zaproszeń: {names}.}}'
       deselect: 'Usuń {username} z zaznaczenia'
       failed: 'Nie udało się zaprosić tych użytkowników.'
       hint: 'Wpisz co najmniej dwie litery, aby znaleźć użytkownika.'
@@ -251,7 +258,7 @@ ramon-chat:
       search_failed: 'Nie udało się teraz wyszukać użytkowników.'
       search_placeholder: 'Szukaj po nazwie'
       searching: Wyszukiwanie…
-      selected_count: '{count, plural, one {Wybrano # osobę} few {Wybrano # osoby} many {Wybrano # osób} other {Wybrano # osoby}}'
+      selected_count: '{count, plural, one {Wybrano # osobę} few {Wybrano # osoby} other {Wybrano # osób}}'
       submit: Zaproś
       submit_count: 'Zaproś ({count})'
       suggested: 'Ostatnio aktywni'
@@ -313,6 +320,7 @@ ramon-chat:
       members: '{count, plural, one {# członek} other {# członków}}'
       moderators_only: 'Tylko moderatorzy mogą wysyłać wiadomości na tym kanale.'
       muted: Wyciszony
+      new_message_announcement: '{username}: {message}'
       no_messages: 'Nie ma jeszcze żadnych wiadomości. Napisz coś.'
       no_pinned_messages: 'Na tym kanale nie ma przypiętych wiadomości.'
       pinned_messages: 'Przypięte wiadomości'
@@ -344,7 +352,7 @@ ramon-chat:
       sticker_none: 'Nie znaleziono naklejek.'
       sticker_search: 'Szukaj naklejek'
       too_large: 'Ten plik jest zbyt duży.'
-      too_long_body: 'Skróć wiadomość o {over, plural, one {# znak} few {# znaki} many {# znaków} other {# znaku}}. Limit na tym kanale wynosi {max}.'
+      too_long_body: 'Skróć wiadomość o {over, plural, one {# znak} few {# znaki} other {# znaków}}. Limit na tym kanale wynosi {max}.'
       too_long_dismiss: OK
       too_long_title: 'Twoja wiadomość jest zbyt długa.'
       upload_failed: 'Nie udało się przesłać pliku.'
@@ -425,7 +433,7 @@ ramon-chat:
       everyone_help: 'Do tego kanału należą wszyscy użytkownicy mający dostęp do czatu. Na tej liście widoczne są osoby zarządzające kanałem.'
       invite_cancelled: 'Zaproszenie dla {username} zostało wycofane.'
       invited_badge: Zaproszony
-      invited_heading: '{count, plural, one {# oczekujące zaproszenie} few {# oczekujące zaproszenia} many {# oczekujących zaproszeń} other {# oczekującego zaproszenia}}'
+      invited_heading: '{count, plural, one {# oczekujące zaproszenie} few {# oczekujące zaproszenia} other {# oczekujących zaproszeń}}'
       level_always: 'Każda wiadomość'
       level_always_help: 'Każda wiadomość na tym kanale wywoła powiadomienie.'
       level_mentions: 'Tylko wzmianki'
@@ -511,8 +519,8 @@ ramon-chat:
       reply_jump: 'Przejdź do oryginalnej wiadomości'
       reply_not_loaded: 'Ta wiadomość nie została jeszcze wczytana – przewiń w górę, aby do niej dotrzeć.'
       replying_to: 'Odpowiedź do {username}'
-      reports: '{count, plural, one {# zgłoszenie} few {# zgłoszenia} many {# zgłoszeń} other {# zgłoszenia}}'
-      reports_open: '{count, plural, one {Zgłoszone przez # osobę. Otwórz listę zgłoszeń.} few {Zgłoszone przez # osoby. Otwórz listę zgłoszeń.} many {Zgłoszone przez # osób. Otwórz listę zgłoszeń.} other {Zgłoszone przez # osoby. Otwórz listę zgłoszeń.}}'
+      reports: '{count, plural, one {# zgłoszenie} few {# zgłoszenia} other {# zgłoszeń}}'
+      reports_open: '{count, plural, one {Zgłoszone przez # osobę. Otwórz listę zgłoszeń.} few {Zgłoszone przez # osoby. Otwórz listę zgłoszeń.} other {Zgłoszone przez # osób. Otwórz listę zgłoszeń.}}'
       restore: Przywróć
       select: Wybierz
       starting_thread: 'Rozpoczynanie wątku od wiadomości użytkownika {username}'
@@ -529,9 +537,9 @@ ramon-chat:
       unpin: 'Odepnij wiadomość'
     nav:
       chat: Czat
-      unread_channels: '{count, plural, one {# kanał z nieodczytanymi wiadomościami} few {# kanały z nieodczytanymi wiadomościami} many {# kanałów z nieodczytanymi wiadomościami} other {# kanału z nieodczytanymi wiadomościami}}'
-      unread_mentions: '{count, plural, one {# nieodczytana wzmianka} few {# nieodczytane wzmianki} many {# nieodczytanych wzmianek} other {# nieodczytanej wzmianki}}'
-      unread_messages: '{count, plural, one {# nieodczytana wiadomość} few {# nieodczytane wiadomości} many {# nieodczytanych wiadomości} other {# nieodczytanej wiadomości}}'
+      unread_channels: '{count, plural, one {# kanał z nieodczytanymi wiadomościami} few {# kanały z nieodczytanymi wiadomościami} other {# kanałów z nieodczytanymi wiadomościami}}'
+      unread_mentions: '{count, plural, one {# nieodczytana wzmianka} few {# nieodczytane wzmianki} other {# nieodczytanych wzmianek}}'
+      unread_messages: '{count, plural, one {# nieodczytana wiadomość} few {# nieodczytane wiadomości} other {# nieodczytanych wiadomości}}'
     new_channel:
       cancel: Anuluj
       category: Kategoria
@@ -552,13 +560,13 @@ ramon-chat:
       image_remove: 'Usuń obraz'
       image_upload: 'Prześlij obraz'
       message_length: 'Długość wiadomości'
-      message_length_chars: '{count, plural, one {# znak} few {# znaki} many {# znaków} other {# znaku}}'
+      message_length_chars: '{count, plural, one {# znak} few {# znaki} other {# znaków}}'
       message_length_custom: Własny…
-      message_length_help_clamped: '{count, plural, one {Wartość poza zakresem – zostanie zapisana jako # znak.} few {Wartość poza zakresem – zostanie zapisana jako # znaki.} many {Wartość poza zakresem – zostanie zapisana jako # znaków.} other {Wartość poza zakresem – zostanie zapisana jako # znaku.}}'
-      message_length_help_empty: '{count, plural, one {Pozostaw puste, aby użyć domyślnego limitu forum wynoszącego # znak.} few {Pozostaw puste, aby użyć domyślnego limitu forum wynoszącego # znaki.} many {Pozostaw puste, aby użyć domyślnego limitu forum wynoszącego # znaków.} other {Pozostaw puste, aby użyć domyślnego limitu forum wynoszącego # znaku.}}'
-      message_length_help_inherit: '{count, plural, one {Wiadomości mogą mieć tutaj maksymalnie # znak, tak jak na pozostałej części forum.} few {Wiadomości mogą mieć tutaj maksymalnie # znaki, tak jak na pozostałej części forum.} many {Wiadomości mogą mieć tutaj maksymalnie # znaków, tak jak na pozostałej części forum.} other {Wiadomości mogą mieć tutaj maksymalnie # znaku, tak jak na pozostałej części forum.}} Zmiana ustawienia forum zmieni również limit tego kanału.'
-      message_length_help_own: '{count, plural, one {Wiadomości mogą mieć tutaj maksymalnie # znak, niezależnie od limitu pozostałej części forum.} few {Wiadomości mogą mieć tutaj maksymalnie # znaki, niezależnie od limitu pozostałej części forum.} many {Wiadomości mogą mieć tutaj maksymalnie # znaków, niezależnie od limitu pozostałej części forum.} other {Wiadomości mogą mieć tutaj maksymalnie # znaku, niezależnie od limitu pozostałej części forum.}}'
-      message_length_inherit: '{count, plural, one {Domyślny limit forum (# znak)} few {Domyślny limit forum (# znaki)} many {Domyślny limit forum (# znaków)} other {Domyślny limit forum (# znaku)}}'
+      message_length_help_clamped: '{count, plural, one {Wartość poza zakresem – zostanie zapisana jako # znak.} few {Wartość poza zakresem – zostanie zapisana jako # znaki.} other {Wartość poza zakresem – zostanie zapisana jako # znaków.}}'
+      message_length_help_empty: '{count, plural, one {Pozostaw puste, aby użyć domyślnego limitu forum wynoszącego # znak.} few {Pozostaw puste, aby użyć domyślnego limitu forum wynoszącego # znaki.} other {Pozostaw puste, aby użyć domyślnego limitu forum wynoszącego # znaków.}}'
+      message_length_help_inherit: '{count, plural, one {Wiadomości mogą mieć tutaj maksymalnie # znak, tak jak na pozostałej części forum.} few {Wiadomości mogą mieć tutaj maksymalnie # znaki, tak jak na pozostałej części forum.} other {Wiadomości mogą mieć tutaj maksymalnie # znaków, tak jak na pozostałej części forum.}} Zmiana ustawienia forum zmieni również limit tego kanału.'
+      message_length_help_own: '{count, plural, one {Wiadomości mogą mieć tutaj maksymalnie # znak, niezależnie od limitu pozostałej części forum.} few {Wiadomości mogą mieć tutaj maksymalnie # znaki, niezależnie od limitu pozostałej części forum.} other {Wiadomości mogą mieć tutaj maksymalnie # znaków, niezależnie od limitu pozostałej części forum.}}'
+      message_length_inherit: '{count, plural, one {Domyślny limit forum (# znak)} few {Domyślny limit forum (# znaki)} other {Domyślny limit forum (# znaków)}}'
       name: 'Nazwa kanału'
       name_placeholder: 'np. ogólny'
       no_category: 'Brak kategorii (całe forum)'
@@ -587,7 +595,7 @@ ramon-chat:
       submit: 'Rozpocznij rozmowę'
       submit_group: 'Rozpocznij rozmowę grupową'
       title: 'Nowa wiadomość prywatna'
-      too_many: 'Rozmowa może obejmować maksymalnie {max, plural, one {# inną osobę} few {# inne osoby} many {# innych osób} other {# innej osoby}}.'
+      too_many: 'Rozmowa może obejmować maksymalnie {max, plural, one {# inną osobę} few {# inne osoby} other {# innych osób}}.'
     notifications:
       channel_invite: '{username} zaprosił Cię do {channel}'
       channel_invite_declined: '{username} odrzucił Twoje zaproszenie do {channel}'
@@ -617,7 +625,7 @@ ramon-chat:
       icon: Ikona
       icon_help: 'Klasa Font Awesome, np. fas fa-star. Pozostaw puste, aby nie używać ikony.'
       intro: 'Rangi są wyświetlane przed nazwą członka na tym kanale. Jeśli ktoś ma kilka rang, zobaczysz najwyższą z tej listy.'
-      limit: 'Możesz utworzyć maksymalnie {max, plural, one {# rangę} few {# rangi} many {# rang} other {# rangi}}.'
+      limit: 'Możesz utworzyć maksymalnie {max, plural, one {# rangę} few {# rangi} other {# rang}}.'
       moderator_default: Moderator
       move_down: 'Przenieś {name} niżej'
       move_up: 'Przenieś {name} wyżej'
@@ -642,6 +650,35 @@ ramon-chat:
       failed: 'Nie udało się wczytać historii edycji.'
       title: 'Historia edycji'
       unknown_editor: Nieznany
+    schedule:
+      closed_ended: 'Poza godzinami otwarcia. Nie zaplanowano kolejnego otwarcia.'
+      closed_unavailable: 'Poza godzinami otwarcia. Wydarzenie powiązane z tym kanałem jest niedostępne.'
+      closed_until: 'Poza godzinami otwarcia. Otwarcie: {when}.'
+      event_hint: 'Zacznij pisać, aby wyszukać opublikowane wydarzenia.'
+      event_label: Wydarzenie
+      event_none: 'Nie ma opublikowanego wydarzenia o tej nazwie.'
+      event_recurring: cykliczne
+      event_search: 'Szukaj wydarzeń po nazwie'
+      event_unavailable: 'Wydarzenie powiązane z tym kanałem już nie istnieje lub nie jest opublikowane. Kanał pozostanie zamknięty, dopóki nie zmienisz godzin otwarcia.'
+      mode_always: 'Zawsze otwarty'
+      mode_always_help: 'Bez ustalonych godzin. Kanał pozostaje otwarty, dopóki ktoś go nie zamknie.'
+      mode_event: 'Podczas wydarzenia w kalendarzu'
+      mode_event_help: 'Kanał będzie otwarty podczas każdego wystąpienia wydarzenia, również jeśli się ono powtarza. Poza tym czasem członkowie mogą tylko odczytywać wiadomości.'
+      mode_label: 'Kiedy można wysyłać wiadomości na kanale'
+      mode_weekly: 'W wybrane dni tygodnia'
+      mode_weekly_help: 'Kanał będzie otwarty co tydzień w wybrane dni i godziny. Poza nimi członkowie mogą tylko odczytywać wiadomości.'
+      mode_window: 'W określonym terminie'
+      mode_window_help: 'Kanał będzie otwarty jednorazowo, w podanym poniżej przedziale czasu. Poza nim członkowie mogą tylko odczytywać wiadomości.'
+      moderators_only_now: 'Poza godzinami otwarcia. Tylko moderatorzy mogą teraz pisać.'
+      section: 'Godziny otwarcia'
+      timezone: 'Strefa czasowa'
+      timezone_help: 'Godziny są ustalane według tej strefy czasowej, z uwzględnieniem zmiany czasu. Każdy widzi je w swojej strefie czasowej.'
+      weekly_days: 'Dni tygodnia'
+      weekly_from: 'Godzina otwarcia'
+      weekly_overnight: 'Kanał zamyka się po północy, następnego dnia.'
+      weekly_to: 'Godzina zamknięcia'
+      window_end: Zamknięcie
+      window_start: Otwarcie
     search:
       clear: 'Wyczyść wyszukiwanie'
       close: 'Zamknij wyszukiwanie'
@@ -708,7 +745,7 @@ ramon-chat:
       untitled: 'Wątek bez tytułu'
     typing:
       one: '{username} pisze…'
-      several: '{count, plural, one {# osoba pisze…} few {# osoby piszą…} many {# osób pisze…} other {# osoby pisze…}}'
+      several: '{count, plural, one {# osoba pisze…} few {# osoby piszą…} other {# osób pisze…}}'
     user_controls:
       start_chat: 'Wyślij wiadomość'
       start_chat_failed: 'Nie udało się rozpocząć czatu.'
