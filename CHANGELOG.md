@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+1.10.22 (XXXX-XX-XX)
+--------------------
+
+**Updated translations for extensions**:
+
+* [`ianm/syndication`](https://github.com/imorland/syndication) (1 changed, 100% complete)
+
+
+All changes: [1.10.21...1.10.22](https://github.com/flarum-lang/polish/compare/1.10.21...1.10.22).
+
+
 1.10.21 (2026-11-28)
 --------------------
 
