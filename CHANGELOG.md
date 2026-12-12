@@ -2,7 +2,7 @@ CHANGELOG
 =========
 
 
-2.0.17 (XXXX-XX-XX)
+2.0.17 (2026-12-12)
 -------------------
 
 **Updated translations for extensions**:
