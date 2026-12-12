@@ -2,7 +2,7 @@ CHANGELOG
 =========
 
 
-1.10.22 (XXXX-XX-XX)
+1.10.22 (2026-12-12)
 --------------------
 
 **Updated translations for extensions**:
