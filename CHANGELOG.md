@@ -2,6 +2,26 @@ CHANGELOG
 =========
 
 
+2.0.17 (2026-12-12)
+-------------------
+
+**Updated translations for extensions**:
+
+* [`clarkwinkelmann/flarum-ext-who-read`](https://github.com/clarkwinkelmann/flarum-ext-who-read) (1 added, 100% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (2 added, 100% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (31 added, 100% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (28 added, 9 changed, 100% complete)
+* [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) (3 added, 100% complete)
+* [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (15 added, 100% complete)
+* [`fof/translate`](https://github.com/FriendsOfFlarum/translate) (17 added, 4 changed, 100% complete)
+* [`ianm/follow-users`](https://github.com/imorland/follow-users) (6 added, 100% complete)
+* [`ianm/syndication`](https://github.com/imorland/syndication) (1 changed, 100% complete)
+* [`ramon/chat`](https://github.com/ram0ng1/chat) (36 added, 30 changed, 100% complete)
+
+
+All changes: [2.0.16...2.0.17](https://github.com/flarum-lang/polish/compare/2.0.16...2.0.17).
+
+
 2.0.16 (2026-12-05)
 -------------------
 
