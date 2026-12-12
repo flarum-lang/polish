@@ -19,6 +19,8 @@ flarum-audit:
         member_removed: 'Usunięto użytkownika {username} z prywatnej konwersacji'
         message_deleted: 'Nieodwracalnie usunięto prywatną wiadomość użytkownika {username}'
         message_edited: 'Edytowano prywatną wiadomość użytkownika {username}'
+        message_flagged: 'Zgłoszono prywatną wiadomość użytkownika {username}'
+        message_flags_dismissed: 'Odrzucono zgłoszenia prywatnej wiadomości użytkownika {username}'
         message_hidden: 'Usunięto prywatną wiadomość użytkownika {username}'
         message_restored: 'Przywrócono prywatną wiadomość użytkownika {username}'
         posted: 'Wysłano prywatną wiadomość do użytkownika {username}'
@@ -36,12 +38,14 @@ flarum-messages:
       delete_messages_forever_label: 'Nieodwracalne usuwanie wiadomości'
       delete_own_messages_label: 'Usuwanie własnych wiadomości'
       edit_own_messages_label: 'Edytowanie własnych wiadomości'
+      flag_messages_label: 'Zgłaszanie wiadomości'
       message_groups_label: 'Rozpoczynanie konwersacji z grupami'
       message_users_without_permission_label: 'Wysyłanie wiadomości do użytkowników bez uprawnienia do korzystania z wiadomości'
       remove_members_label: 'Usuwanie osób z konwersacji grupowych'
       send_messages_label: 'Wysyłanie prywatnych wiadomości'
       send_without_throttle_label: 'Wysyłanie wiadomości z pominięciem limitu szybkości'
       view_ips_label: 'Przeglądanie adresów IP wiadomości'
+      view_message_flags_label: 'Przeglądanie i odrzucanie zgłoszonych wiadomości'
     sections:
       groups:
         description: 'Konwersacje rozpoczęte z kilkoma użytkownikami jednocześnie.'
@@ -128,7 +132,22 @@ flarum-messages:
       delete_forever_button: '=> core.ref.delete_forever'
       delete_forever_confirmation: 'Czy na pewno chcesz nieodwracalnie usunąć tę wiadomość? Tej operacji nie można cofnąć.'
       edit_button: '=> core.ref.edit'
+      report_button: Zgłoś
       restore_button: '=> core.ref.restore'
+    message_flag_modal:
+      dismiss_button: 'Odrzuć zgłoszenia'
+      edited_text: (edytowana)
+      privacy_text: 'Nie możesz otworzyć tej konwersacji. Poniżej znajdują się wiadomości, które zgłaszający zdecydowali się udostępnić, w takiej postaci, w jakiej widzieli je w chwili zgłoszenia.'
+      reported_by_text: 'Zgłoszona przez {username} {time}'
+      reported_by_with_reason_text: 'Zgłoszona przez {username} {time}. Powód: {reason}'
+      reported_label: Zgłoszona
+      show_copy_button: 'Pokaż, co udostępniono ({count, plural, one {# wiadomość} few {# wiadomości} many {# wiadomości} other {# wiadomości}})'
+      title: 'Zgłoszona wiadomość'
+    message_flags:
+      empty_text: 'Brak zgłoszonych wiadomości'
+      item_text: '{username} w prywatnej konwersacji'
+      load_more_button: '=> core.ref.load_more'
+      title: 'Zgłoszone wiadomości'
     messages_page:
       cannot_send_message_button: 'Nie można wysłać wiadomości'
       empty_text: 'Brak nowych wiadomości'
@@ -136,6 +155,7 @@ flarum-messages:
         subtitle: 'Twoje prywatne rozmowy z innymi użytkownikami'
         title: Wiadomości
       mark_all_as_read_tooltip: 'Oznacz wszystkie jako odczytane'
+      no_dialog_text: 'Wybierz konwersację, aby ją przeczytać'
       refresh_tooltip: Odśwież
       send_message_button: 'Wyślij wiadomość'
       stream:
@@ -167,6 +187,18 @@ flarum-messages:
       name_label: Nazwa
       submit_button: Zapisz
       title: 'Zmień nazwę konwersacji'
+    report_message:
+      confirmation_message: 'Dziękujemy za zgłoszenie tej wiadomości. Nasi moderatorzy się nią zajmą.'
+      dismiss_button: '=> core.ref.okay'
+      include_context_help: 'Moderatorzy zobaczą także do {count} wiadomości przed tą wiadomością i po niej, ale nigdy nie zobaczą reszty konwersacji.'
+      include_context_label: 'Udostępnij sąsiednie wiadomości'
+      message_only_help: 'Moderatorzy zobaczą tylko tę wiadomość. Nie mogą otworzyć konwersacji.'
+      reason_inappropriate_text: 'Ta wiadomość jest agresywna, obraźliwa lub narusza nasz <a>regulamin społeczności</a>.'
+      reason_inappropriate_text_no_guidelines: 'Ta wiadomość zawiera treści agresywne lub obraźliwe.'
+      reason_other_placeholder: 'Opisz moderatorom, na czym polega problem'
+      reason_spam_text: 'Ta wiadomość to reklama.'
+      submit_button: 'Zgłoś wiadomość'
+      title: 'Zgłoś wiadomość'
     search_source:
       conversation_with: 'Konwersacja z użytkownikiem {username}'
       heading: Wiadomości
@@ -183,6 +215,8 @@ flarum-messages:
   lib:
     add_yourself_message: 'Nie możesz dodać siebie do konwersacji.'
     cannot_bring_back_message: 'Tylko osoba, która rozpoczęła konwersację, lub moderator może ponownie dodać kogoś, kto ją opuścił lub został z niej usunięty.'
+    cannot_remove_administrator_message: 'Tylko moderator może usuwać administratorów z konwersacji.'
+    cannot_remove_member_message: 'Tylko moderator może wprowadzić tę zmianę w składzie uczestników konwersacji.'
     dialog:
       group_title: '{names}{others, plural, =0 {} other { +#}}'
       private_group_title: 'Prywatna konwersacja'

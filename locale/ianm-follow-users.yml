@@ -24,6 +24,9 @@ ianm-follow-users:
       view_followed_users_label: 'Wyświetlanie użytkowników obserwowanych przez innych'
     settings:
       button-on-profile-label: 'Pokaż przycisk do obserwowania bezpośrednio w nagłówku profilu użytkownika'
+      quick-follow-help: 'Po ustawieniu tej opcji kliknięcie „Obserwuj” przy osobie, której użytkownik jeszcze nie obserwuje, od razu rozpoczyna obserwowanie na wybranym poziomie, bez pytania. Poziom można później zmienić.'
+      quick-follow-label: 'Szybkie obserwowanie'
+      quick-follow-off: 'Wyłączone (pytaj o typ obserwowania)'
       stats-on-profile-label: 'Wyświetl liczbę obserwujących i obserwowanych w profilu użytkownika'
   email:
     new_discussion_by_user:
@@ -76,6 +79,10 @@ ianm-follow-users:
     profile_page:
       no_followers: 'Wygląda na to, że nie masz jeszcze obserwujących.'
       no_following: 'Wygląda na to, że nikogo jeszcze nie obserwujesz.'
+    quick_follow:
+      change_button: '=> ianm-follow-users.lib.change_follow_type'
+      followed_follow_message: 'Obserwujesz teraz nowe dyskusje użytkownika {username}.'
+      followed_lurk_message: 'Obserwujesz teraz całą aktywność użytkownika {username}.'
     settings:
       block_follow: 'Nie pozwól innym na obserwowanie mnie'
       notify_new_discussion_label: 'Obserwowany użytkownik rozpoczął dyskusję'

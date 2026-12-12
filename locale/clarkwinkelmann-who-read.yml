@@ -43,3 +43,8 @@ clarkwinkelmann-who-read:
       last-read-at: '{username} odczytał {ago}'
       last-read-at-behind: '{username} ostatnio odczytał {ago} i ma zaległości'
       last-read-at-up-to-date: '{username} odczytał ostatni post {ago}'
+  lib:
+    gambits:
+      discussions:
+        readbyeveryone:
+          key: odczytana-przez-wszystkich
