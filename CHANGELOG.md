@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.18 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
+
+
+All changes: [2.0.17...2.0.18](https://github.com/flarum-lang/polish/compare/2.0.17...2.0.18).
+
+
 2.0.17 (2026-12-12)
 -------------------
 
