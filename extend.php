@@ -1,12 +1,10 @@
 <?php
 
 /*
- * This file is part of the flarum-lang-polish.
+ * This file is part of flarum-lang/polish.
  *
- * Copyright (c) 2019 Robert Korulczyk <robert@korulczyk.pl>
- *
- * This source file is subject to the MIT license that is bundled
- * with this source code in the file LICENSE.
+ * For detailed copyright and license information, please view the
+ * LICENSE file that was distributed with this source code.
  */
 
 return [
