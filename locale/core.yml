@@ -851,6 +851,7 @@ core:
       token_item_title: '{title} – {token}'
       token_revoked: 'Token został unieważniony.'
       token_title_placeholder: '-'
+      unknown_device: 'Nieznane urządzenie'
     settings:
       account_heading: Konto
       change_email_button: '=> core.ref.change_email'
@@ -1257,3 +1258,5 @@ core:
       return_to_forum: 'Wróć do {forumTitle}'
       success_message: 'Powiadomienia typu „{type}” z forum {forumTitle} zostały wyłączone. Jeśli zechcesz znów je otrzymywać, [zmień ustawienia]({settingsLink}).'
       title: 'Potwierdź rezygnację z powiadomień'
+    unsubscribe_email_error:
+      title: 'Nieprawidłowy link do rezygnacji z powiadomień'

@@ -68,6 +68,8 @@ flarum-mentions:
       notify_group_mentioned_label: 'Ktoś wspomniał w poście grupę, której jestem członkiem'
       notify_post_mentioned_label: 'Ktoś odpowiedział na mój post'
       notify_user_mentioned_label: 'Ktoś wspomniał o mnie w poście'
+    tag_mention:
+      unavailable_text: '[niedostępny]'
     user:
       mentions_link: Wzmianki
   lib:

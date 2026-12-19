@@ -103,6 +103,7 @@ flarum-gdpr:
     delete_user:
       delete_button: Usuń
       modal_delete_button: 'Usuń przy użyciu domyślnego działania'
+      no_method_enabled: 'Nie włączono żadnej metody usuwania konta.'
       text: "Czy na pewno chcesz usunąć konto {username}?\n\nTa akcja jest nieodwracalna.\n"
       title: 'Usuń konto {username}'
     erasure_request_confirmed: 'Wniosek o usunięcie konta został potwierdzony. Działanie zostanie podjęte w ciągu 30 dni, zgodnie z wymogami RODO.'
@@ -116,11 +117,14 @@ flarum-gdpr:
       export-ready: 'Twój eksport danych dla {username} jest teraz gotowy do pobrania.'
     process_erasure:
       anonymization_button: 'Anonimizuj użytkownika'
+      auto_processing_failed: 'Automatyczne przetwarzanie nie powiodło się mimo wielu prób i wymaga ręcznej interwencji.'
       comments_label: 'Komentarze (opcjonalne)'
       confirm: 'Czy na pewno chcesz usunąć konto {name} w trybie {mode}?'
       confirmed_at: 'Potwierdzono: {date}'
       deletion_button: 'Usuń użytkownika'
       eligible_at: 'Automatyczne przetworzenie: {date}'
+      kept_anonymization: '{username} wybrał anonimizację użytkownika, ale operacja się nie powiodła. Automatyczne przetwarzanie ponownie użyje tej metody.'
+      kept_deletion: '{username} wybrał usunięcie użytkownika, ale operacja się nie powiodła. Automatyczne przetwarzanie ponownie użyje tej metody.'
       requested_at: 'Złożono: {date}'
       text: '{name} zażądał usunięcia konta.'
       title: 'Przetwarzanie żądania usunięcia'
@@ -132,6 +136,7 @@ flarum-gdpr:
       request_button: 'Złóż wniosek o usunięcie'
       status:
         awaiting_user_confirmation: "Powinieneś otrzymać e-mail, aby potwierdzić chęć usunięcia konta.\n"
+        processing: "Twój wniosek o usunięcie konta jest obecnie rozpatrywany.\n"
         user_confirmed: "Potwierdzono chęć usunięcia konta. Działanie zostanie podjęte w ciągu 30 dni, zgodnie z wymogami RODO.\n"
       text: 'Po otrzymaniu i potwierdzeniu administrator przejrzy Twój wniosek w ciągu 30 dni, zgodnie z wymogami RODO.'
       title: 'Złóż wniosek o usunięcie konta'

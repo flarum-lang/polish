@@ -22,7 +22,7 @@ fof-upload:
       mime_order: "Reguły są sprawdzane od góry do dołu, a używana jest pierwsza pasująca. Bardziej szczegółowe reguły umieść więc nad ogólnymi.\n"
       mime_types: "Określ, jakie pliki użytkownicy mogą przesyłać, gdzie mają być przechowywane i w jaki sposób będą wyświetlane w postach.\n"
       resize: "Wybierz czy chcesz przeskalować obrazy zanim zostaną przesłane. Możesz wybrać maksymalną szerokość i wysokość w pikselach. Proces zmiany rozmiaru zachowa proporcje obrazu.\n"
-      s3_acl: "Stosowane do każdego przesłanego obiektu. Pozostaw puste, aby użyć domyślnego ustawienia dostawcy (zwykle private).\nUżyj <code>public-read</code>, jeśli pliki mają być dostępne do odczytu bezpośrednio z bucketu.\n"
+      s3_acl: "Wysyłane z każdym przesłanym obiektem. Pozostaw puste, aby nie wysyłać żadnej wartości – zastosowane zostanie domyślne ustawienie dostawcy lub bucketu (zwykle private).\nPozostaw puste dla bucketów Amazon S3 z wyłączonymi listami ACL – to ustawienie domyślne od kwietnia 2023.\nUżyj <code>public-read</code>, jeśli pliki mają być dostępne do odczytu bezpośrednio z bucketu.\n"
       s3_acl_unsupported: "{provider} nie obsługuje ACL. Dostęp publiczny skonfiguruj bezpośrednio w panelu dostawcy.\n"
       s3_compatible_storage: "Poniższe ustawienia są wymagane jedynie, gdy korzystasz z usługi kompatybilnej z S3. Jeśli korzystasz z AWS, możesz pozostawić je puste.\n"
       s3_endpoint: "Adres URL API S3 dostawcy – nie publiczny adres URL bucketu. W przypadku Amazon S3 nie trzeba go podawać.\n"
@@ -218,6 +218,7 @@ fof-upload:
       no_files_made_it_to_upload: 'Prosimy o przesyłanie plików nie większych niż {max} kb.'
       no_upload_tmp_folder: 'Brak folderu tmp do przesyłania plików.'
       partial_upload: 'Częściowe przesłanie.'
+      storage_failed: 'Nie udało się zapisać pliku w magazynie. Spróbuj ponownie, a jeśli problem się powtórzy, skontaktuj się z administratorem.'
       unsupported_type: 'Adapter przesyłania nie obsługuje podanego typu MIME: {mime}.'
       upload_blocked_by_php_extension: 'Rozszerzenie php zablokowało przesyłanie.'
   forum:

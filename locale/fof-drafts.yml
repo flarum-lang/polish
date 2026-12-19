@@ -12,7 +12,9 @@ fof-default-user-preferences:
   admin:
     settings:
       draftAutosaveEnable: 'Domyślnie włączaj automatyczny zapis szkiców'
+      draftAutosaveEnable-help: 'Po włączeniu tej opcji szkice nowych użytkowników są automatycznie zapisywane podczas pisania. Użytkownicy mogą to zmienić w swoich ustawieniach.'
       draftAutosaveInterval: 'Domyślny interwał automatycznego zapisywania (w sekundach)'
+      draftAutosaveInterval-help: 'Jak często (w sekundach) szkic nowego użytkownika jest zapisywany, gdy automatyczny zapis jest włączony. Użytkownicy mogą to zmienić w swoich ustawieniach.'
 fof-drafts:
   admin:
     permissions:
@@ -25,13 +27,21 @@ fof-drafts:
       title: 'Ustawienia szkiców'
   api:
     empty_draft_message: 'W tym szkicu nie ma jeszcze nic do zapisania.'
+    scheduled_in_past_error: 'Nie można zaplanować publikacji szkicu w przeszłości.'
   console:
+    cannot_reply_error: 'Pominięto szkic: nie możesz już odpowiadać w tej dyskusji.'
+    cannot_schedule_error: 'Pominięto szkic: nie masz już uprawnień do planowania publikacji szkiców.'
+    cannot_start_discussion_error: 'Pominięto szkic: nie masz uprawnień do rozpoczynania dyskusji.'
     no_title_error: 'Pominięto szkic: brakuje tytułu dyskusji.'
+    not_found_error: 'Pominięto szkic: coś, do czego się odwołuje (np. tag), już nie istnieje.'
+    permission_denied_error: 'Pominięto szkic: nie masz uprawnień do jego opublikowania.'
+    publish_failed_error: 'Pominięto szkic: nie udało się go opublikować.'
     scheduled_drafts_disabled: 'Planowanie publikacji szkiców jest obecnie wyłączone.'
   forum:
     composer:
       discard_empty_draft_alert: 'Porzucić pusty szkic?'
       exit_alert: 'Porzucić zmiany w tym szkicu?'
+      keep_empty_draft_button: 'Zachowaj szkic'
       saved: Zapisano!
       saving: Zapisywanie…
       title: 'Zapisz szkic'
@@ -46,14 +56,20 @@ fof-drafts:
       scheduled_icon_tooltip_formatter: 'LL [o] LT'
       title: Szkice
       tooltip: '=> fof-drafts.forum.dropdown.title'
+    reply_draft_preview:
+      cannot_reply: 'Nie możesz już odpowiadać w tej dyskusji. Nadal możesz skopiować swój szkic poniżej.'
+      content_label: 'Treść szkicu'
+      discussion_unavailable: 'Pierwotna dyskusja jest niedostępna. Nadal możesz skopiować swój szkic poniżej.'
+      title: 'Zapisana odpowiedź'
     schedule_draft_modal:
       no_title_error: 'Przed zaplanowaniem należy podać tytuł dyskusji.'
       reschedule_button: 'Zaktualizuj zaplanowaną publikację'
+      reschedule_hint: 'Zaplanuj publikację ponownie, aby spróbować jeszcze raz.'
       schedule_button: 'Zaplanuj publikację'
       schedule_time_preview: 'Ten szkic zostanie automatycznie opublikowany <b>{datetime}</b>.'
       schedule_time_preview_formatter: 'LL [o] LT'
       schedule_time_preview_invalid: 'Nieprawidłowa data'
-      scheduled_error: 'Zaplanowanie publikacji szkicu nie powiodło się: {error}.'
+      scheduled_error: 'Zaplanowanie publikacji szkicu nie powiodło się: {error}'
       scheduled_text: 'Zaplanowano publikację na {datetime}.'
       text: 'Zaplanuj automatyczną publikację szkicu w określonym czasie.'
       title: '=> fof-drafts.ref.schedule_draft'

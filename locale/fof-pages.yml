@@ -48,6 +48,8 @@ fof-pages:
       load_error: 'Nie udało się wczytać strony.'
       retry_button: '=> fof-pages.ref.retry'
       unloaded_label: 'Strona {id}'
+  api:
+    search_too_long_message: 'Wyszukiwana fraza jest za długa.'
   ref:
     content: Treść
     create_page: 'Stwórz stronę'

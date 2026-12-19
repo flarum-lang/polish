@@ -123,6 +123,7 @@ flarum-audit:
       setting_changed: 'Zmieniono ustawienie {key}'
       setting_changed_with_values: 'Zmieniono ustawienie {key} z {old_value} na {new_value}'
       settings_reset: 'Zresetowano ustawienia {keys} rozszerzenia {extension}'
+      unknownPostUser: nieznanego
       user:
         activated: 'Ręcznie aktywowano konto użytkownika {username}'
         activated_with_email: 'Aktywowano konto użytkownika {username} przez link potwierdzający'
