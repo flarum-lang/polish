@@ -2,6 +2,44 @@ CHANGELOG
 =========
 
 
+2.0.18 (2026-12-20)
+-------------------
+
+**General changes**:
+
+* Updated Flarum core translations (2 added).
+* Updated validation translations (1 added).
+
+
+**Added support for new extensions**:
+
+* [`fof/pinned-posts`](https://github.com/FriendsOfFlarum/pinned-posts) (100% complete)
+* [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
+* [`kbexit/wiki`](https://linkrobins.com/Karl/flarum-wiki.git) (94% complete)
+
+
+**Updated translations for extensions**:
+
+* [`flarum/audit`](https://github.com/flarum/audit) (1 added, 100% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (31 added, 64 changed, 100% complete)
+* [`flarum/flags`](https://github.com/flarum/flags) (1 added, 100% complete)
+* [`flarum/gdpr`](https://github.com/flarum/gdpr) (5 added, 100% complete)
+* [`flarum/mentions`](https://github.com/flarum/mentions) (1 added, 100% complete)
+* [`fof/blog`](https://github.com/FriendsOfFlarum/blog) (1 added, 100% complete)
+* [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) (1 added, 100% complete)
+* [`fof/drafts`](https://github.com/FriendsOfFlarum/drafts) (15 added, 1 changed, 100% complete)
+* [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) (6 added, 100% complete)
+* [`fof/online-users-widget`](https://github.com/FriendsOfFlarum/online-users-widget) (1 added, 100% complete)
+* [`fof/pages`](https://github.com/FriendsOfFlarum/pages) (1 added, 100% complete)
+* [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (2 changed, 100% complete)
+* [`fof/upload`](https://github.com/FriendsOfFlarum/upload) (1 added, 1 changed, 100% complete)
+* [`ianm/html-head`](https://github.com/imorland/html-head) (9 added, 5 changed, 100% complete)
+* [`ianm/twofactor`](https://github.com/imorland/flarum-ext-twofactor) (51 added, 2 changed, 100% complete)
+
+
+All changes: [2.0.17...2.0.18](https://github.com/flarum-lang/polish/compare/2.0.17...2.0.18).
+
+
 2.0.17 (2026-12-12)
 -------------------
 
