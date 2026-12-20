@@ -15,6 +15,7 @@ CHANGELOG
 
 * [`fof/pinned-posts`](https://github.com/FriendsOfFlarum/pinned-posts) (100% complete)
 * [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
+* [`kbexit/wiki`](https://linkrobins.com/Karl/flarum-wiki.git) (94% complete)
 
 
 **Updated translations for extensions**:
