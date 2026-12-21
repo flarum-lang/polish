@@ -29,8 +29,8 @@ flarum-gdpr:
   lib:
     data:
       messages:
-        anonymize_description: 'Adresy, z których wysłano Twoje prywatne wiadomości, zostaną usunięte. Same wiadomości pozostaną.'
-        delete_description: 'Twoje prywatne wiadomości zostaną usunięte.'
+        anonymize_description: 'Adresy, z których wysłano Twoje prywatne wiadomości, oraz postęp czytania poszczególnych konwersacji zostaną usunięte. Same wiadomości pozostaną.'
+        delete_description: 'Twoje prywatne wiadomości zostaną usunięte wraz z ich kopiami w zgłoszeniach dla moderatorów.'
         export_description: 'Twoje prywatne wiadomości wraz z informacją, kiedy i z jakiego adresu zostały wysłane.'
 flarum-messages:
   admin:
@@ -127,8 +127,8 @@ flarum-messages:
         read_tooltip: Odczytana
         sent_tooltip: Wysłana
     message_controls:
-      delete_button: Usuń
-      delete_confirmation: 'Czy na pewno chcesz usunąć tę wiadomość? Tej operacji nie można cofnąć.'
+      delete_button: '=> core.ref.delete'
+      delete_confirmation: 'Czy na pewno chcesz usunąć tę wiadomość? Będzie można ją przywrócić.'
       delete_forever_button: '=> core.ref.delete_forever'
       delete_forever_confirmation: 'Czy na pewno chcesz nieodwracalnie usunąć tę wiadomość? Tej operacji nie można cofnąć.'
       edit_button: '=> core.ref.edit'

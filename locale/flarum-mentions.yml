@@ -19,7 +19,7 @@ flarum-mentions:
         label: 'Format wzmianek'
     settings:
       allow_username_format_label: 'Pozwól na wspominanie używając nazwy użytkownika (@login)'
-      allow_username_format_text: "Obecny format wspominania o użytkownikach to @\"Nazwa Wyświetlana\"#ID.\nTo ustawienie pozwala korzystać ze starego formatu (@login), zostanie on jednak przekonwertowany na nowy format podczas zapisywania.\n"
+      allow_username_format_text: "Obecny format wspominania o użytkownikach to @\"Nazwa Wyświetlana\"#ID.\nTo ustawienie pozwala korzystać ze starego formatu (@login), zostanie on jednak przekonwertowany na nowy format podczas zapisywania.\nWybranie podpowiedzi zawsze wstawia obecny format.\n"
   email:
     group_mentioned:
       html:
@@ -44,7 +44,7 @@ flarum-mentions:
       mention_tooltip: 'Wspomnij użytkownika, grupę lub post'
       reply_to_post_text: 'Odpowiedz na #{number}'
     group_mention:
-      deleted_text: '[usunięta grupa]'
+      deleted_text: '[grupa niedostępna]'
     mentioned_by:
       load_more_button: '=> core.ref.load_more'
       title: 'Odpowiedzi do tego posta'

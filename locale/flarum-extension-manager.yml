@@ -10,10 +10,10 @@ flarum-extension-manager:
       remove: Usuń
       save: Zapisz
     auth_config:
-      add_label: 'Nowa metoda uwierzytelniania'
+      add_label: 'Dodaj dane uwierzytelniające'
       add_modal:
         host_label: Host
-        host_placeholder: 'przykład: bearer.flarum.org'
+        host_placeholder: github.com
         secret_placeholder: 'token lub hasło'
         submit_button: Zapisz
         token_label: Token
@@ -24,7 +24,7 @@ flarum-extension-manager:
       create_gitlab_token: 'Utwórz token dostępu GitLab'
       delete_confirmation: 'Czy na pewno chcesz usunąć tę metodę uwierzytelniania?'
       delete_label: 'Usuń metodę uwierzytelniania'
-      edit_label: 'Edytuj metodę uwierzytelniania'
+      edit_label: Zastąp
       fields:
         host: Host
         password: Hasło
@@ -33,14 +33,14 @@ flarum-extension-manager:
       github_token_note: 'Composer na {forum}'
       help: 'Dla prywatnych repozytoriów i płatnych sklepów z rozszerzeniami. Przechowywane w pliku auth.json, który odczytuje Composer i który znajduje się poza katalogiem publicznym witryny.'
       hide: Ukryj
-      no_auth_methods_configured: 'Nie skonfigurowano żadnych metod uwierzytelniania. Jest to opcjonalna, zaawansowana funkcja, która pozwala instalować pakiety z prywatnych repozytoriów.'
+      no_auth_methods_configured: 'Brak zapisanych danych. Pobieranie z prywatnych i płatnych repozytoriów się nie powiedzie.'
       remove_button_label: 'Usuń metodę uwierzytelniania'
       remove_host_label: 'Usuń {name}'
       remove_q: 'Usunąć?'
       show: Pokaż
       stat: '{count, plural, one {host z danymi logowania} few {hosty z danymi logowania} many {hostów z danymi logowania} other {hosta z danymi logowania}}'
       submit_button: 'Zapisz dane uwierzytelniające'
-      title: 'Metody uwierzytelniania'
+      title: 'Dane uwierzytelniające'
       token_stored: 'token zapisany'
       type_help:
         bearer: 'Sklepy z rozszerzeniami, które udostępniają token API'
@@ -48,8 +48,8 @@ flarum-extension-manager:
         gitlab-token: 'GitLab.com lub własny GitLab'
         http-basic: 'Private Packagist i starsze repozytoria'
       types:
-        bearer: 'HTTP Bearer'
-        github-oauth: 'GitHub OAuth'
+        bearer: 'Token Bearer'
+        github-oauth: 'Token GitHub'
         gitlab-oauth: 'GitLab OAuth'
         gitlab-token: 'Token GitLab'
         http-basic: 'Nazwa użytkownika i hasło'
@@ -62,8 +62,8 @@ flarum-extension-manager:
       delete_repository_label: 'Usuń repozytorium'
       edit_repository_label: 'Edytuj repozytorium'
       minimum_stability:
-        help: 'Rodzaj pakietów, które mogą zostać zainstalowane. Nie zmieniaj tego ustawienia, jeśli nie wiesz, co robisz.'
-        label: 'Minimalna stabilność'
+        help: 'Composer odrzuca wszystko, co jest mniej dopracowane. Gdy to ustawienie jest zbyt restrykcyjne, Composer zgłasza błąd, że pakietu „could not be found in any version”, co brzmi tak, jakby pakiet nie istniał, a nie jakby ustawienie było nieprawidłowe.'
+        label: 'Jak dopracowane muszą być wydania'
         means:
           alpha: 'Również wersje alfa – wczesny kod, który zapewne jeszcze się zmieni.'
           beta: 'Również wersje beta. Wiele rozszerzeń dla Flarum 2 jest wciąż publikowanych jako wersje beta lub RC, więc to zwykle najlepszy wybór.'
@@ -74,8 +74,8 @@ flarum-extension-manager:
           alpha: Alfa
           beta: Beta
           dev: Deweloperska
-          rc: 'Release Candidate'
-          stable: 'Stabilna (zalecana)'
+          rc: RC
+          stable: Stabilna
         prefer_stable: 'Mimo to preferuj stabilne wydanie, jeśli istnieje'
         prefer_stable_help: 'Gdy rozszerzenie ma zarówno działające wydanie beta, jak i finalne, wybierane jest wydanie finalne.'
         recommended: zalecane
@@ -94,8 +94,8 @@ flarum-extension-manager:
           url: URL
         duplicate: 'To repozytorium jest już na liście.'
         filter: 'Filtruj repozytoria'
-        help: "Dodaj kolejne repozytoria, z których można instalować pakiety. Jest to zaawansowana funkcja – nie dodawaj repozytoriów, którym nie ufasz, ponieważ mogą zostać wykorzystane do uruchomienia złośliwego kodu na Twoim serwerze.\n"
-        label: Repozytoria
+        help: 'Rozszerzenia, których nie ma w serwisie Packagist – z Twoich prywatnych repozytoriów lub z płatnych sklepów z rozszerzeniami – trzeba dodać tutaj, zanim Composer będzie mógł je znaleźć.'
+        label: 'Gdzie Composer szuka pakietów'
         no_match: 'Żadne repozytorium nie pasuje do „{query}”.'
         none: 'Tylko Packagist. Nie można instalować pakietów prywatnych ani płatnych.'
         open: 'Otwórz w nowej karcie'
@@ -111,11 +111,11 @@ flarum-extension-manager:
           vcs: 'GitHub, GitLab, Bitbucket lub dowolny serwer Git'
         types:
           artifact: 'Katalog z archiwami pakietów'
-          composer: composer
-          path: path
-          vcs: vcs
+          composer: 'Repozytorium Composera'
+          path: 'Katalog na tym serwerze'
+          vcs: 'Repozytorium Git'
         will_add: 'Dodaje {name} z {where}.'
-      title: Composer
+      title: Źródła
     exceptions:
       composer_command_failure: 'Nie udało się wykonać polecenia. Sprawdź logi Composera w katalogu storage/logs/composer.'
       extension_already_installed: 'Rozszerzenie jest już zainstalowane.'
@@ -126,11 +126,11 @@ flarum-extension-manager:
         extension_not_found: 'Rozszerzenie nie zostało znalezione lub nie istnieje.'
         extensions_incompatible_with_new_major: "Niektóre zainstalowane rozszerzenia nie są zgodne z najnowszą wersją główną. Poczekaj, aż autorzy zaktualizują je do zgodnej wersji, albo usuń je przed kontynuowaniem.\n"
     extensions:
-      already_installed: 'To rozszerzenie jest już zainstalowane'
+      already_installed: zainstalowane
       check_why_it_failed_updating: 'Pokaż, dlaczego nie zaktualizowano do najnowszej wersji.'
       disabled: wyłączone
       enabled: włączone
-      install: 'Zainstaluj nowe rozszerzenie'
+      install: Zainstaluj
       install_help: "Wpisz nazwę pakietu rozszerzenia, aby kontynuować. Możesz określić <semantic_link>wersję semantyczną</semantic_link> w formacie <code>vendor/package-name:version</code>. Odwiedź {link}, aby przeglądać dostępne pakiety.\n"
       learn_more: 'Dowiedz się więcej'
       library: 'Pakiet Composera'
@@ -139,7 +139,7 @@ flarum-extension-manager:
       path_install: 'lokalna kopia robocza'
       path_install_why: 'To rozszerzenie jest dowiązaniem symbolicznym do katalogu na tym serwerze, więc prawdopodobnie właśnie nad nim pracujesz. Menedżer rozszerzeń go nie zastąpi – zaktualizuj je za pomocą gita.'
       proceed: Kontynuuj
-      remove: Odinstaluj
+      remove: Usuń
       remove_confirm: 'Czy na pewno chcesz usunąć pliki rozszerzenia {name} z tego serwera? Tylko tyle zrobiłby Composer. Stare pliki zostaną zachowane, więc można to wycofać. Tabele w bazie danych i ustawienia rozszerzenia pozostaną bez zmian – usuwa je przycisk „Wyczyść” w samym Flarum. Jeśli nie zamierzasz wracać do tego rozszerzenia, warto najpierw go użyć.'
       remove_files: 'Usuń pliki'
       repin_confirm: 'To forum wymaga dokładnej wersji {count, plural, one {# rozszerzenia} other {# rozszerzeń}}, więc nie można zainstalować nowszej, dopóki to wymaganie się nie zmieni. Jeśli kontynuujesz, plik composer.json zostanie zaktualizowany tak, aby wymagał nowej wersji, zanim cokolwiek zostanie pobrane. Wycofanie aktualizacji przywróci również poprzednie wymaganie.'
@@ -296,12 +296,12 @@ flarum-extension-manager:
           prerelease: '{version} – wersja przedpremierowa'
           unknown: 'nie udało się sprawdzić'
         description: 'Dodawaj do swojego forum Flarum nowe funkcje i integracje za pomocą rozszerzeń.'
-        empty_results: 'Wygląda na to, że nie ma dostępnych rozszerzeń.'
+        empty_results: 'Packagist nic nie zwrócił. To nietypowe – być może serwis ma chwilowe problemy.'
         extension:
           abandoned_for: 'Nie jest już rozwijane: zamiast niego użyj {replacement}.'
           abandoned_why: 'Według autora lub listy porzuconych rozszerzeń Flarum to rozszerzenie nie jest już rozwijane. Może nadal działać.'
           badges:
-            abandoned: Porzucone
+            abandoned: porzucone
             flarum: Flarum
             fof: 'Friends Of Flarum'
           downloads: '{count, plural, one {{formattedCount} pobranie} few {{formattedCount} pobrania} many {{formattedCount} pobrań} other {{formattedCount} pobrania}}'
@@ -315,10 +315,10 @@ flarum-extension-manager:
         loading_more: Wczytywanie…
         no_match: 'Nic w serwisie Packagist nie pasuje do „{query}”.'
         open_packagist: '{name} w serwisie Packagist'
-        search: Szukaj…
+        search: 'Szukaj rozszerzenia Flarum w serwisie Packagist'
         search_button: Szukaj
         searching: Wyszukiwanie…
-        server_error: 'Usługa jest obecnie niedostępna, spróbuj ponownie później.'
+        server_error: 'Nie udało się wykonać wyszukiwania. Packagist może być nieosiągalny z tego serwera.'
         show_more: 'Pokaż więcej'
         sort:
           top: 'Najczęściej pobierane'
@@ -330,7 +330,7 @@ flarum-extension-manager:
           languages: Języki
           themes: Motywy
           widgets: Widżety
-        title: Rozszerzenia
+        title: 'Znajdź rozszerzenia'
       installed:
         title: 'Zainstalowane ({count})'
       queue:
@@ -344,12 +344,12 @@ flarum-extension-manager:
         flarum: Flarum
         migrations: 'Zmieniono bazę danych ({count, plural, one {# zmiana} few {# zmiany} many {# zmian} other {# zmiany}}).'
         new_version: '{version} (nowe)'
-        none: 'Nie ma jeszcze żadnych zadań.'
+        none: 'Na tym forum nie zaktualizowano, nie zainstalowano ani nie usunięto jeszcze niczego za pomocą menedżera rozszerzeń.'
         nothing: 'Nic się nie zmieniło'
         operations:
-          extension_install: 'Instalacja rozszerzenia'
-          extension_remove: 'Usunięcie rozszerzenia'
-          extension_update: 'Aktualizacja rozszerzenia'
+          extension_install: Zainstalowano
+          extension_remove: Usunięto
+          extension_update: Zaktualizowano
           update_check: 'Sprawdzenie aktualizacji'
           update_global: 'Aktualizacja wszystkich pakietów'
           update_major: 'Aktualizacja do nowej wersji głównej'
@@ -363,13 +363,13 @@ flarum-extension-manager:
         refresh: 'Odśwież listę zadań'
         removed_version: '{version} (usunięte)'
         statuses:
-          failure: Niepowodzenie
+          failure: Zatrzymano
           pending: Oczekuje
           rolled_back: Wycofano
           running: 'W toku'
           success: Sukces
         task_just_started: 'Zadanie właśnie się rozpoczęło'
-        title: Kolejka
+        title: 'Ostatnie aktualizacje'
       settings:
         description: 'Skonfiguruj menedżer rozszerzeń i sprawdź operacje w kolejce.'
         title: 'Opcje i kolejka'
@@ -443,14 +443,14 @@ flarum-extension-manager:
         update_to: 'Aktualizuj Flarum do wersji {version}'
         updating_too: '{count, plural, one {# rozszerzenie zostanie zaktualizowane w tym samym czasie, ponieważ jego obecna wersja nie obsługuje nowego Flarum.} few {# rozszerzenia zostaną zaktualizowane w tym samym czasie, ponieważ ich obecne wersje nie obsługują nowego Flarum.} many {# rozszerzeń zostanie zaktualizowanych w tym samym czasie, ponieważ ich obecne wersje nie obsługują nowego Flarum.} other {# rozszerzenia zostanie zaktualizowane w tym samym czasie, ponieważ ich obecne wersje nie obsługują nowego Flarum.}}'
       core_newer: 'Samo Flarum ma nowszą wersję.'
-      flarum: 'Rdzeń Flarum'
+      flarum: 'Samo Flarum'
       global_update_successful: 'Wszystkie pakiety zostały zaktualizowane.'
       last_update_checked_at: 'Ostatnie sprawdzenie aktualizacji: '
       run_global_update: 'Zaktualizuj wszystko'
       some_newer: '{count, plural, one {# rozszerzenie ma} few {# rozszerzenia mają} many {# rozszerzeń ma} other {# rozszerzenia ma}} nowszą wersję.'
       some_newer_and_core: '{count, plural, one {# rozszerzenie ma} few {# rozszerzenia mają} many {# rozszerzeń ma} other {# rozszerzenia ma}} nowszą wersję. Samo Flarum również.'
       starting: Uruchamianie…
-      up_to_date: 'Brak oczekujących aktualizacji.'
+      up_to_date: 'Wszystko, co można sprawdzić, jest aktualne.'
       update_all: 'Aktualizuj wszystkie ({count})'
       updater_help: 'Sprawdza, czy są dostępne aktualizacje rozszerzeń i Flarum.'
       updater_title: Aktualizacje

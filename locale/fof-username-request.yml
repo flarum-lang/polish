@@ -15,15 +15,18 @@ flarum-audit:
         nickname_request_approved: 'Zatwierdzono zmianę pseudonimu użytkownika {username} z „{old_nickname}” na „{new_nickname}”'
         nickname_request_rejected: 'Odrzucono prośbę o zmianę pseudonimu użytkownika {username}'
         nickname_requested: 'Zgłoszono prośbę o zmianę pseudonimu użytkownika {username} na „{new_nickname}”'
+        username_history_cleared: 'Wyczyszczono historię nazwy użytkownika {username}'
         username_request_approved: 'Zatwierdzono zmianę nazwy użytkownika {username} z „{old_username}” na „{new_username}”'
         username_request_rejected: 'Odrzucono prośbę o zmianę nazwy użytkownika {username}'
         username_requested: 'Zgłoszono prośbę o zmianę nazwy użytkownika {username} na „{new_username}”'
 fof-username-request:
   admin:
     permissions:
+      clear_history: 'Czyszczenie historii nazwy'
       moderate_requests: 'Zatwierdzanie próśb o zmianę nazwy użytkownika lub pseudonimu'
       request_nickname: 'Wysyłanie próśb o zmianę pseudonimu'
       request_username: 'Wysyłanie próśb o zmianę nazwy użytkownika'
+      view_history: 'Przeglądanie historii nazwy'
   email:
     body:
       approved: "Twoja prośba o zmianę nazwy użytkownika na „{new_username}” została zatwierdzona przez {actor_display_name}.\n\nMożesz teraz zalogować się przy użyciu nowej nazwy użytkownika: {login_url}\n"
@@ -52,6 +55,7 @@ fof-username-request:
         dismiss_button: '=> core.ref.okay'
         submit_button: 'Wyślij prośbę'
         title: 'Poproś o zmianę pseudonimu'
+        unchanged_message: 'To już jest Twój pseudonim. Wpisz nowy, aby poprosić o zmianę.'
       results:
         approved: 'Twoja prośba o zmianę pseudonimu została zatwierdzona'
         dismiss_button: '=> core.ref.okay'
@@ -73,6 +77,8 @@ fof-username-request:
       nickname_request_button: 'Zmień pseudonim'
       username_request_button: 'Zmień nazwę użytkownika'
     user:
+      clear_history_button: 'Wyczyść historię'
+      clear_history_confirmation: 'Czy na pewno chcesz wyczyścić historię nazwy użytkownika {username}? Tej operacji nie można cofnąć.'
       name_history_link: 'Historia nazwy'
     username_modals:
       action:
@@ -93,6 +99,7 @@ fof-username-request:
         dismiss_button: '=> core.ref.okay'
         submit_button: 'Wyślij prośbę'
         title: 'Poproś o zmianę nazwy użytkownika'
+        unchanged_message: 'To już jest Twoja nazwa użytkownika. Wpisz nową, aby poprosić o zmianę.'
       results:
         approved: 'Twoja prośba o zmianę nazwy użytkownika została zatwierdzona'
         dismiss_button: '=> core.ref.okay'

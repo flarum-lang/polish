@@ -60,15 +60,17 @@ fof-reactions:
             Label: 'Konwertuj reakcje na polubienia'
             legend: Polubienia
           warning: 'Ta sama reakcja <strong>nie może</strong> być przekonwertowana na polubienie <strong>oraz</strong> głos pozytywny'
-        react_own_posts_help: 'Po włączeniu tej opcji, w zależności od uprawnień, użytkownicy mogą reagować na swoje własne posty na forum. Wyłącz tę opcję, jeśli chcesz uniknąć reakcji użytkowników na swoje własne posty.'
+        react_own_posts_help: 'Po włączeniu tej opcji, w zależności od uprawnień, użytkownicy mogą reagować na swoje własne posty na forum oraz na swoje wiadomości. Wyłącz tę opcję, jeśli chcesz uniknąć reakcji użytkowników na swoje własne posty.'
         react_own_posts_label: 'Użytkownicy mogą reagować na swoje własne posty'
         save_settings: 'Zapisz ustawienia'
     permissions:
       delete_post_reactions_label: 'Usuwanie reakcji pod postami'
+      react_messages_label: 'Reagowanie na wiadomości'
       react_posts_label: 'Reagowanie na posty'
       see_reactions_label: 'Przeglądanie kto zareagował na dany post'
   forum:
     disabled-reaction: 'Nie możesz użyć tej reakcji w tym momencie, spróbuj odświeżyć stronę'
+    message_notification: '{username} zareagował {reaction} na Twoją wiadomość'
     mod_item: 'Zobacz reakcje'
     modal:
       anonymous_count: '{count, plural, one {# anonimowy użytkownik} few {# anonimowi użytkownicy} many {# anonimowych użytkowników} other {# anonimowego użytkownika}}'
@@ -86,6 +88,7 @@ fof-reactions:
     reacting-own-post: 'Nie możesz zareagować na swój własny post'
     reaction_button_label: 'Zareaguj: {reaction}'
     settings:
+      notify_message_reacted_label: 'Ktoś zareagował na moją wiadomość'
       notify_post_reacted_label: 'Ktoś zareagował na mój post'
     unreact_button_label: 'Usuń reakcję'
     warning: 'Twoja reakcja została przekonwertowana'

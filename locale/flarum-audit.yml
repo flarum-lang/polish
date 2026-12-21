@@ -83,7 +83,7 @@ flarum-audit:
         actor: 'Kto wykonał działanie. Użyj actor:guest dla działań systemowych lub nieuwierzytelnionych.'
         client: 'Sposób wykonania żądania.'
         discussion: 'Działania dotyczące konkretnej dyskusji, według ID.'
-        ip: 'Adres IP, z którego wykonano działanie.'
+        ip: 'Adres IP, z którego wykonano działanie. Akceptuje również fragmenty adresów i zakresy, np. ip:192.168, ip:10.0.0.0/8 lub ip:2a02:390:9e5c:beef::/64.'
         user: 'Użytkownik, którego dotyczyło działanie, według nazwy użytkownika.'
       filtersHint: 'Filtry:'
       fof_ban_ips:

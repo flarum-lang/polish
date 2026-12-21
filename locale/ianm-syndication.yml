@@ -6,6 +6,9 @@ ianm-syndication:
   admin:
     settings:
       entries-count: 'Ile pozycji wyświetlać w kanale?'
+      entry-images:
+        help: 'Dodaje do kanału pierwszy obraz z posta każdej pozycji jako osobne pole (Media RSS oraz link „enclosure” w Atom) – na potrzeby czytników kanałów i narzędzi do automatyzacji, takich jak Zapier czy IFTTT, które wyświetlają lub publikują obraz razem z każdą pozycją.'
+        label: 'Obrazy w pozycjach'
       forum-icons:
         help: 'Wyświetl ikonki w widokach „Wszystkie dyskusje”, „Tagi” oraz „Dyskusje”, aby ułatwić dostęp do kanałów.'
         label: 'Pokaż na forum linki do kanałów Atom/RSS'

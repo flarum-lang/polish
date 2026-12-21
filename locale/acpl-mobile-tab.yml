@@ -33,7 +33,9 @@ acpl-mobile-tab:
       url_help:
         external: 'Pełny adres, razem z <code>https://</code>.'
         internal: 'Część adresu znajdująca się po {baseUrl}, zaczynająca się od ukośnika.'
+    retry_loading: 'Ponów wczytywanie wariantów i elementów'
     scroll_settings:
+      heading: 'Zachowanie podczas przewijania'
       threshold_help: 'Odległość przewinięcia od bieżącej pozycji, po której widoczność zostanie przełączona.'
       threshold_label: 'Próg przewijania (px)'
       toggle_label: 'Przełączaj widoczność podczas przewijania'

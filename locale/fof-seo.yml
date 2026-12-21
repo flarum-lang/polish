@@ -14,7 +14,7 @@ fof-seo:
         review_prompt: 'Czas przejrzeć ustawienia SEO!'
     header:
       health_check: 'Kontrola SEO'
-      search_engines_info: 'Informacje o wyszukiwarkach'
+      search_engines_info: Wyszukiwarki
       seo_settings: 'Ustawienia SEO'
       setup_ssl: 'Skonfiguruj SSL'
       sitemap_info: 'Informacje o mapie witryny'
@@ -70,16 +70,19 @@ fof-seo:
             reason: 'Musisz przejrzeć tę sekcję, aby test został zaliczony.'
           sitemap:
             button: 'Dowiedz się więcej o dodawaniu mapy witryny'
-            label: 'Sprawdza, czy forum ma dostępną mapę witryny'
+            button_enable: 'Otwórz FoF Sitemap'
+            label: 'Sprawdza, czy forum ma mapę witryny i plik robots.txt'
             reason: 'Zdecydowanie zalecamy instalację rozszerzenia FriendsOfFlarum Sitemap!'
+            reason_disabled: 'Rozszerzenie FoF Sitemap jest zainstalowane, ale nie jest włączone. Włącz je, aby udostępnić wyszukiwarkom mapę witryny i plik robots.txt.'
+            reason_missing: 'FoF SEO nie tworzy ich samodzielnie. Zainstaluj <a>FoF Sitemap</a> poleceniem <code>composer require fof/sitemap</code>, a następnie włącz to rozszerzenie w sekcji „Rozszerzenia”.'
           social_media:
             button: 'Zaktualizuj obraz'
             label: 'Ustaw obraz dla mediów społecznościowych'
-            reason: 'Nie ustawiono obrazu dla mediów społecznościowych dla Twojego forum. Zalecamy jego dodanie. Obecnie jako podgląd w mediach społecznościowych zostanie użyty favicon.'
+            reason: 'Nie ustawiono obrazu dla mediów społecznościowych dla Twojego forum. Zalecamy jego dodanie. Bez niego podglądy w mediach społecznościowych będą używać ikony aplikacji forum, jeśli została przesłana, a w przeciwnym razie nie będą zawierały obrazu.'
           ssl:
             button: 'Jak skonfigurować SSL'
-            label: 'Sprawdza, czy witryna ma dostępne bezpieczne połączenie (SSL/TLS)'
-            reason: 'Twoje forum nie wymusza połączenia SSL/TLS, czyli bezpiecznego połączenia z witryną. Większość wyszukiwarek nie zaindeksuje witryny bez bezpiecznego połączenia albo obniży jej pozycję.'
+            label: 'Sprawdza, czy forum korzysta z bezpiecznego połączenia (HTTPS)'
+            reason: 'Adres Twojego forum nie zaczyna się od https://. Wyszukiwarki obniżają pozycję witryn bez bezpiecznego połączenia, a przeglądarki oznaczają je jako niezabezpieczone. U większości dostawców hostingu można dodać bezpłatny certyfikat, np. od <a>Let''s Encrypt</a>, w panelu klienta. Następnie zmień <code>url</code> w pliku config.php forum tak, aby zaczynał się od https://.'
         default_button: 'Zaktualizuj ustawienie'
         legend: 'Aby uzyskać najlepsze wyniki w wyszukiwarkach, upewnij się, że wszystkie testy są zielone.'
         status:
@@ -89,19 +92,25 @@ fof-seo:
           status: Status
           technique: Technika
       search_engines:
+        bing: 'W {link} dodaj swoje forum (możesz je zaimportować z Google Search Console), a następnie zgłoś mapę witryny. Yahoo wyświetla wyniki z Bing, więc obejmuje to również Yahoo.'
         bing_heading: 'Dodaj swoją witrynę do wyników wyszukiwania Bing'
         bing_sitemap: 'Nie zapomnij skonfigurować adresu URL mapy witryny. Po zweryfikowaniu witryny wszystko jest gotowe i Bing zacznie ją indeksować.'
         bing_visit: 'Jeśli chcesz dodać swoją witrynę do wyników wyszukiwania Bing, odwiedź {link} i wykonaj podane kroki. Nie wszystkie pola są wymagane.'
-        confirm_button: Przeczytałem
+        confirm_button: 'Zgłosiłem swoje forum'
+        google: 'W {link} dodaj swoje forum jako usługę i potwierdź, że jesteś jego właścicielem, a następnie zgłoś mapę witryny na stronie <b>Mapy witryn</b>.'
         google_heading: 'Dodaj swoją witrynę do wyników wyszukiwania Google'
         google_sitemap: 'Po zakończeniu rejestracji w Google Search Console przejdź do strony <b>Mapy witryn</b>. Prześlij do Google swój plik <b>sitemap.xml</b>. Upewnij się, że Google może odczytać mapę witryny i będzie mógł robić to także w przyszłości.'
         google_visit: 'Jeśli chcesz dodać swoją witrynę do wyników wyszukiwania Google, odwiedź {link}. Musisz dodać witrynę i potwierdzić, że jesteś właścicielem powiązanej domeny.'
         google_www: 'Podczas wpisywania domeny musisz zdecydować: czy chcesz używać subdomeny „www” w wynikach wyszukiwania? Tego wyboru <strong>nie można</strong> później zmienić. Wielokrotne dodanie domeny w Google Search Console nie poprawi pozycji w wynikach.'
-        heading: 'Zgłoś swoją witrynę do wyszukiwarek'
-        intro: 'Dobrą praktyką jest poinformowanie wyszukiwarek o istnieniu Twojej strony. Ten przewodnik przeprowadzi Cię przez ten proces.'
+        heading: 'Zgłoś swoje forum do wyszukiwarek'
+        intro: 'Wyszukiwarki same znajdują większość witryn, ale zgłoszenie forum i jego mapy witryny przyspieszy indeksowanie, a Ty zobaczysz, jak forum radzi sobie w wynikach wyszukiwania.'
+        sitemap_disabled: 'Nie masz jeszcze mapy witryny. Najpierw włącz FoF Sitemap zgodnie z opisem w <a>kontroli SEO</a>, a następnie zgłoś tutaj swoje forum.'
+        sitemap_missing: 'Nie masz jeszcze mapy witryny. Najpierw zainstaluj FoF Sitemap zgodnie z opisem w <a>kontroli SEO</a>, a następnie zgłoś tutaj swoje forum.'
         sitemap_tip: 'Zalecamy przygotowanie mapy witryny przed wykonaniem tych kroków. Jeśli nie masz jeszcze mapy witryny, <a>kliknij tutaj, aby dowiedzieć się więcej</a>.'
+        sitemap_url: 'Twoja mapa witryny jest dostępna pod adresem {url}. Zgłoś ten adres w każdej z tych usług:'
         yahoo_body: 'Jeśli chcesz dodać swoją witrynę do wyników wyszukiwania Yahoo, dokończ rejestrację w Bing. Yahoo korzysta z tych danych.'
         yahoo_heading: 'Dodaj swoją witrynę do wyników wyszukiwania Yahoo'
+        yandex: 'W {link} dodaj swoje forum i zweryfikuj je, a następnie zgłoś mapę witryny.'
         yandex_heading: 'Dodaj swoją witrynę do wyników wyszukiwania Yandex'
         yandex_sitemap: 'Nie zapomnij skonfigurować mapy witryny w Yandex.Webmaster.'
         yandex_visit: 'Jeśli chcesz dodać swoją witrynę do wyników wyszukiwania Yandex, odwiedź {link} i wykonaj podane kroki.'
@@ -133,21 +142,40 @@ fof-seo:
     permissions:
       category_label: SEO
       configure_seo: 'Konfigurowanie SEO'
+    sections:
+      links:
+        label: Linki
+      search_results:
+        label: 'Wyniki wyszukiwania'
+      social:
+        label: 'Udostępnianie w mediach społecznościowych'
+      structured_data:
+        description: 'Wyszukiwarki odczytują te dane, aby zrozumieć Twoje dyskusje i wyświetlać je jako wyniki z forów.'
+        label: 'Dane strukturalne'
     settings:
       crawl:
         button: 'Skonfiguruj indeksowanie postów'
         heading: 'Ustawienia indeksowania postów w dyskusjach'
         help: 'To ważne ustawienie dotyczące indeksowania postów z dyskusji w wynikach wyszukiwania.'
+      dofollow:
+        add: 'Dodaj domenę'
+        add_placeholder: 'Dodaj domenę'
+        domain_label: 'Domena dofollow'
+        forum_label: 'Twoje forum – zawsze śledzone'
+        help: 'Linki w postach prowadzące do innych witryn otwierają się w nowej karcie i są oznaczane jako „nofollow”, aby wyszukiwarki nie przekazywały im pozycji Twojego forum. Linki do Twojego forum (wyświetlanego jako pierwsze) oraz do wymienionych tutaj domen i ich subdomen są śledzone. Wpisz domenę, np. flarum.org. Nie wpisuj sufiksu wspólnego dla wielu witryn, np. co.uk lub github.io – śledzone byłyby wtedy linki do wszystkich witryn w tej domenie. <a>Dowiedz się więcej</a>'
+        label: 'Domeny dofollow'
+        remove: 'Usuń {domain}'
       indexing:
         heading: 'Kontrola indeksowania'
-        profiles_help: 'Po włączeniu strony profili użytkowników będą zawierały meta tag „noindex”, dzięki czemu nie trafią do wyników wyszukiwania. Linki na stronie nadal będą śledzone, więc roboty nadal dotrą do wskazywanych treści.'
+        profiles_help: 'Po włączeniu strony profili użytkowników będą zawierały meta tag „noindex”, dzięki czemu nie trafią do wyników wyszukiwania. Pozostałe dyrektywy dla robotów zostaną zachowane, w tym ustawienie „nofollow”. Przy włączonym rozszerzeniu FoF Sitemap profile zostaną też pominięte w mapie witryny, a generowany przez nie plik robots.txt przestanie je blokować, aby wyszukiwarki mogły odczytać „noindex”.'
         profiles_label: 'Wyklucz strony profili z indeksowania'
         tags_button: 'Wybierz tagi'
-        tags_help: 'Dyskusje w wybranych tagach oraz strony list tych tagów będą wykluczone z wyników wyszukiwania za pomocą meta tagu „noindex”. Linki nadal będą śledzone. Wybranie tagu nadrzędnego obejmuje również jego tagi podrzędne.'
+        tags_help: 'Dyskusje w wybranych tagach oraz strony list tych tagów będą wykluczone z wyników wyszukiwania za pomocą meta tagu „noindex”. Pozostałe dyrektywy dla robotów zostaną zachowane, w tym ustawienie „nofollow”. Wybranie tagu nadrzędnego obejmuje również jego tagi podrzędne. Przy włączonym rozszerzeniu FoF Sitemap zostaną one też pominięte w mapie witryny, a jeśli generowany przez nie plik robots.txt blokuje strony tagów, strony z „noindex” zostaną w nim ponownie dopuszczone, aby wyszukiwarki mogły odczytać „noindex”.'
+        tags_label: 'Tagi wykluczone z indeksowania'
         tags_none_selected: 'Żadne tagi nie są wykluczone z indeksowania.'
       info:
         maintain: 'Sprawdź wszystkie ustawienia przy pierwszej konfiguracji tego rozszerzenia. Regularnie je aktualizuj, aby uzyskać jak najlepsze wyniki w wyszukiwarkach.'
-        overview: 'Ta strona zbiera kilka ustawień z różnych miejsc panelu administracyjnego. Dzięki temu masz lepszy przegląd konfiguracji. Nie zapomnij wykonać kontroli SEO.'
+        overview: 'Opis forum to to samo ustawienie co na stronie „Podstawowe”.'
       keywords:
         comma_note: 'Uwaga: oddzielaj słowa kluczowe przecinkami.'
         example: 'Przykład: flarum, web development, forum, jabłka, bezpieczeństwo'
@@ -164,8 +192,11 @@ fof-seo:
         help_dofollow: 'To ustawienie pozwala dodać domeny do listy do-follow. Na przykład możesz dodać <i>flarum.org</i>, aby linki do tej witryny nie otrzymywały atrybutu „nofollow”.'
       social_media_image:
         heading: 'Obraz dla mediów społecznościowych'
-        help_size: 'Oczekiwany jest obraz kwadratowy. Zalecany rozmiar to 1200×1200 pikseli. Możesz też użyć obrazu poziomego – zalecany rozmiar to 1200×630.'
-        help_usage: 'Ten obraz będzie używany przez media społecznościowe, gdy użytkownik udostępni stronę Twojej witryny (Facebook, X – dawniej Twitter, Reddit).'
+        help_size: 'Użyj poziomego obrazu PNG lub JPEG o rozmiarze 1200×630 pikseli.'
+        help_usage: 'Ten obraz będzie używany przez media społecznościowe, gdy użytkownik udostępni stronę Twojej witryny (Facebook, X – dawniej Twitter, Reddit). Jeśli go nie ustawisz, zostanie użyta ikona aplikacji forum, a w X – mała karta.'
+      structured_data:
+        replies_help: 'Opisuj na każdej stronie dyskusji również odpowiedzi, wraz z ich polubieniami i głosami za, jeśli są dostępne. Po wyłączeniu opisywany jest tylko pierwszy post i ewentualna najlepsza odpowiedź.'
+        replies_label: 'Uwzględniaj odpowiedzi'
       twitter_card:
         heading: 'Rozmiar karty X (dawniej Twitter)'
         help: 'Gdy Twoje forum zostanie udostępnione w X (dawniej Twitter), będzie miało obraz, jeśli skonfigurowano obraz dla mediów społecznościowych. Może to być duża karta z dużym obrazem albo mała karta (summary) z mniejszym obrazem.'
@@ -175,6 +206,12 @@ fof-seo:
         button: 'Wróć do podsumowania i sprawdź ponownie'
         heading: 'Zaktualizowano to ustawienie?'
         help: 'Jeśli uważasz, że wszystko jest gotowe, kliknij poniższy przycisk, aby ponownie sprawdzić status tego ustawienia.'
+    sitemap_settings:
+      profiles_noindexed: 'FoF SEO wyklucza profile użytkowników z wyników wyszukiwania, dlatego są one też pomijane w mapie witryny. Aby to zmienić, przejdź do <a>ustawień FoF SEO</a>.'
+    tabs:
+      indexing: Indeksowanie
+      links: Linki
+      search: 'Wyszukiwanie i udostępnianie'
   forum:
     controls:
       configure_seo: 'Skonfiguruj SEO'
@@ -256,3 +293,5 @@ fof-seo:
         title: 'Ten obiekt nie jest obsługiwanym obiektem SeoMeta'
     profile_description: 'Profil użytkownika {username} | {discussion_count, plural, one {# dyskusja} few {# dyskusje} many {# dyskusji} other {# dyskusji}} | {comment_count, plural, one {# post} few {# posty} many {# postów} other {# posta}}'
     profile_title: 'Profil użytkownika {username}'
+  lib:
+    unknown_author: 'Nieznany autor'

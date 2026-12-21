@@ -8,7 +8,7 @@ acpl-lscache:
     cache_enabled_label: 'Włącz LSCache'
     cache_exclude_help: 'Podaj po jednym wyrażeniu regularnym w wierszu. <code>/private</code> pasuje do każdej ścieżki zawierającej /private, a <code>^/private$</code> tylko do /private. Parametry zapytania są ignorowane. Strony zapisane już w pamięci podręcznej pozostaną dostępne do czasu wygaśnięcia lub wyczyszczenia pamięci podręcznej. Aby wykluczenia zaczęły obowiązywać od razu, wyczyść odpowiednie adresy URL za pomocą CLI albo cały LSCache z menu pamięci podręcznej w panelu administracyjnym.'
     cache_exclude_label: 'Wyklucz ścieżki z pamięci podręcznej'
-    clearing_cache_listener_help: 'Wyłączenie tej opcji pozwala uniknąć ponownego generowania pamięci podręcznej stron po drobnych zmianach zasobów. Strony zapisane w pamięci podręcznej mogą wczytywać przebudowane zasoby spod tych samych adresów URL, podczas gdy CDN, np. Cloudflare, może nadal udostępniać ich starsze wersje z własnej pamięci podręcznej. Ustawienia stron i dane rozszerzeń również mogą pozostać nieaktualne. Jeśli wyłączysz tę opcję, po większych aktualizacjach lub zmianach w rozszerzeniach ręcznie wyczyść LSCache.'
+    clearing_cache_listener_help: 'Czyści LSCache także przy włączaniu lub wyłączaniu rozszerzeń. Wyłączenie tej opcji pozwala uniknąć ponownego generowania pamięci podręcznej stron po drobnych zmianach, ale strony w pamięci podręcznej mogą zawierać nieaktualne ustawienia, dane rozszerzeń lub manifesty fragmentów zasobów (chunków), dopóki pamięć podręczna nie zostanie ręcznie wyczyszczona.'
     clearing_cache_listener_label: 'Czyść LSCache, kiedy pamięć podręczna Flarum jest czyszczona'
     drop_qs_help: "Wpisz nazwy parametrów zapytania, które mają być ignorowane podczas zapisywania stron w pamięci podręcznej, po jednej w wierszu, np. <code>fbclid</code> lub <code>utm*</code>. Adresy URL różniące się tylko tymi parametrami korzystają z tej samej strony zapisanej w pamięci podręcznej. Ignoruj wyłącznie parametry, które nie zmieniają zawartości strony. Wymaga LSWS w wersji 5.2.3 lub nowszej. <a>Dowiedz się więcej o pomijaniu parametrów zapytania</a>.<br></br>\n⚠️ Ta opcja zmodyfikuje plik .htaccess.\n"
     drop_qs_label: 'Pomiń ciągi zapytań'
@@ -29,10 +29,18 @@ acpl-lscache:
       type_label: 'Sposób czyszczenia'
     purge_on_discussion_update_help: 'Wpisz adresy URL lub tagi pamięci podręcznej, które chcesz wyczyścić, gdy dyskusja jest aktualizowana. Podaj jeden na linię. Adres URL powinien zaczynać się od <code>/</code>, np. <code>/rankings</code>, a tag pamięci podręcznej powinien zaczynać się od <code>tag=</code>, np. <code>tag=rankings</code>. Dla wielu ścieżek dodanie reguły w .htaccess z wyrażeniem regularnym, które taguje ścieżki, i wprowadzenie tylko tego tagu tutaj, jest szybsze. <a>Dowiedz się więcej</a>. Domyślnie pamięć podręczna strony głównej i zaktualizowanych dyskusji jest czyszczona.'
     purge_on_discussion_update_label: 'Czyść adresy URL lub tagi pamięci podręcznej przy aktualizacji dyskusji'
+    sections:
+      automatic_purging: 'Automatyczne czyszczenie'
+      paths_and_qs: 'Ścieżki i ciągi zapytań'
+      public_cache: 'Publiczna pamięć podręczna'
+      status_codes: 'Kody statusu'
     serve_stale_help: 'Po włączeniu tej opcji LiteSpeed może udostępniać poprzednią wersję strony po wyczyszczeniu pamięci podręcznej, w trakcie generowania nowej. Zmniejsza to obciążenie serwera, ale odwiedzający mogą tymczasowo widzieć nieaktualne treści. Po wyłączeniu opcji muszą poczekać na wygenerowanie nowej wersji strony.'
     serve_stale_label: 'Serwuj nieaktualną treść'
     status_codes_cache_help: 'Podaj kod odpowiedzi HTTP i liczbę sekund przechowywania strony w pamięci podręcznej, oddzielone spacją. Po jednym na linię.'
     status_codes_cache_label: 'Domyślny czas życia strony z kodem statusu HTTP'
+    tabs:
+      caching: 'Pamięć podręczna'
+      rules: Reguły
     test_failed_alert: 'Wygląda na to, że Twój serwer nie obsługuje LSCache. Sprawdź konfigurację swojego serwera. Wykryty serwer: <b>{server}</b>, wykryty typ serwera LiteSpeed: <b>{type}</b>.'
   forum:
     purge:

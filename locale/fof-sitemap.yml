@@ -4,8 +4,22 @@
 
 fof-sitemap:
   admin:
+    sections:
+      build: 'Budowanie mapy witryny'
+      hints: 'Opcjonalne wskazówki'
+      performance: Wydajność
+      profiles: 'Profile użytkowników'
+      tags: Tagi
     settings:
       advanced_options_label: 'Zaawansowane ustawienia'
+      build:
+        button: 'Przebuduj teraz'
+        button_help: 'Przebudowuje wszystkie pliki mapy witryny. Jeśli skonfigurowano kolejkę, zadanie trafia do kolejki, w przeciwnym razie jest wykonywane od razu.'
+        frequency_label: 'Przebudowuj mapę witryny'
+        heading: 'Sposób budowania'
+        last_build_time: 'Ostatnia przebudowa'
+        mode_help: 'Tryb „W locie” buduje mapę witryny przy każdym żądaniu – dla forów, które mają łącznie mniej niż 10 000 dyskusji, użytkowników, tagów i stron. Tryb „Wiele plików” buduje według harmonogramu skompresowane pliki w katalogu publicznym – dla większych forów. Wymaga on skonfigurowania <a>harmonogramu zadań Flarum</a>.'
+        mode_label: 'Tryb działania'
       build_button: 'Przebuduj mapy witryny teraz'
       build_button_help: 'Natychmiast uruchamia przebudowę wszystkich plików mapy witryny. Zadanie zostanie dodane do kolejki, jeśli jest skonfigurowana; w przeciwnym razie zostanie wykonane od razu.'
       build_error: 'Nie udało się dodać zadania przebudowy mapy witryny do kolejki. Sprawdź logi i konfigurację kolejki.'
@@ -24,6 +38,16 @@ fof-sitemap:
       include_priority: 'Dołącz wartości priorytetu w mapie witryny'
       include_priority_help: 'Opcjonalna wskazówka, domyślnie wyłączona. Google ignoruje wartości priorytetu.'
       last_build_time: 'Czas ostatniej przebudowy'
+      listed:
+        exclude_tags: 'Pomijaj strony tagów'
+        exclude_tags_help: 'Strony tagów i lista tagów zostaną pominięte w mapie witryny, a plik robots.txt poprosi wyszukiwarki, aby ich nie odwiedzały.'
+        exclude_users: 'Pomijaj profile użytkowników'
+        exclude_users_help: 'Profile zostaną pominięte w mapie witryny, a plik robots.txt poprosi wyszukiwarki, aby ich nie odwiedzały.'
+        heading: 'Co jest uwzględniane'
+        tag_minimum: 'Minimalna liczba dyskusji, aby tag został uwzględniony'
+        tag_minimum_help: 'Tagi z mniejszą liczbą dyskusji zostaną pominięte, aby wyszukiwarki nie zgłaszały prawie pustych stron jako błędów soft 404.'
+        user_minimum: 'Minimalna liczba komentarzy, aby profil został uwzględniony'
+        user_minimum_help: 'Profile z mniejszą liczbą komentarzy zostaną pominięte, aby wyszukiwarki nie zgłaszały prawie pustych stron jako błędów soft 404.'
       mode_help: 'Wybór trybu odpowiedniego dla wielkości Twojego forum jest bardzo ważny.'
       mode_help_large: '50 000 pozycji to techniczne ograniczenie dla pliku mapy witryny. Jeśli Twoje forum ma więcej pozycji, użyj poniższej opcji!'
       mode_help_multi: 'Najlepszy dla dużych forów, posiadających ponad 10 000 pozycji w mapie witryny. Mapa witryny zostanie rozbita na kilka skompresowanych plików zapisanych w katalogu <code>/public</code>.'
@@ -49,3 +73,5 @@ fof-sitemap:
           comments:
             minimum_item_threshold_help: 'Minimalna liczba postów, które musi dodać użytkownik, aby jego profil kwalifikował się do zawarcia w mapie witryny.'
             minimum_item_threshold_label: 'Użytkownik: Minimalna liczba postów'
+    tabs:
+      advanced: Zaawansowane
