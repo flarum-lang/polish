@@ -2,6 +2,35 @@ CHANGELOG
 =========
 
 
+2.0.19 (2026-12-22)
+-------------------
+
+**General changes**:
+
+* Updated Flarum core translations (4 changed).
+
+
+**Updated translations for extensions**:
+
+* [`acpl/flarum-lscache`](https://github.com/android-com-pl/flarum-lscache) (6 added, 1 changed, 100% complete)
+* [`acpl/mobile-tab`](https://github.com/android-com-pl/mobile-tab) (2 added, 100% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (1 changed, 100% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (33 changed, 100% complete)
+* [`flarum/gdpr`](https://github.com/flarum/gdpr) (2 changed, 100% complete)
+* [`flarum/mentions`](https://github.com/flarum/mentions) (2 changed, 100% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (4 changed, 100% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (1 added, 100% complete)
+* [`fof/pwa`](https://github.com/FriendsOfFlarum/pwa) (5 changed, 100% complete)
+* [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (3 added, 1 changed, 100% complete)
+* [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (29 added, 13 changed, 100% complete)
+* [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) (22 added, 100% complete)
+* [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (7 added, 100% complete)
+* [`ianm/syndication`](https://github.com/imorland/syndication) (2 added, 100% complete)
+
+
+All changes: [2.0.18...2.0.19](https://github.com/flarum-lang/polish/compare/2.0.18...2.0.19).
+
+
 2.0.18 (2026-12-20)
 -------------------
 
