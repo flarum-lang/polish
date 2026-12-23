@@ -6,6 +6,8 @@ fof-amazon-affiliation:
   admin:
     settings:
       field:
+        disable-locale-redirect: 'Nie pozwalaj, aby Amazon przekierowywał odwiedzających do ich lokalnego sklepu'
+        disable-locale-redirect-help: 'Dodaje <code>creatorsDisableRedirect=true</code> do linków i kart produktów dla poniższych sklepów, dzięki czemu np. link do amazon.com pozostaje na amazon.com, zamiast przekierowywać odwiedzających z Niemiec do amazon.de.'
         help-mediaembed: 'Karty produktów zawsze używają skonfigurowanego tagu, więc ustawienie zachowywania istniejących tagów dotyczy tylko zwykłych linków.'
         keep-existing-tag: 'Zachowaj tagi Amazon Affiliate z oryginalnych linków zamiast je zastępować'
         keep-existing-tag-help: 'Domyślnie każdy istniejący tag w oryginalnym adresie URL jest zastępowany tagiem zdefiniowanym poniżej.'

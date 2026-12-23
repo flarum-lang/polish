@@ -233,6 +233,13 @@ fof-seo:
         managed_by: 'Źródłem obrazu zarządza {source}'
         placeholder: 'Wpisz adres URL obrazu'
         upload: 'Prześlij plik'
+      include_replies:
+        help: 'Opisuj odpowiedzi w danych strukturalnych tej dyskusji przeznaczonych dla wyszukiwarek. Najlepsza odpowiedź jest opisywana niezależnie od tego ustawienia.'
+        label: 'Uwzględniaj odpowiedzi'
+        options:
+          default: 'Użyj ustawienia domyślnego forum'
+          exclude: 'Nie uwzględniaj'
+          include: Uwzględniaj
       keywords:
         comma_note: 'Uwaga: oddzielaj słowa kluczowe przecinkami.'
         example: 'Przykład: flarum, web development, forum, jabłka, bezpieczeństwo'

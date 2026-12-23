@@ -72,6 +72,7 @@ fof-oauth:
       title: 'Konto powiązane'
     error:
       already_linked: 'To konto jest już powiązane z innym użytkownikiem.'
+      back_button: Wróć
       bad_verification_code: 'Nieprawidłowy lub wygasły token weryfikacyjny. Spróbuj ponownie.'
       invalid_state: 'Nieprawidłowy status. Spróbuj ponownie.'
       provider_misconfigured: 'Ta metoda logowania nie jest poprawnie skonfigurowana. Skontaktuj się z administratorami forum.'
