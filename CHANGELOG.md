@@ -2,6 +2,22 @@ CHANGELOG
 =========
 
 
+2.0.20 (2026-12-23)
+-------------------
+
+**Updated translations for extensions**:
+
+* [`fof/amazon-affiliation`](https://github.com/FriendsOfFlarum/amazon-affiliation) (2 added, 100% complete)
+* [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) (10 added, 1 changed, 100% complete)
+* [`fof/horizon`](https://github.com/FriendsOfFlarum/horizon) (4 added, 17 changed, 100% complete)
+* [`fof/oauth`](https://github.com/FriendsOfFlarum/oauth) (1 added, 100% complete)
+* [`fof/seo`](https://github.com/FriendsOfFlarum/seo) (5 added, 100% complete)
+* [`fof/translate`](https://github.com/FriendsOfFlarum/translate) (35 added, 100% complete)
+
+
+All changes: [2.0.19...2.0.20](https://github.com/flarum-lang/polish/compare/2.0.19...2.0.20).
+
+
 2.0.19 (2026-12-22)
 -------------------
 
