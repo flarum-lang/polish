@@ -12,7 +12,7 @@ fof-cookie-consent:
       buttonBackgroundColor: Tło
       buttonTextColor: Tekst
       catchall_title: 'Niezadeklarowane pliki cookie'
-      colors_help: "Baner dopasowuje się do motywu forum, w tym do trybu ciemnego. Ustaw kolor tylko wtedy, gdy chcesz to nadpisać – pozostaw puste, aby użyć kolorów motywu.\n"
+      colors_help: "Baner dopasowuje się do motywu forum, w tym do trybu ciemnego. Ustaw kolor tylko wtedy, gdy chcesz to nadpisać – pozostaw puste, aby użyć kolorów motywu. Ustawiony kolor jest taki sam w trybie jasnym i ciemnym, dlatego razem z kolorem tekstu ustaw też kolor tła. Jeśli ustawisz tylko tło, tekst będzie czarny lub biały, aby pozostał czytelny.\n"
       configuration_button_title: 'Link „Dowiedz się więcej”'
       configuration_title: 'Opcje konfiguracji'
       equalWeightButtons: 'Nadaj obu przyciskom równą wagę'

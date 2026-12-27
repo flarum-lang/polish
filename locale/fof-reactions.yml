@@ -63,6 +63,8 @@ fof-reactions:
         react_own_posts_help: 'Po włączeniu tej opcji, w zależności od uprawnień, użytkownicy mogą reagować na swoje własne posty na forum oraz na swoje wiadomości. Wyłącz tę opcję, jeśli chcesz uniknąć reakcji użytkowników na swoje własne posty.'
         react_own_posts_label: 'Użytkownicy mogą reagować na swoje własne posty'
         save_settings: 'Zapisz ustawienia'
+        show-reaction-times: 'Pokazuj czas dodania reakcji'
+        show-reaction-times-help: 'Wyświetla czas dodania reakcji obok każdej nazwy na liście reagujących użytkowników. Widzi go każdy, kto ma dostęp do tej listy. Czas nie jest dostępny dla reakcji dodanych, zanim zaczęto go zapisywać.'
     permissions:
       delete_post_reactions_label: 'Usuwanie reakcji pod postami'
       react_messages_label: 'Reagowanie na wiadomości'

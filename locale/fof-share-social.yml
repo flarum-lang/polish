@@ -4,22 +4,41 @@
 
 fof-share-social:
   admin:
+    sections:
+      button:
+        description: 'Co się dzieje po kliknięciu przycisku „Udostępnij” w dyskusji.'
+        label: 'Przycisk udostępniania'
+      link:
+        description: 'Udostępniany adres oraz możliwość jego skopiowania.'
+        label: Link
+      networks:
+        description: 'Serwisy, w których można udostępniać dyskusje. Rozszerzenia mogą dodawać kolejne.'
+        label: 'Włączone serwisy'
     settings:
       canonical-urls: 'Użyj kanonicznych adresów URL podczas udostępniania'
       default-option: 'Domyślna opcja udostępniania'
-      default-option-help: "Wybranie domyślnej opcji zmieni okno udostępniania w przycisk z rozwijanym menu.\nJeśli wybrano „Natywne udostępnianie”, będzie ono wyświetlane tylko wtedy, gdy przeglądarka je obsługuje – w przeciwnym razie zostanie użyte pierwotne okno.\n"
+      default-option-help: "Wybranie domyślnej opcji zmieni okno udostępniania w przycisk z rozwijanym menu. Opcja musi być również włączona w zakładce „Serwisy”, w przeciwnym razie zostanie użyte okno.\n„Natywne udostępnianie” wymaga też przeglądarki, która je obsługuje – w pozostałych zostanie użyte okno.\n"
       plain-copy: 'Wyświetl przycisk do skopiowania adresu URL'
+    tabs:
+      general: Ogólne
+      networks: Serwisy
   forum:
     discussion:
       share_button: Udostępnij
       share_dropdown_accessible_label: 'Pokaż/ukryj menu udostępniania dyskusji'
     modal:
       copy_button: Skopiuj
+      copy_error: 'Nie udało się skopiować linku. Zaznacz go i skopiuj ręcznie.'
+      copy_success: 'Skopiowano link.'
       title: Udostępnij
+      url_label: 'Link do tej dyskusji'
+    share_error: 'Nie udało się udostępnić dyskusji. Spróbuj ponownie.'
   lib:
     networks:
+      bluesky: Bluesky
       facebook: Facebook
       linkedin: LinkedIn
+      mastodon: Mastodon
       my_mail: 'My World'
       native: 'Natywne udostępnianie'
       odnoklassniki: Odnoklassniki

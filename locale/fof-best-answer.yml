@@ -32,6 +32,8 @@ fof-best-answer:
       enabled_tags_label: 'Włączone tagi'
       label:
         advanced: Zaawansowane
+        display: Wyświetlanie
+        display_notice: 'Sposób wyświetlania najlepszych odpowiedzi w dyskusjach i na listach dyskusji.'
         general: Ogólne
         reminders: Przypomnienia
         reminders_notice: 'Przypomnienia zachęcają autora dyskusji do wybrania najlepszej odpowiedzi. Wysyła je zadanie uruchamiane co godzinę, dlatego harmonogram zadań Flarum musi być prawidłowo skonfigurowany.'

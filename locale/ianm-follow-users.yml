@@ -22,6 +22,13 @@ ianm-follow-users:
       be_followed_label: 'Może być obserwowany'
       follow_label: 'Obserwowanie innych użytkowników'
       view_followed_users_label: 'Wyświetlanie użytkowników obserwowanych przez innych'
+    sections:
+      following:
+        description: 'Co się dzieje po kliknięciu przycisku „Obserwuj”.'
+        label: Obserwowanie
+      profiles:
+        description: 'Informacje o obserwowaniu wyświetlane w profilach użytkowników.'
+        label: Profile
     settings:
       button-on-profile-label: 'Pokaż przycisk do obserwowania bezpośrednio w nagłówku profilu użytkownika'
       quick-follow-help: 'Po ustawieniu tej opcji kliknięcie „Obserwuj” przy osobie, której użytkownik jeszcze nie obserwuje, od razu rozpoczyna obserwowanie na wybranym poziomie, bez pytania. Poziom można później zmienić.'

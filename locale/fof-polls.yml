@@ -114,7 +114,10 @@ fof-polls:
       poll_option_image:
         help: 'Prześlij obraz, który będzie wyświetlany obok odpowiedzi w ankiecie (opcjonalnie).'
         label: 'Obraz odpowiedzi ankiety'
+      public_poll_error: 'W tej ankiecie oddano już głosy, więc nie można ujawnić, kto głosował.'
+      public_poll_has_votes: 'Tej opcji nie można włączyć po oddaniu pierwszych głosów.'
       public_poll_label: 'Pozwól użytkownikom zobaczyć, kto głosował'
+      public_poll_turning_off: 'Po oddaniu pierwszych głosów nie będzie można ponownie włączyć tej opcji.'
       question_placeholder: Pytanie
       settings_label: Głosowanie
       submit: Zatwierdź
