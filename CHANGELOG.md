@@ -2,6 +2,22 @@ CHANGELOG
 =========
 
 
+2.0.21 (2026-12-28)
+-------------------
+
+**Updated translations for extensions**:
+
+* [`fof/best-answer`](https://github.com/FriendsOfFlarum/best-answer) (2 added, 100% complete)
+* [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) (1 changed, 100% complete)
+* [`fof/polls`](https://github.com/FriendsOfFlarum/polls) (3 added, 100% complete)
+* [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) (2 added, 100% complete)
+* [`fof/share-social`](https://github.com/FriendsOfFlarum/share-social) (14 added, 1 changed, 100% complete)
+* [`ianm/follow-users`](https://github.com/imorland/follow-users) (4 added, 100% complete)
+
+
+All changes: [2.0.20...2.0.21](https://github.com/flarum-lang/polish/compare/2.0.20...2.0.21).
+
+
 2.0.20 (2026-12-23)
 -------------------
 
