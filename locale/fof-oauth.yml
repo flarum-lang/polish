@@ -10,7 +10,7 @@ fof-oauth:
     settings:
       advanced:
         heading: Zaawansowane
-        log-oauth-errors-help: 'Jeśli to ustawienie jest włączone, błędy OAuth będą rejestrowane w dzienniku Flarum. Może to pomóc w debugowaniu błędów OAuth, ale może również zawierać poufne informacje.'
+        log-oauth-errors-help: 'Nieoczekiwane błędy OAuth są zawsze zapisywane w dzienniku Flarum. Po włączeniu tej opcji będą zapisywane również te spodziewane, np. wygaśnięcie próby logowania lub próba użycia konta, które jest już powiązane.'
         log-oauth-errors-label: 'Loguj błędy OAuth'
       disable_avatars_help: "Domyślnie użytkownicy rejestrujący się przez dostawcę otrzymują awatar z konta u dostawcy. Dotyczy to również użytkowników bez awatara, którzy powiążą konto z dostawcą. Po włączeniu tej opcji awatary od dostawców nigdy nie będą używane. Awatary, które użytkownicy już mają, nie zostaną zmienione.\n"
       disable_avatars_label: 'Wyłącz pobieranie awatarów od dostawcy'
@@ -74,8 +74,11 @@ fof-oauth:
       already_linked: 'To konto jest już powiązane z innym użytkownikiem.'
       back_button: Wróć
       bad_verification_code: 'Nieprawidłowy lub wygasły token weryfikacyjny. Spróbuj ponownie.'
+      invalid_email: 'Dostawca nie udostępnił adresu e-mail. Sprawdź, czy Twoje konto w tej usłudze ma potwierdzony adres e-mail, a następnie spróbuj ponownie.'
       invalid_state: 'Nieprawidłowy status. Spróbuj ponownie.'
       provider_misconfigured: 'Ta metoda logowania nie jest poprawnie skonfigurowana. Skontaktuj się z administratorami forum.'
+      provider_unavailable: 'Nie udało się połączyć z dostawcą logowania. Spróbuj ponownie później.'
+      unknown: 'Coś poszło nie tak podczas logowania za pomocą tego dostawcy. Wróć i spróbuj ponownie.'
     log_in:
       admin_log_in_link: 'Logowanie administratora'
       unverified_email_in_use: '{provider} nie potwierdził tego adresu e-mail, więc nie możemy użyć go do zalogowania. Jeśli masz już konto, zaloguj się poniżej, a następnie powiąż je z usługą {provider} w ustawieniach konta.'

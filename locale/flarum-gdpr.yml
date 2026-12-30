@@ -97,6 +97,9 @@ flarum-gdpr:
     export_available:
       body: "Przygotowaliśmy eksport danych konta użytkownika {username}. Możesz go pobrać pod poniższym adresem:\n\n{url}\n\nEksport będzie dostępny do {destroys_at}.\n"
       subject: 'Eksport danych dostępny'
+    exported_by_other:
+      body: "Moderator lub administrator forum {forum} wyeksportował kopię danych przechowywanych na Twoim koncie {username}.\n\nJeśli zrobił to na Twoją prośbę, nie musisz nic robić. Jeśli nie spodziewałeś się tego, skontaktuj się z administratorami forum.\n"
+      subject: 'Twoje dane zostały wyeksportowane'
   forum:
     badges:
       anonymized_user: 'Zanonimizowany użytkownik'
@@ -119,7 +122,8 @@ flarum-gdpr:
       anonymization_button: 'Anonimizuj użytkownika'
       auto_processing_failed: 'Automatyczne przetwarzanie nie powiodło się mimo wielu prób i wymaga ręcznej interwencji.'
       comments_label: 'Komentarze (opcjonalne)'
-      confirm: 'Czy na pewno chcesz usunąć konto {name} w trybie {mode}?'
+      confirm: 'Konto zostanie usunięte w trybie {mode}. Tej operacji nie można cofnąć.'
+      confirm_title: 'Usunąć konto {name}?'
       confirmed_at: 'Potwierdzono: {date}'
       deletion_button: 'Usuń użytkownika'
       eligible_at: 'Automatyczne przetworzenie: {date}'
@@ -159,6 +163,12 @@ flarum-gdpr:
         anonymize_description: 'Usuwa adres e-mail z historii zwrotów wiadomości użytkownika, zachowując anonimowe wpisy na potrzeby statystyk.'
         delete_description: 'Usuwa historię zwrotów wiadomości e-mail użytkownika.'
         export_description: 'Eksportuje historię zwrotów wiadomości e-mail i zgłoszeń spamu użytkownika.'
+      erasurerequests:
+        delete_description: 'Zachowuje wniosek użytkownika o usunięcie konta w celach ewidencyjnych, wraz z ewentualnym komentarzem moderatora. Adres IP, z którego potwierdzono wniosek, jest usuwany 90 dni po potwierdzeniu, a powód – 90 dni po usunięciu konta.'
+        export_description: 'Eksportuje wniosek użytkownika o usunięcie konta, jeśli został złożony, a osoba zlecająca eksport może go zobaczyć. Dane ograniczone do statusu, powodu, dat i adresu IP, z którego potwierdzono wniosek.'
+      exports:
+        delete_description: 'Usuwa adres IP i informacje o przeglądarce z eksportów pobranych przez użytkownika.'
+        export_description: 'Eksportuje listę eksportów, o które wnioskował użytkownik. Dane ograniczone do dat oraz adresu IP i przeglądarki użytych do pobrania.'
       forum:
         export_description: 'Eksportuje tytuł forum, URL, nazwę użytkownika, e-mail i bieżącą datę.'
       no_action: 'Brak podjętych działań.'

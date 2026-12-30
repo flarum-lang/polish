@@ -33,7 +33,8 @@ flarum-oauth-provider:
       connections: '{count, plural, one {# użytkownik} few {# użytkownicy} many {# użytkowników} other {# użytkownika}}'
       connections_none: 'Brak użytkowników'
       delete_button: Usuń
-      delete_confirm: 'Czy na pewno chcesz usunąć tego klienta OAuth? Wszystkie wydane mu tokeny zostaną unieważnione.'
+      delete_confirm: 'Wszystkie wydane mu tokeny zostaną unieważnione.'
+      delete_confirm_title: 'Usunąć tego klienta OAuth?'
       edit_button: Edytuj
       id_column: 'ID klienta'
       last_used: 'Ostatnio użyto {ago}'
@@ -42,7 +43,8 @@ flarum-oauth-provider:
       new_button: 'Dodaj klienta'
       redirects_column: 'Adresy URI przekierowania'
       rotate_button: 'Wygeneruj nowy sekret'
-      rotate_confirm: 'Czy na pewno chcesz wygenerować nowy sekret tego klienta? Stary sekret natychmiast przestanie działać, wszystkie istniejące tokeny dostępu i odświeżania zostaną unieważnione, a aplikacje korzystające ze starego sekretu będą potrzebowały nowego, aby połączyć się ponownie.'
+      rotate_confirm: 'Stary sekret natychmiast przestanie działać, wszystkie istniejące tokeny dostępu i odświeżania zostaną unieważnione, a aplikacje korzystające ze starego sekretu będą potrzebowały nowego, aby połączyć się ponownie.'
+      rotate_confirm_title: 'Wygenerować nowy sekret tego klienta?'
       self_registered:
         empty: 'Żadna aplikacja nie zarejestrowała się jeszcze samodzielnie.'
         heading: 'Aplikacje zarejestrowane samodzielnie'
@@ -107,9 +109,11 @@ flarum-oauth-provider:
       last_used: 'Ostatnio użyto'
       never_used: Nigdy
       revoke_all_button: 'Odbierz dostęp wszystkim'
-      revoke_all_confirm: 'Czy na pewno chcesz odebrać dostęp wszystkim połączonym aplikacjom? Każda z nich zostanie wylogowana i będzie musiała ponownie poprosić o pozwolenie.'
+      revoke_all_confirm: 'Każda z nich zostanie wylogowana i będzie musiała ponownie poprosić o pozwolenie.'
+      revoke_all_confirm_title: 'Odebrać dostęp wszystkim połączonym aplikacjom?'
       revoke_button: 'Odbierz dostęp'
-      revoke_confirm: 'Czy na pewno chcesz odebrać dostęp aplikacji {client}? Zostanie wylogowana i będzie musiała ponownie poprosić o pozwolenie.'
+      revoke_confirm: 'Zostanie wylogowana i będzie musiała ponownie poprosić o pozwolenie.'
+      revoke_confirm_title: 'Odebrać dostęp aplikacji {client}?'
       revoked: 'Aplikacja {client} nie ma już dostępu do Twojego konta.'
       revoked_all: 'Żadna aplikacja nie ma już dostępu do Twojego konta.'
     consent:

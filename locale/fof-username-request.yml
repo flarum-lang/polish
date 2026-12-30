@@ -19,6 +19,13 @@ flarum-audit:
         username_request_approved: 'Zatwierdzono zmianę nazwy użytkownika {username} z „{old_username}” na „{new_username}”'
         username_request_rejected: 'Odrzucono prośbę o zmianę nazwy użytkownika {username}'
         username_requested: 'Zgłoszono prośbę o zmianę nazwy użytkownika {username} na „{new_username}”'
+flarum-gdpr:
+  lib:
+    data:
+      usernamerequests:
+        anonymize_description: 'Twoje prośby o zmianę nazwy użytkownika i pseudonimu zostaną usunięte, łącznie z już rozpatrzonymi.'
+        delete_description: '=> flarum-gdpr.lib.data.usernamerequests.anonymize_description'
+        export_description: 'Twoje prośby o zmianę nazwy użytkownika i pseudonimu wraz z decyzją i jej uzasadnieniem.'
 fof-username-request:
   admin:
     permissions:
@@ -27,6 +34,9 @@ fof-username-request:
       request_nickname: 'Wysyłanie próśb o zmianę pseudonimu'
       request_username: 'Wysyłanie próśb o zmianę nazwy użytkownika'
       view_history: 'Przeglądanie historii nazwy'
+  api:
+    account_anonymized: 'To konto zostało zanonimizowane, więc nie można zmienić jego nazwy.'
+    nicknames_disabled: 'Pseudonimy są wyłączone na tym forum.'
   email:
     body:
       approved: "Twoja prośba o zmianę nazwy użytkownika na „{new_username}” została zatwierdzona przez {actor_display_name}.\n\nMożesz teraz zalogować się przy użyciu nowej nazwy użytkownika: {login_url}\n"
@@ -69,6 +79,7 @@ fof-username-request:
       group_label: Prośby
       nickname_exerpt: 'Wnioskowany pseudonim: {requestedName}'
       nickname_item_text: '{name} poprosił o zmianę pseudonimu'
+      outdated_message: 'Ta prośba została zmieniona, wycofana lub już rozpatrzona, więc Twoja decyzja nie została zapisana. Lista została zaktualizowana.'
       title: '=> fof-username-request.ref.name_change_requests'
       tooltip: '=> fof-username-request.ref.name_change_requests'
       username_exerpt: 'Wnioskowana nazwa użytkownika: {requestedName}'
