@@ -2,6 +2,37 @@ CHANGELOG
 =========
 
 
+2.0.22 (2026-12-30)
+-------------------
+
+**General changes**:
+
+* Updated Flarum core translations (42 added, 22 changed).
+
+
+**Added support for new extensions**:
+
+* [`fof/github-autolink`](https://github.com/FriendsOfFlarum/github-autolink) (100% complete)
+
+
+**Updated translations for extensions**:
+
+* [`flarum/ai`](https://github.com/flarum/ai) (1 changed, 100% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (1 added, 100% complete)
+* [`flarum/deck`](https://github.com/flarum/deck) (1 added, 1 changed, 100% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (53 added, 21 changed, 100% complete)
+* [`flarum/gdpr`](https://github.com/flarum/gdpr) (9 added, 1 changed, 100% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (6 added, 5 changed, 100% complete)
+* [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (4 added, 4 changed, 100% complete)
+* [`flarum/realtime`](https://github.com/flarum/realtime) (1 changed, 100% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (5 added, 1 changed, 100% complete)
+* [`fof/oauth`](https://github.com/FriendsOfFlarum/oauth) (3 added, 1 changed, 100% complete)
+* [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (6 added, 100% complete)
+
+
+All changes: [2.0.21...2.0.22](https://github.com/flarum-lang/polish/compare/2.0.21...2.0.22).
+
+
 2.0.21 (2026-12-28)
 -------------------
 
