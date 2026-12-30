@@ -2,12 +2,21 @@
 # Use https://weblate.rob006.net/projects/flarum/fof-username-request/pl/ for translation.
 # You can read more about the process at https://github.com/rob006-software/flarum-translations/wiki.
 
+flarum-gdpr:
+  lib:
+    data:
+      usernamerequests:
+        anonymize_description: 'Twoje prośby o zmianę nazwy użytkownika i pseudonimu zostaną usunięte, łącznie z już rozpatrzonymi.'
+        delete_description: '=> flarum-gdpr.lib.data.usernamerequests.anonymize_description'
+        export_description: 'Twoje prośby o zmianę nazwy użytkownika i pseudonimu wraz z decyzją i jej uzasadnieniem.'
 fof-username-request:
   admin:
     permissions:
       moderate_requests: 'Zatwierdzanie próśb o zmianę nazwy użytkownika lub pseudonimu'
       request_nickname: 'Wysyłanie próśb o zmianę pseudonimu'
       request_username: 'Wysyłanie próśb o zmianę nazwy użytkownika'
+  api:
+    account_anonymized: 'To konto zostało zanonimizowane, więc nie można zmienić jego nazwy.'
   email:
     body:
       approved: "Witaj {recipient_display_name},\n\nTwoja prośba o zmianę nazwy użytkownika na „{new_username}” została zatwierdzona przez {actor_display_name}.\n\nMożesz teraz zalogować się przy użyciu nowej nazwy użytkownika: {login_url}.\n"
@@ -48,6 +57,7 @@ fof-username-request:
       empty_text: 'Nie znaleziono żadnych próśb o zmianę nazwy.'
       nickname_exerpt: 'Wnioskowany pseudonim: {requestedName}'
       nickname_item_text: '{name} poprosił o zmianę pseudonimu'
+      outdated_message: 'Ta prośba została zmieniona, wycofana lub już rozpatrzona, więc Twoja decyzja nie została zapisana. Lista została zaktualizowana.'
       title: '=> fof-username-request.ref.name_change_requests'
       tooltip: '=> fof-username-request.ref.name_change_requests'
       username_exerpt: 'Wnioskowana nazwa użytkownika: {requestedName}'
