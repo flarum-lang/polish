@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+1.10.23 (2026-12-30)
+--------------------
+
+**Updated translations for extensions**:
+
+* [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (5 added, 100% complete)
+
+
+All changes: [1.10.22...1.10.23](https://github.com/flarum-lang/polish/compare/1.10.22...1.10.23).
+
+
 1.10.22 (2026-12-12)
 --------------------
 
