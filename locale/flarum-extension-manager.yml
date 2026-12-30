@@ -155,6 +155,8 @@ flarum-extension-manager:
       learn_more: 'Dowiedz się więcej'
       library: 'Pakiet Composera'
       library_why: 'Biblioteka wymagana przez to forum w jego własnym pliku composer.json. Nie ma strony ustawień, a menedżer rozszerzeń nigdy nie proponuje jej usunięcia.'
+      no_libraries: 'Żadna biblioteka nie jest zainstalowana bezpośrednio.'
+      no_packages: 'Żaden zainstalowany pakiet nie pasuje do tego filtra.'
       open_settings: 'Otwórz ustawienia {name}'
       path_install: 'lokalna kopia robocza'
       path_install_why: 'To rozszerzenie jest dowiązaniem symbolicznym do katalogu na tym serwerze, więc prawdopodobnie właśnie nad nim pracujesz. Menedżer rozszerzeń go nie zastąpi – zaktualizuj je za pomocą gita.'
@@ -163,8 +165,8 @@ flarum-extension-manager:
       remove_confirm: 'Zostaną usunięte z tego serwera – tylko tyle zrobiłby Composer. Stare pliki zostaną zachowane, więc można to wycofać. Tabele w bazie danych i ustawienia rozszerzenia pozostaną bez zmian – usuwa je przycisk „Wyczyść” w samym Flarum. Jeśli nie zamierzasz wracać do tego rozszerzenia, warto najpierw go użyć.'
       remove_confirm_title: 'Usunąć pliki rozszerzenia {name}?'
       remove_files: 'Usuń pliki'
-      repin_confirm: '{count, plural, one {Wymienione poniżej rozszerzenie jest wymagane w dokładnie określonej wersji} few {# wymienione poniżej rozszerzenia są wymagane w dokładnie określonych wersjach} many {# wymienionych poniżej rozszerzeń jest wymaganych w dokładnie określonych wersjach} other {# wymienionego poniżej rozszerzenia jest wymagane w dokładnie określonych wersjach}}, więc zanim cokolwiek zostanie pobrane, plik composer.json zostanie zmieniony tak, aby wymagał {count, plural, one {nowej wersji} other {nowych wersji}}. Wycofanie aktualizacji przywróci również poprzednie wymaganie.'
-      repin_confirm_title: 'Zaktualizować {count, plural, one {to rozszerzenie} few {te # rozszerzenia} many {te # rozszerzeń} other {te # rozszerzenia}}?'
+      repin_confirm: '{count, plural, one {Wymieniony poniżej pakiet jest wymagany w dokładnie określonej wersji} few {# wymienione poniżej pakiety są wymagane w dokładnie określonych wersjach} many {# wymienionych poniżej pakietów jest wymaganych w dokładnie określonych wersjach} other {# wymienionego poniżej pakietu jest wymagane w dokładnie określonych wersjach}}, więc zanim cokolwiek zostanie pobrane, plik composer.json zostanie zmieniony tak, aby wymagał {count, plural, one {nowej wersji} other {nowych wersji}}. Wycofanie aktualizacji przywróci również poprzednie wymaganie.'
+      repin_confirm_title: 'Zaktualizować {count, plural, one {ten pakiet} few {te # pakiety} many {te # pakietów} other {te # pakietu}}?'
       successful_install: 'Rozszerzenie {extension} zostało zainstalowane, przekierowywanie…'
       successful_remove: 'Rozszerzenie zostało usunięte.'
       successful_update: 'Rozszerzenie {extension} zostało zaktualizowane, przekierowywanie…'
@@ -180,8 +182,8 @@ flarum-extension-manager:
       git_needed_token: 'Dodaj token GitHub w sekcji „Źródła”, aby Composer odczytywał je przez API GitHuba: {urls}'
       git_needed_why: 'Composer odczytuje te źródła za pomocą gita, a ten serwer nie pozwala PHP uruchamiać programów, więc aktualizacja zostałaby przerwana, zanim cokolwiek by zmieniła.'
       in_process: 'Działa bez osobnych procesów'
-      in_process_fix: 'Aby uruchamiać Composera w osobnym procesie, poproś dostawcę hostingu o usunięcie proc_open z disable_functions dla tej witryny.'
-      in_process_fix_ini: 'Aby uruchamiać Composera w osobnym procesie, poproś dostawcę hostingu o usunięcie proc_open z disable_functions. To ustawienie pochodzi z {ini} lub z ustawień PHP tej witryny w panelu hostingu.'
+      in_process_fix: 'Aby uruchamiać Composera w osobnym procesie, poproś dostawcę hostingu o usunięcie {functions} z disable_functions dla tej witryny.'
+      in_process_fix_ini: 'Aby uruchamiać Composera w osobnym procesie, poproś dostawcę hostingu o usunięcie {functions} z disable_functions. To ustawienie pochodzi z {ini} lub z ustawień PHP tej witryny w panelu hostingu.'
       in_process_limits: 'Ograniczenia: Composer współdzieli pamięć i czas żądania, więc pierwsza aktualizacja trwa dłużej, dopóki pamięć podręczna Composera jest pusta (pomiar na forum z 346 pakietami i 22 prywatnymi repozytoriami GitHub: około {cold} s za pierwszym razem i około {warm} s po zapełnieniu pamięci podręcznej), a prywatne repozytoria Git wymagają tokenu GitHub lub repozytorium Composera, ponieważ nie można tu uruchomić gita.'
       in_process_no_php: 'Nie znaleziono PHP w wersji wiersza poleceń, za pomocą którego można by uruchomić osobny proces (przyczynę podaje wiersz dotyczący PHP poniżej). Rozwiązanie tego problemu przywróci uruchamianie Composera w osobnym procesie.'
       in_process_why: 'Menedżer rozszerzeń nie może uruchomić osobnego procesu na tym serwerze, więc zamiast tego uruchamia Composera w ramach żądania HTTP. Composer nadal tylko ustala, co się zmieni – menedżer rozszerzeń sam pobiera i podmienia pliki, zapisując każdy krok w dzienniku, więc każdą aktualizację można jak zwykle wycofać.'
@@ -211,7 +213,7 @@ flarum-extension-manager:
       php_setting_saved: 'Zapisano. Menedżer rozszerzeń będzie używać tego PHP.'
       spawn_ok: 'Może uruchamiać Composera jako osobny proces'
       spawn_ok_why: 'Composer działa poza żądaniem HTTP, więc korzysta z własnej pamięci, a jej wyczerpanie nie spowoduje awarii strony.'
-      ssh_differs: 'Jeśli proc_open i PHP działają, gdy testujesz je przez SSH, to nic dziwnego: PHP używane przez SSH to inny program, skonfigurowany oddzielnie od PHP obsługującego Twoją witrynę. Liczy się tutaj konfiguracja witryny.'
+      ssh_differs: 'Jeśli przez SSH te testy wypadają pomyślnie, to nic dziwnego: PHP używane przez SSH to inny program, skonfigurowany oddzielnie od PHP obsługującego Twoją witrynę. Liczy się tutaj konfiguracja witryny.'
       status:
         fail: Problem
         ok: OK
@@ -325,6 +327,7 @@ flarum-extension-manager:
           prerelease: '{version} – wersja przedpremierowa'
           unknown: 'nie udało się sprawdzić'
         description: 'Dodawaj do swojego forum Flarum nowe funkcje i integracje za pomocą rozszerzeń.'
+        empty_libraries: 'Brak bibliotek Flarum do przeglądania. Spróbuj wyszukać pakiet po nazwie.'
         empty_results: 'Packagist nic nie zwrócił. To nietypowe – być może serwis ma chwilowe problemy.'
         extension:
           abandoned_for: 'Nie jest już rozwijane: zamiast niego użyj {replacement}.'
@@ -341,10 +344,11 @@ flarum-extension-manager:
           replaced_why: 'To stara nazwa. Rozszerzenie zostało przeniesione do nowego pakietu, a instalacja pod starą nazwą skończy się zainstalowaniem nowego rozszerzenia z niewłaściwym identyfikatorem, którego nie będzie można włączyć.'
           replacement_installed: '{replacement} jest zainstalowane'
         hint: 'Rozszerzenia Flarum opublikowane w serwisie Packagist, od najczęściej używanych. Porzucone rozszerzenia pojawiają się tylko podczas wyszukiwania.'
+        library_hint: 'Sposób konfiguracji znajdziesz w dokumentacji pakietu. Aby usunąć bibliotekę, użyj Composera.'
         loading_more: Wczytywanie…
-        no_match: 'Nic w serwisie Packagist nie pasuje do „{query}”.'
+        no_match: 'Żaden pakiet w tej kategorii nie pasuje do „{query}”.'
         open_packagist: '{name} w serwisie Packagist'
-        search: 'Szukaj rozszerzenia Flarum w serwisie Packagist'
+        search: 'Szukaj w serwisie Packagist'
         search_button: Szukaj
         searching: Wyszukiwanie…
         server_error: 'Nie udało się wykonać wyszukiwania. Packagist może być nieosiągalny z tego serwera.'
@@ -352,11 +356,12 @@ flarum-extension-manager:
         sort:
           top: 'Najczęściej pobierane'
         tabs:
-          all: Wszystkie
+          all: 'Wszystkie rozszerzenia'
           discover: Odkrywaj
           extensions: Rozszerzenia
           label: Pokaż
           languages: Języki
+          libraries: Biblioteki
           themes: Motywy
           widgets: Widżety
         title: 'Znajdź rozszerzenia'
@@ -451,7 +456,7 @@ flarum-extension-manager:
       check_overdue: 'Sprawdź aktualizacje, aby otrzymać najnowsze poprawki bezpieczeństwa i funkcje swoich rozszerzeń.'
       checking: Sprawdzanie…
       core:
-        blocked: '{count, plural, one {# rozszerzenie nie ma} few {# rozszerzenia nie mają} many {# rozszerzeń nie ma} other {# rozszerzenia nie ma}} wydania działającego z Flarum {version}, więc aktualizacja zostałaby odrzucona. Lista znajduje się poniżej.'
+        blocked: '{count, plural, one {# pakiet nie ma} few {# pakiety nie mają} many {# pakietów nie ma} other {# pakietu nie ma}} wydania działającego z Flarum {version}, więc aktualizacja zostałaby odrzucona. Lista znajduje się poniżej.'
         checking: 'Sprawdzanie {count, plural, one {# kolejnego rozszerzenia} other {# kolejnych rozszerzeń}}…'
         clear: 'Każde zainstalowane rozszerzenie ma wydanie działające z Flarum {version}.'
         confirm: 'To forum działa obecnie na Flarum {from}.{count, plural, =0 {} one { # rozszerzenie wymienione poniżej zostanie zaktualizowane razem z nim, ponieważ jego obecna wersja nie obsługuje nowego Flarum.} few { # rozszerzenia wymienione poniżej zostaną zaktualizowane razem z nim, ponieważ ich obecne wersje nie obsługują nowego Flarum.} many { # rozszerzeń wymienionych poniżej zostanie zaktualizowanych razem z nim, ponieważ ich obecne wersje nie obsługują nowego Flarum.} other { # rozszerzenia wymienionego poniżej zostanie zaktualizowane razem z nim, ponieważ ich obecne wersje nie obsługują nowego Flarum.}} Jeśli po aktualizacji strona nie będzie działać, wszystko zostanie przywrócone.'
@@ -479,8 +484,8 @@ flarum-extension-manager:
       global_update_successful: 'Wszystkie pakiety zostały zaktualizowane.'
       last_update_checked_at: 'Ostatnie sprawdzenie aktualizacji: '
       run_global_update: 'Zaktualizuj wszystko'
-      some_newer: '{count, plural, one {# rozszerzenie ma} few {# rozszerzenia mają} many {# rozszerzeń ma} other {# rozszerzenia ma}} nowszą wersję.'
-      some_newer_and_core: '{count, plural, one {# rozszerzenie ma} few {# rozszerzenia mają} many {# rozszerzeń ma} other {# rozszerzenia ma}} nowszą wersję. Samo Flarum również.'
+      some_newer: '{count, plural, one {# pakiet ma} few {# pakiety mają} many {# pakietów ma} other {# pakietu ma}} nowszą wersję.'
+      some_newer_and_core: '{count, plural, one {# pakiet ma} few {# pakiety mają} many {# pakietów ma} other {# pakietu ma}} nowszą wersję. Samo Flarum również.'
       starting: Uruchamianie…
       up_to_date: 'Wszystko, co można sprawdzić, jest aktualne.'
       update_all: 'Aktualizuj wszystkie ({count})'
@@ -529,7 +534,7 @@ flarum-extension-manager:
       abandoned_no_replacement: 'Pakiet {package} jest porzucony i nie wskazano zamiennika.'
       abandoned_replaced: 'Pakiet {package} jest porzucony – zamiast niego użyj {replacement}.'
       advice_memory: 'Poproś dostawcę hostingu o zwiększenie memory_limit dla tej witryny (256 MB w zupełności wystarczy) lub aktualizuj mniej rozszerzeń naraz.'
-      advice_time: 'Composer zachowuje to, co pobrał, więc ponowne kliknięcie „Aktualizuj” za jakiś czas często pozwala dojść dalej. Jeśli proces nadal będzie przerywany, poproś dostawcę hostingu o zwiększenie max_execution_time dla tej witryny (120 sekund w zupełności wystarczy) lub o zezwolenie na proc_open, aby Composer mógł działać w osobnym procesie.'
+      advice_time: 'Composer zachowuje to, co pobrał, więc ponowne kliknięcie „Aktualizuj” za jakiś czas często pozwala dojść dalej. Jeśli proces nadal będzie przerywany, poproś dostawcę hostingu o zwiększenie max_execution_time dla tej witryny (120 sekund w zupełności wystarczy) lub o włączenie funkcji obsługi procesów wymienionych w sekcji „Ten serwer”.'
       after_update_cut_off: 'Uruchomiono polecenie {command}, ale aktualizacja została przerwana, zanim poznano jego wynik. Nie zostanie ono uruchomione ponownie.'
       after_update_failed: 'Polecenie {command} nie powiodło się. Aktualizacja nie została wycofana.'
       after_update_none: 'Żadne inne rozszerzenie nie ma już nic do uruchomienia.'

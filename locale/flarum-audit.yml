@@ -151,6 +151,7 @@ flarum-audit:
         nickname_requested: 'Poproszono o nowy pseudonim {new_nickname} dla użytkownika {username}'
         password_change_requested: 'Poproszono o zmianę hasła użytkownika {username}'
         password_changed: 'Zmieniono hasło użytkownika {username}'
+        password_confirmation_failed: 'Nieudana próba potwierdzenia hasła użytkownika {username}'
         password_reset_attempted: 'Poproszono o reset hasła użytkownika {username}'
         password_reset_attempted_unmatched: 'Poproszono o reset hasła dla adresu {email} (brak pasującego konta)'
         provider_connected: 'Połączono dostawcę {provider} z kontem użytkownika {username}'

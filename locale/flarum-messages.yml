@@ -120,6 +120,7 @@ flarum-messages:
       latest_button: 'Ostatnio aktywne'
       newest_button: Najnowsze
       oldest_button: Najstarsze
+      toggle_dropdown_accessible_label: 'Zmień sortowanie listy konwersacji'
     message:
       deleted_text: 'Ta wiadomość została usunięta.'
       edited_text: Edytowana
