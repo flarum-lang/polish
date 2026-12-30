@@ -7,7 +7,7 @@ CHANGELOG
 
 **General changes**:
 
-* Updated Flarum core translations (36 added, 22 changed).
+* Updated Flarum core translations (42 added, 22 changed).
 
 
 **Added support for new extensions**:
@@ -18,13 +18,14 @@ CHANGELOG
 **Updated translations for extensions**:
 
 * [`flarum/ai`](https://github.com/flarum/ai) (1 changed, 100% complete)
+* [`flarum/audit`](https://github.com/flarum/audit) (1 added, 100% complete)
 * [`flarum/deck`](https://github.com/flarum/deck) (1 added, 1 changed, 100% complete)
-* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (48 added, 11 changed, 100% complete)
-* [`flarum/gdpr`](https://github.com/flarum/gdpr) (7 added, 1 changed, 100% complete)
-* [`flarum/messages`](https://github.com/flarum/messages) (5 added, 5 changed, 100% complete)
+* [`flarum/extension-manager`](https://github.com/flarum/extension-manager) (53 added, 21 changed, 100% complete)
+* [`flarum/gdpr`](https://github.com/flarum/gdpr) (9 added, 1 changed, 100% complete)
+* [`flarum/messages`](https://github.com/flarum/messages) (6 added, 5 changed, 100% complete)
 * [`flarum/oauth-provider`](https://github.com/flarum/oauth-provider) (4 added, 4 changed, 100% complete)
 * [`flarum/realtime`](https://github.com/flarum/realtime) (1 changed, 100% complete)
-* [`flarum/tags`](https://github.com/flarum/tags) (3 added, 1 changed, 100% complete)
+* [`flarum/tags`](https://github.com/flarum/tags) (5 added, 1 changed, 100% complete)
 * [`fof/oauth`](https://github.com/FriendsOfFlarum/oauth) (3 added, 1 changed, 100% complete)
 * [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) (6 added, 100% complete)
 
