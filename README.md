@@ -1,304 +1,323 @@
-# Polska paczka językowa dla [Flarum](https://flarum.org/)
+# Polish language pack for [Flarum](https://flarum.org/)
 
-[![Latest Stable Version](https://img.shields.io/packagist/v/flarum-lang/polish?color=success&label=stable)](https://packagist.org/packages/flarum-lang/polish) 
-[![Latest Unstable Version](https://img.shields.io/badge/unstable-v1.x--dev-fe7d37)](https://packagist.org/packages/flarum-lang/polish) 
-[![License](https://img.shields.io/packagist/l/flarum-lang/polish)](https://packagist.org/packages/flarum-lang/polish) 
-[![Total Downloads](https://img.shields.io/packagist/dt/flarum-lang/polish)](https://packagist.org/packages/flarum-lang/polish/stats) 
-[![Monthly Downloads](https://img.shields.io/packagist/dm/flarum-lang/polish)](https://packagist.org/packages/flarum-lang/polish/stats) 
+[![Latest Stable Version](https://img.shields.io/packagist/v/flarum-lang/polish?color=success&label=stable)](https://packagist.org/packages/flarum-lang/polish)
+[![License](https://img.shields.io/packagist/l/flarum-lang/polish)](https://packagist.org/packages/flarum-lang/polish)
+[![Total Downloads](https://img.shields.io/packagist/dt/flarum-lang/polish)](https://packagist.org/packages/flarum-lang/polish/stats)
+[![Monthly Downloads](https://img.shields.io/packagist/dm/flarum-lang/polish)](https://packagist.org/packages/flarum-lang/polish/stats)
 
-Paczka zawiera tłumaczenia dla Flarum (kompatybilne z wersją `1.3.0` lub nowszą) oraz niemal wszystkich popularnych rozszerzeń. Pełna lista obsługiwanych rozszerzeń dostępna jest poniżej.
+Polish translations for Flarum and popular extensions ([full list](#translation-status)). Requires Flarum <!-- flarum-version-start -->`1.3.0`<!-- flarum-version-stop --> or newer.
+
+[Przeczytaj po polsku](https://github.com/flarum-lang/polish/blob/master/README-pl.md)
+
+<!-- flarum-lines-start -->
+
+You are viewing the language pack for **Flarum 1.x**. You can check which version your forum uses on the dashboard of the admin panel.
+
+Does your forum use Flarum 2.x? [Go to the language pack for Flarum 2.x](https://github.com/flarum-lang/polish/tree/2.x).
+
+<!-- flarum-lines-stop -->
 
 
-## Instalacja
+## Translating
 
-Rozszerzenie instalujemy za pomocą [Composera](https://getcomposer.org/):
+**[Translate to Polish on Weblate](https://weblate.rob006.net/languages/pl/flarum/)**
+
+Translations are made on Weblate, no coding or Git knowledge is needed. You can also open a pull request in [rob006-software/flarum-translations](https://github.com/rob006-software/flarum-translations/tree/master) (`master` branch, `translations/pl/` directory). Do not edit translation files in this repository, they are generated and your changes would be overwritten.
+
+
+## Maintainers
+
+<!-- maintainers-start -->
+
+This language pack is maintained by [@rob006](https://github.com/rob006). New versions are published after a maintainer approves them, or automatically after about a week if nobody responds.
+
+<!-- maintainers-stop -->
+
+
+## Installation
+
+With [Composer](https://getcomposer.org/), in the directory of your forum:
+
+<!-- install-command-start -->
 
 ```console
 composer require "flarum-lang/polish:*"
 ```
 
-Po czym w panelu admina włączamy rozszerzenie.
+<!-- install-command-stop -->
+
+With [Extension Manager](https://github.com/flarum/extension-manager): find `flarum-lang/polish` in the admin panel and install it.
+
+Then enable the language pack in the admin panel. You can make it the default language on the *Basics* page.
 
 
-## Aktualizacja
-
-Aktualizacje instalujemy za pomocą [Composera](https://getcomposer.org/):
+## Updating
 
 ```console
 composer update flarum-lang/polish
-```
-
-Jeśli lubisz życie na krawędzi, możesz korzystać z wersji niestabilnej (może zawierać niezweryfikowane frazy zaproponowane przez społeczność):
-
-```console
-composer require "flarum-lang/polish:@dev"
-```
-
-Po aktualizacji czyścimy cache:
-
-```console
 php flarum cache:clear
 ```
 
-## Migracja z `rob006/flarum-lang-polish`
+After updating with Extension Manager, clear the cache in the admin panel: open the *Tools* menu on the dashboard and select *Clear Cache*.
 
-Przy wydaniu wersji `1.0.0` paczka zmieniła nazwę z `rob006/flarum-lang-polish` na `flarum-lang/polish`. Jeśli korzystałeś wcześniej z `rob006/flarum-lang-polish`, musisz odinstalować starą paczkę i zainstalować nową:
+
+## Unstable version
+
+The unstable version has the newest translations, before they are reviewed and released. Install it with Composer:
+
+<!-- unstable-command-start -->
 
 ```console
-composer remove rob006/flarum-lang-polish
-composer require "flarum-lang/polish:*"
+composer require "flarum-lang/polish:1.x-dev|2.x-dev"
+php flarum cache:clear
 ```
 
-Po czym w panelu admina włączamy nowe rozszerzenie.
+<!-- unstable-command-stop -->
+
+To go back to stable releases, run the command from [Installation](#installation) and clear the cache.
 
 
-## Znalazłem błąd / Brakuje rozszerzenia X
+## Problems and suggestions
 
-Uwagi oraz błędy można zgłaszać na [GitHubie](https://github.com/flarum-lang/polish/issues) lub na [forum](https://discuss.flarum.org/d/18134-polish-language-pack). Propozycje tłumaczeń można zgłaszać bezpośrednio korzystając z [Weblate](https://weblate.rob006.net/) (wystarczy kliknąć status tłumaczenia na liście poniżej lub na [tej stronie](https://rob006-software.github.io/flarum-translations/master/status/pl.html), aby przejść do tłumaczenia danego rozszerzenia/komponentu).
-
-> [Tłumaczenia można dostosowywać też na poziomie konkretnej instalacji forum](https://rob006.net/blog/jak-nadpisac-lub-dodac-brakujace-tlumaczenia-dla-flarum/). Stworzenie paczki językowej, która będzie odpowiadała każdemu, jest praktycznie niemożliwe. Zmiany specyficzne dla konkretnego forum lepiej ustawiać lokalnie — nie każda fraza jest na tyle uniwersalna, aby mogła znaleźć się w ogólnej paczce językowej.
+Report them in [GitHub issues](https://github.com/flarum-lang/polish/issues) or on the [forum](https://discuss.flarum.org/d/18134).
 
 
-## Status tłumaczeń głównego silnika Flarum
+## Translation status
+
+### Flarum core
 
 | Component | Status |
 | --- | --- |
 | [Core](https://github.com/flarum/flarum-core) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/core/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/core/pl/) |
 | Validation | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/validation/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/validation/pl/) |
 
-
-## Status tłumaczeń dla oficjalnych rozszerzeń
+### Official extensions
 
 <!-- flarum-extensions-list-start -->
 
-| Rozszerzenie | Status |
+| Extension | Status |
 | --- | --- |
-| [`flarum/akismet`](https://github.com/flarum/akismet) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-akismet/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-akismet/pl/) |
-| [`flarum/approval`](https://github.com/flarum/approval) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-approval/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-approval/pl/) |
-| [`flarum/audit`](https://github.com/flarum/audit) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-audit/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-audit/pl/) |
-| [`flarum/bbcode`](https://github.com/flarum/bbcode) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-bbcode/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-bbcode/pl/) |
-| [`flarum/emoji`](https://github.com/flarum/emoji) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-emoji/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-emoji/pl/) |
-| [`flarum/extension-manager`](https://github.com/flarum/extension-manager) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-extension-manager/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-extension-manager/pl/) |
-| [`flarum/flags`](https://github.com/flarum/flags) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-flags/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-flags/pl/) |
-| [`flarum/gdpr`](https://github.com/flarum/gdpr) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-gdpr/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-gdpr/pl/) |
-| [`flarum/likes`](https://github.com/flarum/likes) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-likes/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-likes/pl/) |
-| [`flarum/lock`](https://github.com/flarum/lock) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-lock/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-lock/pl/) |
-| [`flarum/markdown`](https://github.com/flarum/markdown) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-markdown/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-markdown/pl/) |
-| [`flarum/mentions`](https://github.com/flarum/mentions) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-mentions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-mentions/pl/) |
-| [`flarum/nicknames`](https://github.com/flarum/nicknames) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-nicknames/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-nicknames/pl/) |
-| [`flarum/pusher`](https://github.com/flarum/pusher) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-pusher/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-pusher/pl/) |
-| [`flarum/statistics`](https://github.com/flarum/statistics) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-statistics/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-statistics/pl/) |
-| [`flarum/sticky`](https://github.com/flarum/sticky) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-sticky/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-sticky/pl/) |
-| [`flarum/subscriptions`](https://github.com/flarum/subscriptions) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-subscriptions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-subscriptions/pl/) |
-| [`flarum/suspend`](https://github.com/flarum/suspend) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-suspend/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-suspend/pl/) |
-| [`flarum/tags`](https://github.com/flarum/tags) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flarum-tags/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-tags/pl/) |
+| [`flarum/akismet`](https://github.com/flarum/akismet) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-akismet/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-akismet/pl/) |
+| [`flarum/approval`](https://github.com/flarum/approval) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-approval/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-approval/pl/) |
+| [`flarum/audit`](https://github.com/flarum/audit) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-audit/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-audit/pl/) |
+| [`flarum/bbcode`](https://github.com/flarum/bbcode) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-bbcode/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-bbcode/pl/) |
+| [`flarum/emoji`](https://github.com/flarum/emoji) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-emoji/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-emoji/pl/) |
+| [`flarum/extension-manager`](https://github.com/flarum/extension-manager) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-extension-manager/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-extension-manager/pl/) |
+| [`flarum/flags`](https://github.com/flarum/flags) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-flags/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-flags/pl/) |
+| [`flarum/gdpr`](https://github.com/flarum/gdpr) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-gdpr/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-gdpr/pl/) |
+| [`flarum/likes`](https://github.com/flarum/likes) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-likes/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-likes/pl/) |
+| [`flarum/lock`](https://github.com/flarum/lock) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-lock/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-lock/pl/) |
+| [`flarum/markdown`](https://github.com/flarum/markdown) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-markdown/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-markdown/pl/) |
+| [`flarum/mentions`](https://github.com/flarum/mentions) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-mentions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-mentions/pl/) |
+| [`flarum/nicknames`](https://github.com/flarum/nicknames) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-nicknames/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-nicknames/pl/) |
+| [`flarum/pusher`](https://github.com/flarum/pusher) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-pusher/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-pusher/pl/) |
+| [`flarum/statistics`](https://github.com/flarum/statistics) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-statistics/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-statistics/pl/) |
+| [`flarum/sticky`](https://github.com/flarum/sticky) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-sticky/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-sticky/pl/) |
+| [`flarum/subscriptions`](https://github.com/flarum/subscriptions) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-subscriptions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-subscriptions/pl/) |
+| [`flarum/suspend`](https://github.com/flarum/suspend) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-suspend/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-suspend/pl/) |
+| [`flarum/tags`](https://github.com/flarum/tags) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flarum-tags/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flarum-tags/pl/) |
 
 <!-- flarum-extensions-list-stop -->
 
-
-## Status tłumaczeń dla rozszerzeń od Friends of Flarum
+### Friends of Flarum extensions
 
 <!-- fof-extensions-list-start -->
 
-| Rozszerzenie | Status |
+| Extension | Status |
 | --- | --- |
-| [`fof/amazon-affiliation`](https://github.com/FriendsOfFlarum/amazon-affiliation) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-amazon-affiliation/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-amazon-affiliation/pl/) |
-| [`fof/analytics`](https://github.com/FriendsOfFlarum/analytics) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-analytics/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-analytics/pl/) |
-| [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-anti-spam/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-anti-spam/pl/) |
-| [`fof/author-change`](https://github.com/FriendsOfFlarum/author-change) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-author-change/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-author-change/pl/) |
-| [`fof/badges`](https://github.com/FriendsOfFlarum/badges) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-badges/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-badges/pl/) |
-| [`fof/ban-ips`](https://github.com/FriendsOfFlarum/ban-ips) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-ban-ips/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-ban-ips/pl/) |
-| [`fof/best-answer`](https://github.com/FriendsOfFlarum/best-answer) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-best-answer/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-best-answer/pl/) |
-| [`fof/blog`](https://github.com/FriendsOfFlarum/blog) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-blog/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-blog/pl/) |
-| [`fof/bookmarks`](https://github.com/FriendsOfFlarum/bookmarks) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-bookmarks/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-bookmarks/pl/) |
-| [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-byobu/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-byobu/pl/) |
-| [`fof/categories`](https://github.com/FriendsOfFlarum/categories) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-categories/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-categories/pl/) |
-| [`fof/checklist`](https://github.com/FriendsOfFlarum/checklist) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-checklist/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-checklist/pl/) |
-| [`fof/clockwork`](https://github.com/FriendsOfFlarum/clockwork) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-clockwork/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-clockwork/pl/) |
-| [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-cookie-consent/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-cookie-consent/pl/) |
-| [`fof/custom-footer`](https://github.com/FriendsOfFlarum/custom-footer) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-custom-footer/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-custom-footer/pl/) |
-| [`fof/default-group`](https://github.com/FriendsOfFlarum/default-group) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-default-group/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-default-group/pl/) |
-| [`fof/default-user-preferences`](https://github.com/FriendsOfFlarum/default-user-preferences) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-default-user-preferences/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-default-user-preferences/pl/) |
-| [`fof/discussion-language`](https://github.com/FriendsOfFlarum/discussion-language) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-discussion-language/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-discussion-language/pl/) |
-| [`fof/discussion-templates`](https://github.com/FriendsOfFlarum/discussion-templates) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-discussion-templates/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-discussion-templates/pl/) |
-| [`fof/discussion-thumbnail`](https://github.com/FriendsOfFlarum/discussion-thumbnail) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-discussion-thumbnail/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-discussion-thumbnail/pl/) |
-| [`fof/discussion-views`](https://github.com/FriendsOfFlarum/discussion-views) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-discussion-views/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-discussion-views/pl/) |
-| [`fof/disposable-emails`](https://github.com/FriendsOfFlarum/disposable-emails) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-disposable-emails/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-disposable-emails/pl/) |
-| [`fof/doorman`](https://github.com/FriendsOfFlarum/doorman) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-doorman/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-doorman/pl/) |
-| [`fof/drafts`](https://github.com/FriendsOfFlarum/drafts) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-drafts/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-drafts/pl/) |
-| [`fof/filter`](https://github.com/FriendsOfFlarum/filter) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-filter/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-filter/pl/) |
-| [`fof/first-post-approval`](https://github.com/FriendsOfFlarum/first-post-approval) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-first-post-approval/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-first-post-approval/pl/) |
-| [`fof/follow-tags`](https://github.com/FriendsOfFlarum/follow-tags) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-follow-tags/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-follow-tags/pl/) |
-| [`fof/formatting`](https://github.com/FriendsOfFlarum/formatting) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-formatting/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-formatting/pl/) |
-| [`fof/forum-statistics-widget`](https://github.com/FriendsOfFlarum/forum-statistics-widget) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-forum-statistics-widget/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-forum-statistics-widget/pl/) |
-| [`fof/forum-stats-widget`](https://github.com/FriendsOfFlarum/forum-stats-widget) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-forum-stats-widget/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-forum-stats-widget/pl/) |
-| [`fof/forum-widgets-core`](https://github.com/FriendsOfFlarum/forum-widgets-core) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-forum-widgets-core/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-forum-widgets-core/pl/) |
-| [`fof/frontpage`](https://github.com/FriendsOfFlarum/frontpage) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-frontpage/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-frontpage/pl/) |
-| [`fof/gamification`](https://github.com/FriendsOfFlarum/gamification) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-gamification/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-gamification/pl/) |
-| [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-geoip/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-geoip/pl/) |
-| [`fof/github-sponsors`](https://github.com/FriendsOfFlarum/github-sponsors) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-github-sponsors/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-github-sponsors/pl/) |
-| [`fof/horizon`](https://github.com/FriendsOfFlarum/horizon) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-horizon/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-horizon/pl/) |
-| [`fof/html-errors`](https://github.com/FriendsOfFlarum/html-errors) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-html-errors/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-html-errors/pl/) |
-| [`fof/ignore-users`](https://github.com/FriendsOfFlarum/ignore-users) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-ignore-users/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-ignore-users/pl/) |
-| [`fof/impersonate`](https://github.com/FriendsOfFlarum/impersonate) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-impersonate/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-impersonate/pl/) |
-| [`fof/linguist`](https://github.com/FriendsOfFlarum/linguist) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-linguist/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-linguist/pl/) |
-| [`fof/links`](https://github.com/FriendsOfFlarum/links) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-links/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-links/pl/) |
-| [`fof/mailing`](https://github.com/FriendsOfFlarum/mailing) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-mailing/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-mailing/pl/) |
-| [`fof/mark-unread`](https://github.com/FriendsOfFlarum/mark-unread) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-mark-unread/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-mark-unread/pl/) |
-| [`fof/mason`](https://github.com/FriendsOfFlarum/mason) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-mason/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-mason/pl/) |
-| [`fof/masquerade`](https://github.com/FriendsOfFlarum/masquerade) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-masquerade/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-masquerade/pl/) |
-| [`fof/merge-discussions`](https://github.com/FriendsOfFlarum/merge-discussions) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-merge-discussions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-merge-discussions/pl/) |
-| [`fof/moderator-notes`](https://github.com/FriendsOfFlarum/moderator-notes) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-moderator-notes/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-moderator-notes/pl/) |
-| [`fof/moderator-warnings`](https://github.com/FriendsOfFlarum/moderator-warnings) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-moderator-warnings/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-moderator-warnings/pl/) |
-| [`fof/move-posts`](https://github.com/FriendsOfFlarum/move-posts) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-move-posts/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-move-posts/pl/) |
-| [`fof/news-widget`](https://github.com/FriendsOfFlarum/news-widget) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-news-widget/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-news-widget/pl/) |
-| [`fof/nightmode`](https://github.com/FriendsOfFlarum/nightmode) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-nightmode/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-nightmode/pl/) |
-| [`fof/oauth`](https://github.com/FriendsOfFlarum/oauth) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-oauth/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-oauth/pl/) |
-| [`fof/online-users-widget`](https://github.com/FriendsOfFlarum/online-users-widget) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-online-users-widget/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-online-users-widget/pl/) |
-| [`fof/open-collective`](https://github.com/FriendsOfFlarum/open-collective) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-open-collective/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-open-collective/pl/) |
-| [`fof/pages`](https://github.com/FriendsOfFlarum/pages) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-pages/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-pages/pl/) |
-| [`fof/passport`](https://github.com/FriendsOfFlarum/passport) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-passport/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-passport/pl/) |
-| [`fof/photoswipe`](https://github.com/FriendsOfFlarum/photoswipe) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-photoswipe/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-photoswipe/pl/) |
-| [`fof/polls`](https://github.com/FriendsOfFlarum/polls) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-polls/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-polls/pl/) |
-| [`fof/pretty-mail`](https://github.com/FriendsOfFlarum/pretty-mail) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-pretty-mail/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-pretty-mail/pl/) |
-| [`fof/prevent-necrobumping`](https://github.com/FriendsOfFlarum/prevent-necrobumping) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-prevent-necrobumping/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-prevent-necrobumping/pl/) |
-| [`fof/profile-image-crop`](https://github.com/FriendsOfFlarum/profile-image-crop) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-profile-image-crop/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-profile-image-crop/pl/) |
-| [`fof/pwa`](https://github.com/FriendsOfFlarum/pwa) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-pwa/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-pwa/pl/) |
-| [`fof/pwned-passwords`](https://github.com/FriendsOfFlarum/pwned-passwords) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-pwned-passwords/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-pwned-passwords/pl/) |
-| [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-reactions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-reactions/pl/) |
-| [`fof/recaptcha`](https://github.com/FriendsOfFlarum/recaptcha) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-recaptcha/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-recaptcha/pl/) |
-| [`fof/rich-text`](https://github.com/FriendsOfFlarum/rich-text) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-rich-text/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-rich-text/pl/) |
-| [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-secure-https/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-secure-https/pl/) |
-| [`fof/sentry`](https://github.com/FriendsOfFlarum/sentry) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-sentry/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-sentry/pl/) |
-| [`fof/seo`](https://github.com/FriendsOfFlarum/seo) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-seo/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-seo/pl/) |
-| [`fof/share-social`](https://github.com/FriendsOfFlarum/share-social) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-share-social/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-share-social/pl/) |
-| [`fof/signature`](https://github.com/FriendsOfFlarum/signature) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-signature/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-signature/pl/) |
-| [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-sitemap/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-sitemap/pl/) |
-| [`fof/socialprofile`](https://github.com/FriendsOfFlarum/socialprofile) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-socialprofile/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-socialprofile/pl/) |
-| [`fof/split`](https://github.com/FriendsOfFlarum/split) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-split/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-split/pl/) |
-| [`fof/subscribed`](https://github.com/FriendsOfFlarum/subscribed) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-subscribed/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-subscribed/pl/) |
-| [`fof/synopsis`](https://github.com/FriendsOfFlarum/synopsis) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-synopsis/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-synopsis/pl/) |
-| [`fof/terms`](https://github.com/FriendsOfFlarum/terms) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-terms/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-terms/pl/) |
-| [`fof/top-posters-widget`](https://github.com/FriendsOfFlarum/top-posters-widget) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-top-posters-widget/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-top-posters-widget/pl/) |
-| [`fof/upgrade-advisor`](https://github.com/FriendsOfFlarum/upgrade-advisor) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-upgrade-advisor/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-upgrade-advisor/pl/) |
-| [`fof/upload`](https://github.com/FriendsOfFlarum/upload) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-upload/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-upload/pl/) |
-| [`fof/user-bio`](https://github.com/FriendsOfFlarum/user-bio) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-user-bio/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-user-bio/pl/) |
-| [`fof/user-directory`](https://github.com/FriendsOfFlarum/user-directory) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-user-directory/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-user-directory/pl/) |
-| [`fof/usercard-stats`](https://github.com/FriendsOfFlarum/usercard-stats) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-usercard-stats/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-usercard-stats/pl/) |
-| [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-username-request/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-username-request/pl/) |
-| [`fof/webhooks`](https://github.com/FriendsOfFlarum/webhooks) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/fof-webhooks/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-webhooks/pl/) |
+| [`fof/amazon-affiliation`](https://github.com/FriendsOfFlarum/amazon-affiliation) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-amazon-affiliation/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-amazon-affiliation/pl/) |
+| [`fof/analytics`](https://github.com/FriendsOfFlarum/analytics) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-analytics/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-analytics/pl/) |
+| [`fof/anti-spam`](https://github.com/FriendsOfFlarum/anti-spam) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-anti-spam/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-anti-spam/pl/) |
+| [`fof/author-change`](https://github.com/FriendsOfFlarum/author-change) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-author-change/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-author-change/pl/) |
+| [`fof/badges`](https://github.com/FriendsOfFlarum/badges) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-badges/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-badges/pl/) |
+| [`fof/ban-ips`](https://github.com/FriendsOfFlarum/ban-ips) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-ban-ips/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-ban-ips/pl/) |
+| [`fof/best-answer`](https://github.com/FriendsOfFlarum/best-answer) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-best-answer/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-best-answer/pl/) |
+| [`fof/blog`](https://github.com/FriendsOfFlarum/blog) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-blog/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-blog/pl/) |
+| [`fof/bookmarks`](https://github.com/FriendsOfFlarum/bookmarks) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-bookmarks/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-bookmarks/pl/) |
+| [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-byobu/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-byobu/pl/) |
+| [`fof/categories`](https://github.com/FriendsOfFlarum/categories) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-categories/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-categories/pl/) |
+| [`fof/checklist`](https://github.com/FriendsOfFlarum/checklist) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-checklist/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-checklist/pl/) |
+| [`fof/clockwork`](https://github.com/FriendsOfFlarum/clockwork) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-clockwork/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-clockwork/pl/) |
+| [`fof/cookie-consent`](https://github.com/FriendsOfFlarum/cookie-consent) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-cookie-consent/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-cookie-consent/pl/) |
+| [`fof/custom-footer`](https://github.com/FriendsOfFlarum/custom-footer) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-custom-footer/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-custom-footer/pl/) |
+| [`fof/default-group`](https://github.com/FriendsOfFlarum/default-group) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-default-group/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-default-group/pl/) |
+| [`fof/default-user-preferences`](https://github.com/FriendsOfFlarum/default-user-preferences) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-default-user-preferences/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-default-user-preferences/pl/) |
+| [`fof/discussion-language`](https://github.com/FriendsOfFlarum/discussion-language) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-discussion-language/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-discussion-language/pl/) |
+| [`fof/discussion-templates`](https://github.com/FriendsOfFlarum/discussion-templates) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-discussion-templates/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-discussion-templates/pl/) |
+| [`fof/discussion-thumbnail`](https://github.com/FriendsOfFlarum/discussion-thumbnail) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-discussion-thumbnail/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-discussion-thumbnail/pl/) |
+| [`fof/discussion-views`](https://github.com/FriendsOfFlarum/discussion-views) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-discussion-views/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-discussion-views/pl/) |
+| [`fof/disposable-emails`](https://github.com/FriendsOfFlarum/disposable-emails) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-disposable-emails/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-disposable-emails/pl/) |
+| [`fof/doorman`](https://github.com/FriendsOfFlarum/doorman) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-doorman/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-doorman/pl/) |
+| [`fof/drafts`](https://github.com/FriendsOfFlarum/drafts) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-drafts/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-drafts/pl/) |
+| [`fof/filter`](https://github.com/FriendsOfFlarum/filter) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-filter/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-filter/pl/) |
+| [`fof/first-post-approval`](https://github.com/FriendsOfFlarum/first-post-approval) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-first-post-approval/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-first-post-approval/pl/) |
+| [`fof/follow-tags`](https://github.com/FriendsOfFlarum/follow-tags) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-follow-tags/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-follow-tags/pl/) |
+| [`fof/formatting`](https://github.com/FriendsOfFlarum/formatting) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-formatting/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-formatting/pl/) |
+| [`fof/forum-statistics-widget`](https://github.com/FriendsOfFlarum/forum-statistics-widget) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-forum-statistics-widget/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-forum-statistics-widget/pl/) |
+| [`fof/forum-stats-widget`](https://github.com/FriendsOfFlarum/forum-stats-widget) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-forum-stats-widget/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-forum-stats-widget/pl/) |
+| [`fof/forum-widgets-core`](https://github.com/FriendsOfFlarum/forum-widgets-core) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-forum-widgets-core/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-forum-widgets-core/pl/) |
+| [`fof/frontpage`](https://github.com/FriendsOfFlarum/frontpage) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-frontpage/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-frontpage/pl/) |
+| [`fof/gamification`](https://github.com/FriendsOfFlarum/gamification) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-gamification/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-gamification/pl/) |
+| [`fof/geoip`](https://github.com/FriendsOfFlarum/geoip) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-geoip/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-geoip/pl/) |
+| [`fof/github-sponsors`](https://github.com/FriendsOfFlarum/github-sponsors) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-github-sponsors/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-github-sponsors/pl/) |
+| [`fof/horizon`](https://github.com/FriendsOfFlarum/horizon) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-horizon/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-horizon/pl/) |
+| [`fof/html-errors`](https://github.com/FriendsOfFlarum/html-errors) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-html-errors/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-html-errors/pl/) |
+| [`fof/ignore-users`](https://github.com/FriendsOfFlarum/ignore-users) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-ignore-users/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-ignore-users/pl/) |
+| [`fof/impersonate`](https://github.com/FriendsOfFlarum/impersonate) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-impersonate/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-impersonate/pl/) |
+| [`fof/linguist`](https://github.com/FriendsOfFlarum/linguist) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-linguist/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-linguist/pl/) |
+| [`fof/links`](https://github.com/FriendsOfFlarum/links) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-links/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-links/pl/) |
+| [`fof/mailing`](https://github.com/FriendsOfFlarum/mailing) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-mailing/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-mailing/pl/) |
+| [`fof/mark-unread`](https://github.com/FriendsOfFlarum/mark-unread) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-mark-unread/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-mark-unread/pl/) |
+| [`fof/mason`](https://github.com/FriendsOfFlarum/mason) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-mason/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-mason/pl/) |
+| [`fof/masquerade`](https://github.com/FriendsOfFlarum/masquerade) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-masquerade/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-masquerade/pl/) |
+| [`fof/merge-discussions`](https://github.com/FriendsOfFlarum/merge-discussions) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-merge-discussions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-merge-discussions/pl/) |
+| [`fof/moderator-notes`](https://github.com/FriendsOfFlarum/moderator-notes) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-moderator-notes/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-moderator-notes/pl/) |
+| [`fof/moderator-warnings`](https://github.com/FriendsOfFlarum/moderator-warnings) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-moderator-warnings/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-moderator-warnings/pl/) |
+| [`fof/move-posts`](https://github.com/FriendsOfFlarum/move-posts) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-move-posts/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-move-posts/pl/) |
+| [`fof/news-widget`](https://github.com/FriendsOfFlarum/news-widget) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-news-widget/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-news-widget/pl/) |
+| [`fof/nightmode`](https://github.com/FriendsOfFlarum/nightmode) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-nightmode/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-nightmode/pl/) |
+| [`fof/oauth`](https://github.com/FriendsOfFlarum/oauth) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-oauth/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-oauth/pl/) |
+| [`fof/online-users-widget`](https://github.com/FriendsOfFlarum/online-users-widget) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-online-users-widget/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-online-users-widget/pl/) |
+| [`fof/open-collective`](https://github.com/FriendsOfFlarum/open-collective) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-open-collective/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-open-collective/pl/) |
+| [`fof/pages`](https://github.com/FriendsOfFlarum/pages) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-pages/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-pages/pl/) |
+| [`fof/passport`](https://github.com/FriendsOfFlarum/passport) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-passport/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-passport/pl/) |
+| [`fof/photoswipe`](https://github.com/FriendsOfFlarum/photoswipe) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-photoswipe/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-photoswipe/pl/) |
+| [`fof/polls`](https://github.com/FriendsOfFlarum/polls) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-polls/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-polls/pl/) |
+| [`fof/pretty-mail`](https://github.com/FriendsOfFlarum/pretty-mail) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-pretty-mail/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-pretty-mail/pl/) |
+| [`fof/prevent-necrobumping`](https://github.com/FriendsOfFlarum/prevent-necrobumping) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-prevent-necrobumping/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-prevent-necrobumping/pl/) |
+| [`fof/profile-image-crop`](https://github.com/FriendsOfFlarum/profile-image-crop) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-profile-image-crop/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-profile-image-crop/pl/) |
+| [`fof/pwa`](https://github.com/FriendsOfFlarum/pwa) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-pwa/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-pwa/pl/) |
+| [`fof/pwned-passwords`](https://github.com/FriendsOfFlarum/pwned-passwords) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-pwned-passwords/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-pwned-passwords/pl/) |
+| [`fof/reactions`](https://github.com/FriendsOfFlarum/reactions) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-reactions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-reactions/pl/) |
+| [`fof/recaptcha`](https://github.com/FriendsOfFlarum/recaptcha) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-recaptcha/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-recaptcha/pl/) |
+| [`fof/rich-text`](https://github.com/FriendsOfFlarum/rich-text) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-rich-text/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-rich-text/pl/) |
+| [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-secure-https/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-secure-https/pl/) |
+| [`fof/sentry`](https://github.com/FriendsOfFlarum/sentry) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-sentry/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-sentry/pl/) |
+| [`fof/seo`](https://github.com/FriendsOfFlarum/seo) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-seo/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-seo/pl/) |
+| [`fof/share-social`](https://github.com/FriendsOfFlarum/share-social) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-share-social/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-share-social/pl/) |
+| [`fof/signature`](https://github.com/FriendsOfFlarum/signature) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-signature/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-signature/pl/) |
+| [`fof/sitemap`](https://github.com/FriendsOfFlarum/sitemap) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-sitemap/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-sitemap/pl/) |
+| [`fof/socialprofile`](https://github.com/FriendsOfFlarum/socialprofile) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-socialprofile/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-socialprofile/pl/) |
+| [`fof/split`](https://github.com/FriendsOfFlarum/split) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-split/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-split/pl/) |
+| [`fof/subscribed`](https://github.com/FriendsOfFlarum/subscribed) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-subscribed/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-subscribed/pl/) |
+| [`fof/synopsis`](https://github.com/FriendsOfFlarum/synopsis) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-synopsis/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-synopsis/pl/) |
+| [`fof/terms`](https://github.com/FriendsOfFlarum/terms) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-terms/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-terms/pl/) |
+| [`fof/top-posters-widget`](https://github.com/FriendsOfFlarum/top-posters-widget) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-top-posters-widget/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-top-posters-widget/pl/) |
+| [`fof/upgrade-advisor`](https://github.com/FriendsOfFlarum/upgrade-advisor) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-upgrade-advisor/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-upgrade-advisor/pl/) |
+| [`fof/upload`](https://github.com/FriendsOfFlarum/upload) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-upload/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-upload/pl/) |
+| [`fof/user-bio`](https://github.com/FriendsOfFlarum/user-bio) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-user-bio/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-user-bio/pl/) |
+| [`fof/user-directory`](https://github.com/FriendsOfFlarum/user-directory) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-user-directory/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-user-directory/pl/) |
+| [`fof/usercard-stats`](https://github.com/FriendsOfFlarum/usercard-stats) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-usercard-stats/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-usercard-stats/pl/) |
+| [`fof/username-request`](https://github.com/FriendsOfFlarum/username-request) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-username-request/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-username-request/pl/) |
+| [`fof/webhooks`](https://github.com/FriendsOfFlarum/webhooks) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/fof-webhooks/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/fof-webhooks/pl/) |
 
 <!-- fof-extensions-list-stop -->
 
-
-## Status tłumaczeń dla rozszerzeń społeczności
+### Community extensions
 
 <!-- various-extensions-list-start -->
 
-| Rozszerzenie | Status |
+| Extension | Status |
 | --- | --- |
-| [`acpl/flarum-lscache`](https://github.com/android-com-pl/flarum-lscache) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/acpl-lscache/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/acpl-lscache/pl/) |
-| [`acpl/mobile-tab`](https://github.com/android-com-pl/mobile-tab) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/acpl-mobile-tab/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/acpl-mobile-tab/pl/) |
-| [`acpl/my-tags`](https://github.com/android-com-pl/my-tags) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/acpl-my-tags/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/acpl-my-tags/pl/) |
-| [`akr/chevereto`](https://github.com/AKR-Developers/flarum-chevereto) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/akr-chevereto/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/akr-chevereto/pl/) |
-| [`antoinefr/flarum-ext-money`](https://github.com/AntoineFr/flarum-ext-money) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/antoinefr-money/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/antoinefr-money/pl/) |
-| [`askvortsov/flarum-auto-moderator`](https://github.com/askvortsov1/flarum-automod) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/askvortsov-auto-moderator/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/askvortsov-auto-moderator/pl/) |
-| [`askvortsov/flarum-help-tags`](https://github.com/askvortsov1/flarum-help-tags) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/askvortsov-help-tags/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/askvortsov-help-tags/pl/) |
-| [`askvortsov/flarum-markdown-tables`](https://github.com/askvortsov1/flarum-markdown-tables) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/askvortsov-markdown-tables/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/askvortsov-markdown-tables/pl/) |
-| [`askvortsov/flarum-pwa`](https://github.com/askvortsov1/flarum-pwa) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/askvortsov-pwa/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/askvortsov-pwa/pl/) |
-| [`askvortsov/flarum-rich-text`](https://github.com/askvortsov1/flarum-rich-text) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/askvortsov-rich-text/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/askvortsov-rich-text/pl/) |
-| [`askvortsov/flarum-saml`](https://github.com/askvortsov1/flarum-saml) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/askvortsov-saml/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/askvortsov-saml/pl/) |
-| [`blomstra/mark-unread`](https://github.com/blomstra/flarum-ext-mark-unread) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/blomstra-mark-unread/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/blomstra-mark-unread/pl/) |
-| [`cadiducho/bbcode`](https://github.com/EdorasMinecraft/BBcode) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/cadiducho-bbcode/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/cadiducho-bbcode/pl/) |
-| [`clarkwinkelmann/catch-the-fish`](https://github.com/clarkwinkelmann/catch-the-fish) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-catch-the-fish/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-catch-the-fish/pl/) |
-| [`clarkwinkelmann/flarum-ext-author-change`](https://github.com/clarkwinkelmann/flarum-ext-author-change) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-author-change/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-author-change/pl/) |
-| [`clarkwinkelmann/flarum-ext-carving-contest`](https://github.com/clarkwinkelmann/flarum-ext-carving-contest) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-carving-contest/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-carving-contest/pl/) |
-| [`clarkwinkelmann/flarum-ext-colorful-borders`](https://github.com/clarkwinkelmann/flarum-ext-colorful-borders) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-colorful-borders/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-colorful-borders/pl/) |
-| [`clarkwinkelmann/flarum-ext-create-user-modal`](https://github.com/clarkwinkelmann/flarum-ext-create-user-modal) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-create-user-modal/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-create-user-modal/pl/) |
-| [`clarkwinkelmann/flarum-ext-discussion-bookmarks`](https://github.com/clarkwinkelmann/flarum-ext-discussion-bookmarks) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-discussion-bookmarks/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-discussion-bookmarks/pl/) |
-| [`clarkwinkelmann/flarum-ext-email-as-display-name`](https://github.com/clarkwinkelmann/flarum-ext-email-as-display-name) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-email-as-display-name/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-email-as-display-name/pl/) |
-| [`clarkwinkelmann/flarum-ext-emojionearea`](https://github.com/clarkwinkelmann/flarum-ext-emojionearea) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-emojionearea/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-emojionearea/pl/) |
-| [`clarkwinkelmann/flarum-ext-first-post-approval`](https://github.com/clarkwinkelmann/flarum-ext-first-post-approval) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-first-post-approval/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-first-post-approval/pl/) |
-| [`clarkwinkelmann/flarum-ext-follow-tags-prompt`](https://github.com/clarkwinkelmann/flarum-ext-follow-tags-prompt) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-follow-tags-prompt/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-follow-tags-prompt/pl/) |
-| [`clarkwinkelmann/flarum-ext-ipsum-autocomplete`](https://github.com/clarkwinkelmann/flarum-ext-ipsum-autocomplete) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-ipsum-autocomplete/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-ipsum-autocomplete/pl/) |
-| [`clarkwinkelmann/flarum-ext-likes-received`](https://github.com/clarkwinkelmann/flarum-ext-likes-received) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-likes-received/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-likes-received/pl/) |
-| [`clarkwinkelmann/flarum-ext-passwordless`](https://github.com/clarkwinkelmann/flarum-ext-passwordless) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-passwordless/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-passwordless/pl/) |
-| [`clarkwinkelmann/flarum-ext-popular-discussion-badge`](https://github.com/clarkwinkelmann/flarum-ext-popular-discussion-badge) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-popular-discussion-badge/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-popular-discussion-badge/pl/) |
-| [`clarkwinkelmann/flarum-ext-post-bookmarks`](https://github.com/clarkwinkelmann/flarum-ext-post-bookmarks) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-post-bookmarks/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-post-bookmarks/pl/) |
-| [`clarkwinkelmann/flarum-ext-post-permissions`](https://github.com/clarkwinkelmann/flarum-ext-post-permissions) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-post-permissions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-post-permissions/pl/) |
-| [`clarkwinkelmann/flarum-ext-scratchpad`](https://github.com/clarkwinkelmann/flarum-ext-scratchpad) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-scratchpad/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-scratchpad/pl/) |
-| [`clarkwinkelmann/flarum-ext-see-past-first-post`](https://github.com/clarkwinkelmann/flarum-ext-see-past-first-post) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-see-past-first-post/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-see-past-first-post/pl/) |
-| [`clarkwinkelmann/flarum-ext-shadow-ban`](https://github.com/clarkwinkelmann/flarum-ext-shadow-ban) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-shadow-ban/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-shadow-ban/pl/) |
-| [`clarkwinkelmann/flarum-ext-status`](https://github.com/clarkwinkelmann/flarum-ext-status) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-status/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-status/pl/) |
-| [`clarkwinkelmann/flarum-ext-who-read`](https://github.com/clarkwinkelmann/flarum-ext-who-read) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-who-read/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-who-read/pl/) |
-| [`club-1/flarum-ext-cross-references`](https://github.com/club-1/flarum-ext-cross-references) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/club-1-cross-references/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/club-1-cross-references/pl/) |
-| [`datlechin/flarum-bbcode-hide-content`](https://github.com/datlechin/flarum-bbcode-hide-content) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/datlechin-bbcode-hide-content/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datlechin-bbcode-hide-content/pl/) |
-| [`datlechin/flarum-birthdays`](https://github.com/datlechin/flarum-birthdays) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/datlechin-birthdays/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datlechin-birthdays/pl/) |
-| [`datlechin/flarum-copy-links`](https://github.com/datlechin/flarum-copy-links) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/datlechin-copy-links/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datlechin-copy-links/pl/) |
-| [`datlechin/flarum-discussion-overview`](https://github.com/datlechin/flarum-discussion-overview) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/datlechin-discussion-overview/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datlechin-discussion-overview/pl/) |
-| [`datlechin/flarum-keyboard-shortcuts`](https://github.com/datlechin/flarum-keyboard-shortcuts) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/datlechin-keyboard-shortcuts/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datlechin-keyboard-shortcuts/pl/) |
-| [`datlechin/flarum-more-discussions`](https://github.com/datlechin/flarum-more-discussions) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/datlechin-more-discussions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datlechin-more-discussions/pl/) |
-| [`datlechin/flarum-signup-button`](https://github.com/datlechin/flarum-signup-button) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/datlechin-signup-button/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datlechin-signup-button/pl/) |
-| [`dem13n/topic-starter-label`](https://github.com/Dem13n/topic-starter-label) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/dem13n-topic-starter-label/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/dem13n-topic-starter-label/pl/) |
-| [`flectar/flarum-turnstile`](https://github.com/flectar/flarum-ext-turnstile) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/flectar-turnstile/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flectar-turnstile/pl/) |
-| [`glowingblue/author-filter`](https://github.com/glowingblue/flarum-ext-author-filter) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/glowingblue-author-filter/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/glowingblue-author-filter/pl/) |
-| [`glowingblue/password-strength`](https://github.com/glowingblue/flarum-ext-password-strength) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/glowingblue-password-strength/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/glowingblue-password-strength/pl/) |
-| [`gtdxyz/flarum-ext-badges`](https://github.com/daocatt/flarum-ext-badges) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/gtdxyz-badges/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/gtdxyz-badges/pl/) |
-| [`huseyinfiliz/flarum-diff`](https://github.com/huseyinfiliz/flarum-diff) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/huseyinfiliz-diff/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/huseyinfiliz-diff/pl/) |
-| [`ianm/follow-users`](https://github.com/imorland/follow-users) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/ianm-follow-users/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/ianm-follow-users/pl/) |
-| [`ianm/html-head`](https://github.com/imorland/html-head) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/ianm-html-head/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/ianm-html-head/pl/) |
-| [`ianm/level-ranks`](https://github.com/imorland/level-ranks) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/ianm-level-ranks/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/ianm-level-ranks/pl/) |
-| [`ianm/syndication`](https://github.com/imorland/syndication) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/ianm-syndication/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/ianm-syndication/pl/) |
-| [`ianm/twofactor`](https://github.com/imorland/flarum-ext-twofactor) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/ianm-twofactor/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/ianm-twofactor/pl/) |
-| [`jslirola/flarum-ext-login2seeplus`](https://github.com/jslirola/flarum-ext-login2seeplus) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/jslirola-login2seeplus/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/jslirola-login2seeplus/pl/) |
-| [`justoverclock/flarum-ext-hashtag`](https://github.com/justoverclockl/flarum-ext-hashtag) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/justoverclock-hashtag/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/justoverclock-hashtag/pl/) |
-| [`justoverclock/flarum-ext-keywords`](https://github.com/justoverclockl/flarum-ext-keywords) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/justoverclock-keywords/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/justoverclock-keywords/pl/) |
-| [`justoverclock/flarum-ext-welcomebox`](https://github.com/justoverclockl/flarum-ext-welcomebox) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/justoverclock-welcomebox/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/justoverclock-welcomebox/pl/) |
-| [`justoverclock/hot-discussions`](https://github.com/justoverclockl/hot-discussions) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/justoverclock-hot-discussions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/justoverclock-hot-discussions/pl/) |
-| [`justoverclock/hot-discussions-cards`](https://github.com/justoverclockl/hot-discussions-cards) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/justoverclock-hot-discussions-cards/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/justoverclock-hot-discussions-cards/pl/) |
-| [`justoverclock/user-statistics`](https://github.com/justoverclockl/user-statistics) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/justoverclock-user-statistics/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/justoverclock-user-statistics/pl/) |
-| [`katosdev/signature`](https://github.com/katosdev/signature) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/katosdev-signature/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/katosdev-signature/pl/) |
-| [`littlecxm/flarum-reply-to-see`](https://github.com/littlecxm/flarum-reply-to-see) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/littlecxm-reply-to-see/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/littlecxm-reply-to-see/pl/) |
-| [`maicol07/flarum-ext-sso`](https://github.com/maicol07/flarum-ext-sso) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/maicol07-sso/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/maicol07-sso/pl/) |
-| [`malago/flarum-ads`](https://github.com/malago86/flarum-ads) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/malago-ads/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/malago-ads/pl/) |
-| [`matteocontrini/flarum-imgur-upload`](https://github.com/matteocontrini/flarum-imgur-upload) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/matteocontrini-imgur-upload/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/matteocontrini-imgur-upload/pl/) |
-| [`michaelbelgium/flarum-discussion-views`](https://github.com/MichaelBelgium/flarum-discussion-views) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/michaelbelgium-discussion-views/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/michaelbelgium-discussion-views/pl/) |
-| [`michaelbelgium/flarum-profile-views`](https://github.com/MichaelBelgium/flarum-profile-views) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/michaelbelgium-profile-views/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/michaelbelgium-profile-views/pl/) |
-| [`michaelbelgium/mybb-to-flarum`](https://github.com/MichaelBelgium/mybb_to_flarum) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/michaelbelgium-mybb-to-flarum/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/michaelbelgium-mybb-to-flarum/pl/) |
-| [`migratetoflarum/canonical`](https://github.com/migratetoflarum/canonical) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/migratetoflarum-canonical/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/migratetoflarum-canonical/pl/) |
-| [`migratetoflarum/fake-data`](https://github.com/migratetoflarum/fake-data) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/migratetoflarum-fake-data/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/migratetoflarum-fake-data/pl/) |
-| [`nearata/flarum-ext-cakeday`](https://github.com/Nearata/flarum-ext-cakeday) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/nearata-cakeday/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/nearata-cakeday/pl/) |
-| [`nearata/flarum-ext-tags-color-generator`](https://github.com/Nearata/flarum-ext-tags-color-generator) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/nearata-tags-color-generator/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/nearata-tags-color-generator/pl/) |
-| [`nearata/flarum-ext-twofactor`](https://github.com/Nearata/flarum-ext-twofactor) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/nearata-twofactor/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/nearata-twofactor/pl/) |
-| [`nomiscz/flarum-ext-auth-steam`](https://github.com/NomisCZ/flarum-ext-auth-steam) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/nomiscz-auth-steam/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/nomiscz-auth-steam/pl/) |
-| [`nomiscz/flarum-ext-auth-wechat`](https://github.com/NomisCZ/flarum-ext-auth-wechat) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/nomiscz-auth-wechat/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/nomiscz-auth-wechat/pl/) |
-| [`nosun/reply-to-see`](https://github.com/nosun/flarum-ext-reply2see) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/nosun-reply-to-see/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/nosun-reply-to-see/pl/) |
-| [`sycho/flarum-profile-cover`](https://github.com/SychO9/flarum-profile-cover) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/sycho-profile-cover/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/sycho-profile-cover/pl/) |
-| [`therealsujitk/flarum-ext-gifs`](https://github.com/therealsujitk/flarum-ext-gifs) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/therealsujitk-gifs/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/therealsujitk-gifs/pl/) |
-| [`tituspijean/flarum-ext-auth-ldap`](https://github.com/tituspijean/flarum-ext-auth-ldap) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/tituspijean-auth-ldap/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/tituspijean-auth-ldap/pl/) |
-| [`tpokorra/flarum-ext-post-notification`](https://github.com/tpokorra/flarum-ext-post-notification) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/tpokorra-post-notification/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/tpokorra-post-notification/pl/) |
+| [`acpl/flarum-lscache`](https://github.com/android-com-pl/flarum-lscache) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/acpl-lscache/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/acpl-lscache/pl/) |
+| [`acpl/mobile-tab`](https://github.com/android-com-pl/mobile-tab) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/acpl-mobile-tab/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/acpl-mobile-tab/pl/) |
+| [`acpl/my-tags`](https://github.com/android-com-pl/my-tags) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/acpl-my-tags/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/acpl-my-tags/pl/) |
+| [`akr/chevereto`](https://github.com/AKR-Developers/flarum-chevereto) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/akr-chevereto/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/akr-chevereto/pl/) |
+| [`antoinefr/flarum-ext-money`](https://github.com/AntoineFr/flarum-ext-money) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/antoinefr-money/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/antoinefr-money/pl/) |
+| [`askvortsov/flarum-auto-moderator`](https://github.com/askvortsov1/flarum-automod) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/askvortsov-auto-moderator/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/askvortsov-auto-moderator/pl/) |
+| [`askvortsov/flarum-help-tags`](https://github.com/askvortsov1/flarum-help-tags) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/askvortsov-help-tags/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/askvortsov-help-tags/pl/) |
+| [`askvortsov/flarum-markdown-tables`](https://github.com/askvortsov1/flarum-markdown-tables) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/askvortsov-markdown-tables/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/askvortsov-markdown-tables/pl/) |
+| [`askvortsov/flarum-pwa`](https://github.com/askvortsov1/flarum-pwa) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/askvortsov-pwa/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/askvortsov-pwa/pl/) |
+| [`askvortsov/flarum-rich-text`](https://github.com/askvortsov1/flarum-rich-text) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/askvortsov-rich-text/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/askvortsov-rich-text/pl/) |
+| [`askvortsov/flarum-saml`](https://github.com/askvortsov1/flarum-saml) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/askvortsov-saml/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/askvortsov-saml/pl/) |
+| [`blomstra/mark-unread`](https://github.com/blomstra/flarum-ext-mark-unread) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/blomstra-mark-unread/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/blomstra-mark-unread/pl/) |
+| [`cadiducho/bbcode`](https://github.com/EdorasMinecraft/BBcode) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/cadiducho-bbcode/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/cadiducho-bbcode/pl/) |
+| [`clarkwinkelmann/catch-the-fish`](https://github.com/clarkwinkelmann/catch-the-fish) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-catch-the-fish/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-catch-the-fish/pl/) |
+| [`clarkwinkelmann/flarum-ext-author-change`](https://github.com/clarkwinkelmann/flarum-ext-author-change) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-author-change/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-author-change/pl/) |
+| [`clarkwinkelmann/flarum-ext-carving-contest`](https://github.com/clarkwinkelmann/flarum-ext-carving-contest) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-carving-contest/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-carving-contest/pl/) |
+| [`clarkwinkelmann/flarum-ext-colorful-borders`](https://github.com/clarkwinkelmann/flarum-ext-colorful-borders) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-colorful-borders/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-colorful-borders/pl/) |
+| [`clarkwinkelmann/flarum-ext-create-user-modal`](https://github.com/clarkwinkelmann/flarum-ext-create-user-modal) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-create-user-modal/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-create-user-modal/pl/) |
+| [`clarkwinkelmann/flarum-ext-discussion-bookmarks`](https://github.com/clarkwinkelmann/flarum-ext-discussion-bookmarks) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-discussion-bookmarks/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-discussion-bookmarks/pl/) |
+| [`clarkwinkelmann/flarum-ext-email-as-display-name`](https://github.com/clarkwinkelmann/flarum-ext-email-as-display-name) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-email-as-display-name/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-email-as-display-name/pl/) |
+| [`clarkwinkelmann/flarum-ext-emojionearea`](https://github.com/clarkwinkelmann/flarum-ext-emojionearea) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-emojionearea/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-emojionearea/pl/) |
+| [`clarkwinkelmann/flarum-ext-first-post-approval`](https://github.com/clarkwinkelmann/flarum-ext-first-post-approval) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-first-post-approval/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-first-post-approval/pl/) |
+| [`clarkwinkelmann/flarum-ext-follow-tags-prompt`](https://github.com/clarkwinkelmann/flarum-ext-follow-tags-prompt) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-follow-tags-prompt/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-follow-tags-prompt/pl/) |
+| [`clarkwinkelmann/flarum-ext-ipsum-autocomplete`](https://github.com/clarkwinkelmann/flarum-ext-ipsum-autocomplete) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-ipsum-autocomplete/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-ipsum-autocomplete/pl/) |
+| [`clarkwinkelmann/flarum-ext-likes-received`](https://github.com/clarkwinkelmann/flarum-ext-likes-received) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-likes-received/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-likes-received/pl/) |
+| [`clarkwinkelmann/flarum-ext-passwordless`](https://github.com/clarkwinkelmann/flarum-ext-passwordless) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-passwordless/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-passwordless/pl/) |
+| [`clarkwinkelmann/flarum-ext-popular-discussion-badge`](https://github.com/clarkwinkelmann/flarum-ext-popular-discussion-badge) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-popular-discussion-badge/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-popular-discussion-badge/pl/) |
+| [`clarkwinkelmann/flarum-ext-post-bookmarks`](https://github.com/clarkwinkelmann/flarum-ext-post-bookmarks) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-post-bookmarks/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-post-bookmarks/pl/) |
+| [`clarkwinkelmann/flarum-ext-post-permissions`](https://github.com/clarkwinkelmann/flarum-ext-post-permissions) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-post-permissions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-post-permissions/pl/) |
+| [`clarkwinkelmann/flarum-ext-scratchpad`](https://github.com/clarkwinkelmann/flarum-ext-scratchpad) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-scratchpad/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-scratchpad/pl/) |
+| [`clarkwinkelmann/flarum-ext-see-past-first-post`](https://github.com/clarkwinkelmann/flarum-ext-see-past-first-post) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-see-past-first-post/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-see-past-first-post/pl/) |
+| [`clarkwinkelmann/flarum-ext-shadow-ban`](https://github.com/clarkwinkelmann/flarum-ext-shadow-ban) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-shadow-ban/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-shadow-ban/pl/) |
+| [`clarkwinkelmann/flarum-ext-status`](https://github.com/clarkwinkelmann/flarum-ext-status) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-status/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-status/pl/) |
+| [`clarkwinkelmann/flarum-ext-who-read`](https://github.com/clarkwinkelmann/flarum-ext-who-read) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/clarkwinkelmann-who-read/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/clarkwinkelmann-who-read/pl/) |
+| [`club-1/flarum-ext-cross-references`](https://github.com/club-1/flarum-ext-cross-references) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/club-1-cross-references/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/club-1-cross-references/pl/) |
+| [`datlechin/flarum-bbcode-hide-content`](https://github.com/datlechin/flarum-bbcode-hide-content) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/datlechin-bbcode-hide-content/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datlechin-bbcode-hide-content/pl/) |
+| [`datlechin/flarum-birthdays`](https://github.com/datlechin/flarum-birthdays) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/datlechin-birthdays/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datlechin-birthdays/pl/) |
+| [`datlechin/flarum-copy-links`](https://github.com/datlechin/flarum-copy-links) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/datlechin-copy-links/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datlechin-copy-links/pl/) |
+| [`datlechin/flarum-discussion-overview`](https://github.com/datlechin/flarum-discussion-overview) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/datlechin-discussion-overview/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datlechin-discussion-overview/pl/) |
+| [`datlechin/flarum-keyboard-shortcuts`](https://github.com/datlechin/flarum-keyboard-shortcuts) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/datlechin-keyboard-shortcuts/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datlechin-keyboard-shortcuts/pl/) |
+| [`datlechin/flarum-more-discussions`](https://github.com/datlechin/flarum-more-discussions) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/datlechin-more-discussions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datlechin-more-discussions/pl/) |
+| [`datlechin/flarum-signup-button`](https://github.com/datlechin/flarum-signup-button) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/datlechin-signup-button/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datlechin-signup-button/pl/) |
+| [`dem13n/topic-starter-label`](https://github.com/Dem13n/topic-starter-label) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/dem13n-topic-starter-label/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/dem13n-topic-starter-label/pl/) |
+| [`flectar/flarum-turnstile`](https://github.com/flectar/flarum-ext-turnstile) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/flectar-turnstile/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/flectar-turnstile/pl/) |
+| [`glowingblue/author-filter`](https://github.com/glowingblue/flarum-ext-author-filter) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/glowingblue-author-filter/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/glowingblue-author-filter/pl/) |
+| [`glowingblue/password-strength`](https://github.com/glowingblue/flarum-ext-password-strength) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/glowingblue-password-strength/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/glowingblue-password-strength/pl/) |
+| [`gtdxyz/flarum-ext-badges`](https://github.com/daocatt/flarum-ext-badges) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/gtdxyz-badges/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/gtdxyz-badges/pl/) |
+| [`huseyinfiliz/flarum-diff`](https://github.com/huseyinfiliz/flarum-diff) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/huseyinfiliz-diff/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/huseyinfiliz-diff/pl/) |
+| [`ianm/follow-users`](https://github.com/imorland/follow-users) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/ianm-follow-users/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/ianm-follow-users/pl/) |
+| [`ianm/html-head`](https://github.com/imorland/html-head) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/ianm-html-head/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/ianm-html-head/pl/) |
+| [`ianm/level-ranks`](https://github.com/imorland/level-ranks) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/ianm-level-ranks/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/ianm-level-ranks/pl/) |
+| [`ianm/syndication`](https://github.com/imorland/syndication) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/ianm-syndication/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/ianm-syndication/pl/) |
+| [`ianm/twofactor`](https://github.com/imorland/flarum-ext-twofactor) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/ianm-twofactor/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/ianm-twofactor/pl/) |
+| [`jslirola/flarum-ext-login2seeplus`](https://github.com/jslirola/flarum-ext-login2seeplus) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/jslirola-login2seeplus/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/jslirola-login2seeplus/pl/) |
+| [`justoverclock/flarum-ext-hashtag`](https://github.com/justoverclockl/flarum-ext-hashtag) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/justoverclock-hashtag/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/justoverclock-hashtag/pl/) |
+| [`justoverclock/flarum-ext-keywords`](https://github.com/justoverclockl/flarum-ext-keywords) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/justoverclock-keywords/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/justoverclock-keywords/pl/) |
+| [`justoverclock/flarum-ext-welcomebox`](https://github.com/justoverclockl/flarum-ext-welcomebox) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/justoverclock-welcomebox/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/justoverclock-welcomebox/pl/) |
+| [`justoverclock/hot-discussions`](https://github.com/justoverclockl/hot-discussions) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/justoverclock-hot-discussions/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/justoverclock-hot-discussions/pl/) |
+| [`justoverclock/hot-discussions-cards`](https://github.com/justoverclockl/hot-discussions-cards) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/justoverclock-hot-discussions-cards/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/justoverclock-hot-discussions-cards/pl/) |
+| [`justoverclock/user-statistics`](https://github.com/justoverclockl/user-statistics) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/justoverclock-user-statistics/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/justoverclock-user-statistics/pl/) |
+| [`katosdev/signature`](https://github.com/katosdev/signature) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/katosdev-signature/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/katosdev-signature/pl/) |
+| [`littlecxm/flarum-reply-to-see`](https://github.com/littlecxm/flarum-reply-to-see) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/littlecxm-reply-to-see/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/littlecxm-reply-to-see/pl/) |
+| [`maicol07/flarum-ext-sso`](https://github.com/maicol07/flarum-ext-sso) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/maicol07-sso/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/maicol07-sso/pl/) |
+| [`malago/flarum-ads`](https://github.com/malago86/flarum-ads) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/malago-ads/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/malago-ads/pl/) |
+| [`matteocontrini/flarum-imgur-upload`](https://github.com/matteocontrini/flarum-imgur-upload) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/matteocontrini-imgur-upload/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/matteocontrini-imgur-upload/pl/) |
+| [`michaelbelgium/flarum-discussion-views`](https://github.com/MichaelBelgium/flarum-discussion-views) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/michaelbelgium-discussion-views/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/michaelbelgium-discussion-views/pl/) |
+| [`michaelbelgium/flarum-profile-views`](https://github.com/MichaelBelgium/flarum-profile-views) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/michaelbelgium-profile-views/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/michaelbelgium-profile-views/pl/) |
+| [`michaelbelgium/mybb-to-flarum`](https://github.com/MichaelBelgium/mybb_to_flarum) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/michaelbelgium-mybb-to-flarum/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/michaelbelgium-mybb-to-flarum/pl/) |
+| [`migratetoflarum/canonical`](https://github.com/migratetoflarum/canonical) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/migratetoflarum-canonical/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/migratetoflarum-canonical/pl/) |
+| [`migratetoflarum/fake-data`](https://github.com/migratetoflarum/fake-data) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/migratetoflarum-fake-data/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/migratetoflarum-fake-data/pl/) |
+| [`nearata/flarum-ext-cakeday`](https://github.com/Nearata/flarum-ext-cakeday) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/nearata-cakeday/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/nearata-cakeday/pl/) |
+| [`nearata/flarum-ext-tags-color-generator`](https://github.com/Nearata/flarum-ext-tags-color-generator) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/nearata-tags-color-generator/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/nearata-tags-color-generator/pl/) |
+| [`nearata/flarum-ext-twofactor`](https://github.com/Nearata/flarum-ext-twofactor) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/nearata-twofactor/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/nearata-twofactor/pl/) |
+| [`nomiscz/flarum-ext-auth-steam`](https://github.com/NomisCZ/flarum-ext-auth-steam) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/nomiscz-auth-steam/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/nomiscz-auth-steam/pl/) |
+| [`nomiscz/flarum-ext-auth-wechat`](https://github.com/NomisCZ/flarum-ext-auth-wechat) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/nomiscz-auth-wechat/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/nomiscz-auth-wechat/pl/) |
+| [`nosun/reply-to-see`](https://github.com/nosun/flarum-ext-reply2see) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/nosun-reply-to-see/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/nosun-reply-to-see/pl/) |
+| [`sycho/flarum-profile-cover`](https://github.com/SychO9/flarum-profile-cover) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/sycho-profile-cover/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/sycho-profile-cover/pl/) |
+| [`therealsujitk/flarum-ext-gifs`](https://github.com/therealsujitk/flarum-ext-gifs) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/therealsujitk-gifs/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/therealsujitk-gifs/pl/) |
+| [`tituspijean/flarum-ext-auth-ldap`](https://github.com/tituspijean/flarum-ext-auth-ldap) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/tituspijean-auth-ldap/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/tituspijean-auth-ldap/pl/) |
+| [`tpokorra/flarum-ext-post-notification`](https://github.com/tpokorra/flarum-ext-post-notification) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/tpokorra-post-notification/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/tpokorra-post-notification/pl/) |
 
 <!-- various-extensions-list-stop -->
 
-
-## Status tłumaczeń dla rozszerzeń premium
+### Premium extensions
 
 <!-- premium-extensions-list-start -->
 
-| Rozszerzenie | Status |
+| Extension | Status |
 | --- | --- |
-| [`blomstra/realtime`](https://flarum.org/extension/blomstra/realtime) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/blomstra-realtime/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/blomstra-realtime/pl/) |
-| [`datitisev/flarum-backup`](https://flarum.org/extension/datitisev/flarum-backup) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/datitisev-backup/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datitisev-backup/pl/) |
-| [`datitisev/flarum-maintenance`](https://flarum.org/extension/datitisev/flarum-maintenance) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/datitisev-maintenance/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datitisev-maintenance/pl/) |
-| [`v17development/flarum-support`](https://flarum.org/extension/v17development/flarum-support) | [![Status tłumaczeń](https://weblate.rob006.net/widgets/flarum/pl/v17development-support/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/v17development-support/pl/) |
+| [`blomstra/realtime`](https://flarum.org/extension/blomstra/realtime) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/blomstra-realtime/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/blomstra-realtime/pl/) |
+| [`datitisev/flarum-backup`](https://flarum.org/extension/datitisev/flarum-backup) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/datitisev-backup/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datitisev-backup/pl/) |
+| [`datitisev/flarum-maintenance`](https://flarum.org/extension/datitisev/flarum-maintenance) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/datitisev-maintenance/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/datitisev-maintenance/pl/) |
+| [`v17development/flarum-support`](https://flarum.org/extension/v17development/flarum-support) | [![Translation status](https://weblate.rob006.net/widgets/flarum/pl/v17development-support/svg-badge.svg)](https://weblate.rob006.net/projects/flarum/v17development-support/pl/) |
 
 <!-- premium-extensions-list-stop -->
 
 
 ## Credits
 
-Paczka bazuje na [rozszerzeniu stworzonym przez bepropl](https://github.com/bepropl/lang-polish). Tworzona z udziałem społeczności jako część [Kolektywu tłumaczeń Flarum](https://github.com/rob006-software/flarum-translations).
+This language pack is part of the [Flarum translations collective](https://github.com/rob006-software/flarum-translations).
 
-Tłumaczenie dla Day.js pochodzi bezpośrednio ze [źródła](https://github.com/iamkun/dayjs/blob/v1.11.23/src/locale/pl.js).
-
-Tłumaczenie dla `validation.yml` bazuje na [paczce językowej dla Laravela](https://github.com/Laravel-Lang/lang/blob/8.1.3/src/pl/validation.php).
+Translations of dates come from [Day.js](https://github.com/iamkun/dayjs/blob/v1.11.23/src/locale/pl.js).
